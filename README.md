@@ -12,7 +12,7 @@ it loads, and progress lives only in `localStorage`.
 |---|---|---|
 | 1 | Engine (pan/zoom viewer, generator, validator, hunt rules, hints, stars, progress, map, Home/Exit), English voice, restaurant + beach + Hokkaido, levels 1–4 | ✅ done |
 | 2 | All 30 levels (300 pictures), 10 environments, 126 objects, very busy scenes (up to ~180 objects), count / voice / colour / size / position tasks, the 21–30 lock chain, zh-TW + ja, sticker book, island treasure chests, golden coins, Little Explorer | ✅ done |
-| 3 | Slot editor, ART_GUIDE.md, ambient motion pass, iPad performance pass | ⏳ next |
+| 3 | Slot editor, ART_GUIDE.md (prompts for every background and object), per-colour painted drop-ins, ambient motion (clouds, lanterns, steam, waves, bubbles, fireflies, snow, rain, leaves), performance pass | ✅ done |
 
 ## Run it locally
 
@@ -35,7 +35,9 @@ data/       objects.json · colors.json · environments/<env>.json · art-manife
 levels/     level-NN.json · index.json (which levels exist)
 lang/       en.json · zh.json · ja.json      UI words and sentence templates
 art/        scenes/<env>/<variant>.svg · objects/<id>.svg · ui/
-tools/      validate.mjs · make-levels.mjs · art-manifest.mjs · art-src/ (scripts that paint the SVGs)
+tools/      validate.mjs · make-levels.mjs · art-manifest.mjs · art-guide.mjs · slot-editor.html
+            art-src/ (scripts that paint the SVGs and sample the slots)
+ART_GUIDE.md  sizes, rules and image-generator prompts for swapping in painted art
 ```
 
 A picture is a background painting plus object sprites placed into **slots** (hand-placed spots with a
@@ -82,15 +84,33 @@ Run the validator afterwards.
 
 ## Swap in painted art
 
-Drop a `.webp` (backgrounds) or transparent `.png` / `.webp` (objects) next to the `.svg` with the same
-name, then run:
+See **[ART_GUIDE.md](ART_GUIDE.md)** for sizes, the "nothing findable in backgrounds" rule and a ready-made
+prompt for every background, foreground layer and object. In short: drop a `.webp` (backgrounds) or
+transparent `.png` / `.webp` (objects) next to the `.svg` with the same name, then run:
 
 ```sh
 node tools/art-manifest.mjs     # lists SVG vs raster, writes data/art-manifest.json
 ```
 
-The game prefers the raster file — no code change. (Colour variants of colourable objects come from the
-SVG; a raster replacement is shown as-is.)
+The game prefers the raster file, with no code change. Colourable objects (for "find the red umbrella") can also
+get one painted file per colour: `umbrella--red.webp`. Regenerate the guide after adding things with
+`node tools/art-guide.mjs`.
+
+## Slot editor
+
+`tools/slot-editor.html` (dev tool, not linked from the game): serve the repo (`npx http-server -c-1 .`), open
+`http://localhost:8080/tools/slot-editor.html`, pick an environment or load a new painted background, then
+drag, add and tag slots, anchors, scatter zones and the foreground outline. **Preview a picture** runs the real
+generator at any level's difficulty. **Download JSON** → save as `data/environments/<env>.json` → run the validator.
+
+## Ambient motion and performance
+
+Ambient pieces are listed per environment in its JSON (`ambient`: clouds, swaying lanterns, steam, waves,
+bubbles, fireflies; screen-space snow, rain or falling leaves), plus a curl of steam over steamy food. All of it
+is CSS transform/opacity animation, paused while pinching and switched off when the iPad asks for reduced
+motion. The scene is one transformed container of `<img>` sprites; it is promoted to its own GPU layer only
+while the camera moves, so Safari re-draws it sharp after each zoom. The next picture's background and sprites
+are preloaded while the current one is played.
 
 ## Deploy (GitHub Pages)
 
@@ -98,7 +118,7 @@ Settings → Pages → *Deploy from a branch* → `main` / `(root)` → Save. Th
 `https://rsiuasia.github.io/hidden-treasure-hunt/`. All paths are relative, so it works from the
 sub-folder.
 
-**On every release bump the cache version** in `sw.js` (`const VERSION = 'htt-v0.2.0'`) so iPads pick
+**On every release bump the cache version** in `sw.js` (`const VERSION = 'htt-v0.3.0'`) so iPads pick
 up the new files; old caches are deleted when the new worker activates.
 
 On the iPad: open the URL in Safari → Share → *Add to Home Screen*. The game then opens full screen
