@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Slot editor · Hidden Treasure Hunt (dev tool)</title>
+<style>
+  :root { --ink: #3A3350; --paper: #FFF9EE; --sky: #4A86E8; --sun: #FFC94A; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 14px/1.35 system-ui, sans-serif; color: var(--ink); background: #E8EEF6; display: grid; grid-template-columns: 1fr 340px; height: 100vh; }
+  header { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: 8px; align-items: center; padding: 8px 12px; background: #fff; border-bottom: 1px solid #D8DEE8; }
+  header h1 { font-size: 16px; margin: 0 10px 0 0; }
+  body { grid-template-rows: auto 1fr; }
+  button, select, input { font: inherit; }
+  button { border: 1px solid #C8D0DC; background: #F7F9FC; border-radius: 8px; padding: 5px 10px; cursor: pointer; }
+  button.on { background: var(--sun); border-color: #D9A62A; }
+  button.primary { background: var(--sky); color: #fff; border-color: #2F5FD0; }
+  #stage { overflow: auto; position: relative; background: #C8D0DC; }
+  #canvas { position: relative; transform-origin: 0 0; }
+  #canvas img { position: absolute; left: 0; top: 0; width: 2732px; height: 2048px; user-select: none; -webkit-user-drag: none; }
+  #canvas img.sprite { width: auto; height: auto; }
+  #overlay { position: absolute; left: 0; top: 0; width: 2732px; height: 2048px; }
+  aside { overflow: auto; background: #fff; border-left: 1px solid #D8DEE8; padding: 12px; }
+  aside h2 { font-size: 14px; margin: 14px 0 6px; text-transform: uppercase; letter-spacing: .04em; color: #6A6A80; }
+  aside label { display: grid; grid-template-columns: 96px 1fr; gap: 6px; align-items: center; margin: 4px 0; }
+  aside input, aside select { width: 100%; padding: 3px 6px; border: 1px solid #C8D0DC; border-radius: 6px; }
+  .row { display: flex; gap: 6px; flex-wrap: wrap; margin: 6px 0; }
+  .hint { color: #6A6A80; font-size: 12px; }
+  .legend span { display: inline-block; padding: 1px 6px; border-radius: 6px; margin: 2px; color: #fff; font-size: 12px; }
+  #status { margin-left: auto; color: #6A6A80; }
+  .problems { color: #A8383F; font-size: 12px; white-space: pre-wrap; }
+</style>
+</head>
+<body>
+<header>
+  <h1>🗺️ Slot editor</h1>
+  <select id="envSel"></select>
+  <select id="varSel"></select>
+  <label class="hint">or open: <input type="file" id="jsonFile" accept=".json" title="environment JSON"></label>
+  <label class="hint">new background: <input type="file" id="bgFile" accept="image/*" title="painted background (.svg/.webp/.png)"></label>
+  <span class="row" id="modes">
+    <button data-mode="select" class="on" title="click to select, drag to move (V)">Select</button>
+    <button data-mode="slot" title="click to add a slot (S)">+ Slot</button>
+    <button data-mode="anchor" title="click to add an anchor (A)">+ Anchor</button>
+    <button data-mode="zone" title="click points, double-click to finish (Z)">+ Zone</button>
+    <button data-mode="front" title="click points, double-click to finish (F)">+ Front outline</button>
+  </span>
+  <span class="row">
+    <button data-zoom="0.25">¼×</button><button data-zoom="0.4">0.4×</button><button data-zoom="0.6">0.6×</button><button data-zoom="1">1×</button>
+  </span>
+  <span id="status"></span>
+</header>
+<div id="stage"><div id="canvas"><img id="bg" alt=""><img id="front" alt=""><div id="sprites"></div><svg id="overlay" viewBox="0 0 2732 2048"></svg></div></div>
+<aside>
+  <div class="legend" id="legend"></div>
+  <div class="row"><label style="display:flex;gap:4px"><input type="checkbox" id="showZones" checked> zones</label><label style="display:flex;gap:4px"><input type="checkbox" id="showSlots" checked> slots</label><label style="display:flex;gap:4px"><input type="checkbox" id="showFront" checked> front layer</label></div>
+  <h2>New slots get</h2>
+  <div id="defaults"></div>
+  <h2>Selected</h2>
+  <div id="props"><p class="hint">Nothing selected. Click a slot, anchor, zone or outline.</p></div>
+  <h2>Preview a picture</h2>
+  <div class="row">level <input type="number" id="pvLevel" min="1" max="30" value="12" style="width:60px"> <button id="pvBtn">Generate</button> <button id="pvClear">Clear</button></div>
+  <p class="hint">Fills the scene with the real generator using random targets at that level's difficulty, so you can see crowding, scale and depth.</p>
+  <h2>Export</h2>
+  <div class="row"><button class="primary" id="exportBtn">Download JSON</button><button id="copyBtn">Copy JSON</button><button id="renumBtn">Renumber slot ids</button></div>
+  <div class="problems" id="problems"></div>
+  <p class="hint">Save the file as <code>data/environments/&lt;env&gt;.json</code>, then run <code>node tools/validate.mjs</code>.<br>
+  Keys: V/S/A/Z/F modes · Delete removes · arrow keys nudge · Esc cancels a zone.</p>
+</aside>
+<script type="module">
+import { generatePicture } from '../js/generator.js';
+import { makeRng } from '../js/util.js';
+
+const ENVS = ['restaurant', 'beach', 'hokkaido', 'nightmarket', 'station', 'farm', 'forest', 'park', 'home', 'harbour'];
+const SURFACES = ['ground', 'table', 'shelf', 'bench', 'sill', 'roof', 'sky', 'tree', 'water', 'underwater', 'ice', 'tank'];
+const RELS = ['on', 'under', 'in', 'next_to', 'behind', 'between'];
+const TONES = ['', 'green', 'blue', 'yellow', 'red', 'pink', 'white', 'brown'];
+const COL = { ground: '#E8473A', table: '#FF8A3A', shelf: '#A86A3A', bench: '#D04AD0', sill: '#B04AB0', roof: '#7A2A2A', sky: '#2F5FD0', tree: '#3F9A3F', water: '#1AA8B8', underwater: '#1A6AD0', ice: '#6AB8E0', tank: '#2AA8A8' };
+const $ = (s) => document.querySelector(s);
+const SVGNS = 'http://www.w3.org/2000/svg';
+let env = null, W = 2732, H = 2048, mode = 'select', sel = null, drawing = null, zoom = 0.4, objects = null;
+const defaults = { surface: 'ground', depth: 3, scale: 0.85, type: 'next_to', anchor: '', anchor2: '', area: '', tone: '' };
+
+// ───────── loading ─────────
+$('#envSel').innerHTML = ENVS.map(e => `<option>${e}</option>`).join('');
+$('#envSel').onchange = () => loadEnv($('#envSel').value);
+$('#varSel').onchange = () => setBg();
+$('#jsonFile').onchange = async (e) => { const f = e.target.files[0]; if (f) useEnv(JSON.parse(await f.text())); };
+$('#bgFile').onchange = (e) => { const f = e.target.files[0]; if (f) { $('#bg').src = URL.createObjectURL(f); status(`background: ${f.name}`); } };
+async function loadEnv(id) {
+  const r = await fetch(`../data/environments/${id}.json`, { cache: 'no-store' });
+  useEnv(await r.json());
+}
+function useEnv(e) {
+  env = e; [W, H] = e.size || [2732, 2048];
+  env.slots ||= []; env.zones ||= []; env.anchors ||= [];
+  $('#varSel').innerHTML = (env.variants || ['day']).map(v => `<option>${v}</option>`).join('');
+  if (ENVS.includes(env.id)) $('#envSel').value = env.id;
+  sel = null; setBg(); renderDefaults(); render(); renderProps();
+}
+function setBg() {
+  if (!env) return;
+  const v = $('#varSel').value;
+  $('#bg').src = `../art/scenes/${env.id}/${v}.svg`;
+  $('#front').src = env.front ? `../art/scenes/${env.id}/${v}-front.svg` : '';
+  $('#front').style.display = env.front && $('#showFront').checked ? '' : 'none';
+}
+
+// ───────── geometry helpers (JSON keeps 0..1 fractions; the editor works in scene px) ─────────
+const px = (p) => [p[0] * W, p[1] * H];
+const fr = (x, y) => [+(x / W).toFixed(4), +(y / H).toFixed(4)];
+function scenePoint(ev) {
+  const r = $('#overlay').getBoundingClientRect();
+  return [(ev.clientX - r.left) / r.width * W, (ev.clientY - r.top) / r.height * H];
+}
+function nextId(prefix, list) { let n = list.length + 1; while (list.some(x => x.id === prefix + n)) n++; return prefix + n; }
+
+// ───────── rendering ─────────
+function el(tag, attrs, parent) { const n = document.createElementNS(SVGNS, tag); for (const [k, v] of Object.entries(attrs)) n.setAttribute(k, v); parent?.appendChild(n); return n; }
+function render() {
+  const svg = $('#overlay'); svg.innerHTML = '';
+  if (!env) return;
+  if ($('#showZones').checked) for (const z of env.zones) {
+    const g = el('g', { 'data-kind': 'zone', 'data-id': z.id }, svg);
+    el('polygon', { points: z.poly.map(p => px(p).join(',')).join(' '), fill: COL[z.surface] || '#888', 'fill-opacity': sel?.obj === z ? 0.35 : 0.15, stroke: COL[z.surface] || '#888', 'stroke-width': sel?.obj === z ? 8 : 4, 'stroke-dasharray': '18 10' }, g);
+    if (sel?.obj === z) z.poly.forEach((p, i) => el('rect', { x: px(p)[0] - 14, y: px(p)[1] - 14, width: 28, height: 28, fill: '#fff', stroke: '#333', 'stroke-width': 4, 'data-kind': 'zpt', 'data-i': i }, g));
+  }
+  if (env.front && $('#showFront').checked) env.front.shapes.forEach((sh, si) => {
+    const g = el('g', { 'data-kind': 'front', 'data-i': si }, svg);
+    el('polygon', { points: sh.map(p => px(p).join(',')).join(' '), fill: '#000', 'fill-opacity': sel?.obj === sh ? 0.25 : 0.08, stroke: '#000', 'stroke-width': 6, 'stroke-dasharray': '6 10' }, g);
+    if (sel?.obj === sh) sh.forEach((p, i) => el('rect', { x: px(p)[0] - 14, y: px(p)[1] - 14, width: 28, height: 28, fill: '#fff', stroke: '#000', 'stroke-width': 4, 'data-kind': 'fpt', 'data-i': i }, g));
+  });
+  if ($('#showSlots').checked) for (const s of env.slots) {
+    const [x, y] = px([s.x, s.y]);
+    const rel = s.relations?.[0];
+    const g = el('g', { 'data-kind': 'slot', 'data-id': s.id }, svg);
+    el('circle', { cx: x, cy: y, r: 10 + 14 * (s.scale || 1), fill: COL[s.surface] || '#888', stroke: sel?.obj === s ? '#FFC94A' : '#fff', 'stroke-width': sel?.obj === s ? 10 : 5, opacity: 0.9 }, g);
+    if (rel && ['behind', 'between', 'under', 'in'].includes(rel.type)) el('text', { x: x + 22, y: y - 14, 'font-size': 26, fill: '#111', stroke: '#fff', 'stroke-width': 6, 'paint-order': 'stroke' }, g).textContent = rel.type;
+  }
+  for (const a of env.anchors) {
+    const [x, y] = px([a.x, a.y]);
+    const g = el('g', { 'data-kind': 'anchor', 'data-id': a.id }, svg);
+    el('path', { d: `M${x} ${y - 30} L${x + 9} ${y - 9} L${x + 30} ${y - 9} L${x + 13} ${y + 5} L${x + 20} ${y + 28} L${x} ${y + 14} L${x - 20} ${y + 28} L${x - 13} ${y + 5} L${x - 30} ${y - 9} L${x - 9} ${y - 9}Z`, fill: sel?.obj === a ? '#FFC94A' : '#fff', stroke: '#333', 'stroke-width': 4 }, g);
+    el('text', { x: x + 34, y: y + 10, 'font-size': 30, 'font-weight': 700, fill: '#222', stroke: '#fff', 'stroke-width': 7, 'paint-order': 'stroke' }, g).textContent = a.id;
+  }
+  if (drawing) el('polyline', { points: drawing.pts.map(p => p.join(',')).join(' '), fill: 'none', stroke: drawing.kind === 'front' ? '#000' : '#E8473A', 'stroke-width': 6 }, svg);
+  $('#legend').innerHTML = SURFACES.map(s => `<span style="background:${COL[s]}">${s}</span>`).join('');
+  const n = env.slots.length, z = env.zones.length;
+  status(`${env.id}: ${n} slots (40–80) · ${z} zones (6–12) · ${env.anchors.length} anchors${env.front ? ` · front depth ${env.front.depth}` : ''}`);
+  checkProblems();
+}
+function status(t) { $('#status').textContent = t; }
+function checkProblems() {
+  const out = [];
+  const ids = new Set(env.anchors.map(a => a.id));
+  if (env.slots.length < 40) out.push(`only ${env.slots.length} slots (want 40–80)`);
+  if (env.zones.length < 6) out.push(`only ${env.zones.length} zones (want 6–12)`);
+  for (const s of [...env.slots, ...env.zones]) for (const r of s.relations || []) for (const a of [r.anchor, r.anchor2].filter(Boolean)) if (!ids.has(a)) out.push(`${s.id}: unknown anchor "${a}"`);
+  for (const a of env.anchors) for (const l of ['en', 'zh', 'ja']) if (!a.names?.[l]) out.push(`anchor ${a.id}: no ${l} name`);
+  $('#problems').textContent = out.slice(0, 12).join('\n');
+}
+
+// ───────── property panels ─────────
+const field = (label, value, onInput, opts) => {
+  const l = document.createElement('label');
+  l.innerHTML = `<span>${label}</span>`;
+  let input;
+  if (opts) { input = document.createElement('select'); input.innerHTML = opts.map(o => `<option${o === value ? ' selected' : ''}>${o}</option>`).join(''); }
+  else { input = document.createElement('input'); input.value = value ?? ''; }
+  input.oninput = input.onchange = () => { onInput(input.value); render(); };
+  l.appendChild(input);
+  return l;
+};
+const anchorIds = () => ['', ...env.anchors.map(a => a.id)];
+function renderDefaults() {
+  const d = $('#defaults'); d.innerHTML = '';
+  d.append(field('surface', defaults.surface, v => defaults.surface = v, SURFACES), field('depth', defaults.depth, v => defaults.depth = +v),
+    field('scale', defaults.scale, v => defaults.scale = +v), field('relation', defaults.type, v => defaults.type = v, RELS),
+    field('anchor', defaults.anchor, v => defaults.anchor = v, anchorIds()), field('anchor 2', defaults.anchor2, v => defaults.anchor2 = v, anchorIds()),
+    field('area (note)', defaults.area, v => defaults.area = v), field('tone', defaults.tone, v => defaults.tone = v, TONES));
+}
+function relFields(o, p) {
+  o.relations ||= [{ type: 'next_to', anchor: '' }];
+  const r = o.relations[0];
+  p.append(field('relation', r.type, v => r.type = v, RELS), field('anchor', r.anchor, v => r.anchor = v, anchorIds()),
+    field('anchor 2', r.anchor2 || '', v => { if (v) r.anchor2 = v; else delete r.anchor2; }, anchorIds()));
+}
+function renderProps() {
+  const p = $('#props'); p.innerHTML = '';
+  if (!sel) { p.innerHTML = '<p class="hint">Nothing selected. Click a slot, anchor, zone or outline.</p>'; return; }
+  const o = sel.obj;
+  if (sel.kind === 'slot') {
+    p.append(field('id', o.id, v => o.id = v), field('surface', o.surface, v => { o.surface = v; o.accepts = [v]; }, SURFACES), field('depth', o.depth, v => o.depth = +v),
+      field('scale', o.scale, v => o.scale = +v), field('region', o.region || '', v => o.region = v), field('area (note)', o.area || '', v => o.area = v),
+      field('tone', o.tone || '', v => { if (v) o.tone = v; else delete o.tone; }, TONES));
+    relFields(o, p);
+  } else if (sel.kind === 'anchor') {
+    p.append(field('id', o.id, v => o.id = v), ...['en', 'zh', 'ja'].map(l => field(`name ${l}`, o.names?.[l] || '', v => { o.names ||= {}; o.names[l] = v; })));
+  } else if (sel.kind === 'zone') {
+    p.append(field('id', o.id, v => o.id = v), field('surface', o.surface, v => o.surface = v, SURFACES), field('depth', o.depth, v => o.depth = +v),
+      field('scale back', o.scale[0], v => o.scale[0] = +v), field('scale front', o.scale[1], v => o.scale[1] = +v), field('area (note)', o.area || '', v => o.area = v),
+      field('tone', o.tone || '', v => { if (v) o.tone = v; else delete o.tone; }, TONES));
+    relFields(o, p);
+    const h = document.createElement('p'); h.className = 'hint'; h.textContent = `${o.poly.length} points — drag the white squares to reshape.`; p.append(h);
+  } else if (sel.kind === 'front') {
+    p.append(field('layer depth', env.front.depth, v => env.front.depth = +v));
+    const h = document.createElement('p'); h.className = 'hint'; h.textContent = 'Objects at this depth or further back are drawn behind the foreground layer (art/scenes/<env>/<variant>-front.svg). Slots with relation "behind" should sit just behind this outline.'; p.append(h);
+  }
+  const row = document.createElement('div'); row.className = 'row';
+  const del = document.createElement('button'); del.textContent = 'Delete'; del.onclick = removeSelected;
+  row.append(del);
+  if (sel.kind === 'slot') { const dup = document.createElement('button'); dup.textContent = 'Duplicate'; dup.onclick = () => { const c = structuredClone(o); c.id = nextId('s', env.slots); c.x = +(c.x + 0.02).toFixed(4); env.slots.push(c); select('slot', c); }; row.append(dup); }
+  p.append(row);
+}
+function select(kind, obj) { sel = obj ? { kind, obj } : null; render(); renderProps(); }
+function removeSelected() {
+  if (!sel) return;
+  const { kind, obj } = sel;
+  if (kind === 'slot') env.slots = env.slots.filter(s => s !== obj);
+  if (kind === 'anchor') env.anchors = env.anchors.filter(a => a !== obj);
+  if (kind === 'zone') env.zones = env.zones.filter(z => z !== obj);
+  if (kind === 'front') { env.front.shapes = env.front.shapes.filter(s => s !== obj); if (!env.front.shapes.length) delete env.front; }
+  select(null);
+}
+
+// ───────── mouse ─────────
+let drag = null;
+$('#overlay').addEventListener('pointerdown', (ev) => {
+  if (!env) return;
+  const [x, y] = scenePoint(ev);
+  const t = ev.target.closest('[data-kind]');
+  if (mode === 'zone' || mode === 'front') {
+    const now = performance.now(), last = drawing?.last;
+    if (last && now - last.t < 350 && Math.hypot(x - last.x, y - last.y) < 30) { finishDrawing(); return; } // double-click finishes
+    (drawing ||= { kind: mode, pts: [] }).pts.push([x, y]); drawing.last = { t: now, x, y }; render(); return;
+  }
+  if (mode === 'slot') {
+    const s = { id: nextId('s', env.slots), x: fr(x, y)[0], y: fr(x, y)[1], scale: defaults.scale, depth: defaults.depth, surface: defaults.surface, region: 'edited', area: defaults.area,
+      relations: [{ type: defaults.type, anchor: defaults.anchor, ...(defaults.anchor2 ? { anchor2: defaults.anchor2 } : {}) }], accepts: [defaults.surface], ...(defaults.tone ? { tone: defaults.tone } : {}) };
+    env.slots.push(s); select('slot', s); return;
+  }
+  if (mode === 'anchor') {
+    const id = prompt('Anchor id (e.g. bench):'); if (!id) return;
+    const a = { id, x: fr(x, y)[0], y: fr(x, y)[1], names: { en: `the ${id}`, zh: '', ja: '' } };
+    env.anchors.push(a); renderDefaults(); select('anchor', a); return;
+  }
+  if (!t) { select(null); return; }
+  const kind = t.dataset.kind;
+  if (kind === 'zpt' || kind === 'fpt') { drag = { kind, obj: sel.obj, i: +t.dataset.i }; ev.target.setPointerCapture(ev.pointerId); return; }
+  const g = t.closest('g[data-kind]');
+  const k = g.dataset.kind;
+  const obj = k === 'slot' ? env.slots.find(s => s.id === g.dataset.id) : k === 'anchor' ? env.anchors.find(a => a.id === g.dataset.id) : k === 'zone' ? env.zones.find(z => z.id === g.dataset.id) : env.front.shapes[+g.dataset.i];
+  select(k, obj);
+  if (k === 'slot' || k === 'anchor') { drag = { kind: k, obj }; $('#overlay').setPointerCapture(ev.pointerId); }
+});
+$('#overlay').addEventListener('pointermove', (ev) => {
+  if (!drag) return;
+  const [x, y] = fr(...scenePoint(ev));
+  if (drag.kind === 'zpt') sel.obj.poly[drag.i] = [x, y];
+  else if (drag.kind === 'fpt') sel.obj[drag.i] = [x, y];
+  else { drag.obj.x = x; drag.obj.y = y; }
+  render();
+});
+$('#overlay').addEventListener('pointerup', () => { drag = null; renderProps(); });
+function finishDrawing() {
+  if (!drawing) return;
+  const pts = drawing.pts;
+  if (pts.length >= 3) {
+    const poly = pts.map(([x, y]) => fr(x, y));
+    if (drawing.kind === 'zone') {
+      const z = { id: prompt('Zone id:', `zone${env.zones.length + 1}`) || `zone${env.zones.length + 1}`, surface: defaults.surface, depth: defaults.depth, scale: [defaults.scale, defaults.scale], area: defaults.area,
+        relations: [{ type: defaults.type, anchor: defaults.anchor, ...(defaults.anchor2 ? { anchor2: defaults.anchor2 } : {}) }], poly };
+      env.zones.push(z); drawing = null; select('zone', z);
+    } else {
+      env.front ||= { depth: 3, shapes: [] };
+      env.front.shapes.push(poly); drawing = null; select('front', poly);
+    }
+  } else { drawing = null; render(); }
+}
+
+// ───────── modes, zoom, keys ─────────
+function setMode(m) { mode = m; drawing = null; document.querySelectorAll('[data-mode]').forEach(b => b.classList.toggle('on', b.dataset.mode === m)); render(); }
+document.querySelectorAll('[data-mode]').forEach(b => b.onclick = () => setMode(b.dataset.mode));
+function setZoom(z) { zoom = z; $('#canvas').style.transform = `scale(${z})`; $('#canvas').style.width = W * z + 'px'; $('#canvas').style.height = H * z + 'px'; }
+document.querySelectorAll('[data-zoom]').forEach(b => b.onclick = () => setZoom(+b.dataset.zoom));
+['showZones', 'showSlots', 'showFront'].forEach(id => $('#' + id).onchange = () => { setBg(); render(); });
+document.addEventListener('keydown', (e) => {
+  if (e.target.matches('input, select')) return;
+  const k = e.key.toLowerCase();
+  if (k === 'v') setMode('select'); if (k === 's') setMode('slot'); if (k === 'a') setMode('anchor'); if (k === 'z') setMode('zone'); if (k === 'f') setMode('front');
+  if (k === 'escape') { drawing = null; render(); }
+  if (k === 'enter') finishDrawing();
+  if ((k === 'delete' || k === 'backspace') && sel) { e.preventDefault(); removeSelected(); }
+  if (sel && (sel.kind === 'slot' || sel.kind === 'anchor') && k.startsWith('arrow')) {
+    e.preventDefault(); const d = (e.shiftKey ? 20 : 4);
+    if (k === 'arrowleft') sel.obj.x = +(sel.obj.x - d / W).toFixed(4); if (k === 'arrowright') sel.obj.x = +(sel.obj.x + d / W).toFixed(4);
+    if (k === 'arrowup') sel.obj.y = +(sel.obj.y - d / H).toFixed(4); if (k === 'arrowdown') sel.obj.y = +(sel.obj.y + d / H).toFixed(4);
+    render();
+  }
+});
+
+// ───────── preview with the real generator ─────────
+$('#pvClear').onclick = () => { $('#sprites').innerHTML = ''; };
+$('#pvBtn').onclick = async () => {
+  objects ||= Object.fromEntries((await (await fetch('../data/objects.json')).json()).objects.map(o => [o.id, o]));
+  const n = Math.max(1, Math.min(30, +$('#pvLevel').value));
+  const level = await (await fetch(`../levels/level-${String(n).padStart(2, '0')}.json`, { cache: 'no-store' })).json();
+  const seed = Math.floor(Math.random() * 1e6);
+  const r = makeRng(seed);
+  const pool = r.shuffle(Object.values(objects).filter(o => !o.bonus && o.envs.includes(env.id) && env.slots.some(s => o.categories.includes(s.surface))));
+  const total = level.pictures[0].tasks.reduce((a, t) => a + (t.count || 1), 0);
+  const tasks = pool.slice(0, total).map(o => ({ find: o.id }));
+  const out = generatePicture({ picture: { env: env.id, variant: $('#varSel').value, seed, tasks }, level, index: 5, objects, env });
+  const box = $('#sprites'); box.innerHTML = '';
+  for (const p of out.placements) {
+    const img = document.createElement('img'); img.className = 'sprite'; img.src = '../' + objects[p.id].art;
+    img.style.cssText = `left:${p.x - p.w / 2}px;top:${p.y - 0.93 * p.h}px;width:${p.w}px;height:${p.h}px;${p.flip ? 'transform:scaleX(-1);' : ''}${p.role === 'target' ? 'outline:6px solid #FFC94A;border-radius:12px;' : ''}`;
+    box.appendChild(img);
+  }
+  const front = $('#front'); front.style.zIndex = 1;
+  status(`preview: ${out.placements.length} objects, ${out.tasks.length} target tasks (outlined) · ${out.warnings.join('; ') || 'no warnings'}`);
+};
+
+// ───────── export ─────────
+function exportText() {
+  const order = ['id', 'names', 'variants', 'size', 'mood', 'front', 'ambient', 'slots', 'zones', 'anchors'];
+  const outObj = {};
+  for (const k of order) if (env[k] !== undefined) outObj[k] = env[k];
+  for (const k of Object.keys(env)) if (!(k in outObj)) outObj[k] = env[k];
+  return JSON.stringify(outObj, null, 1) + '\n';
+}
+$('#exportBtn').onclick = () => { const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([exportText()], { type: 'application/json' })); a.download = `${env.id}.json`; a.click(); };
+$('#copyBtn').onclick = async () => { await navigator.clipboard.writeText(exportText()); status('JSON copied to the clipboard'); };
+$('#renumBtn').onclick = () => { env.slots.forEach((s, i) => { s.id = `s${i + 1}`; }); render(); };
+
+setZoom(zoom);
+loadEnv('restaurant');
+</script>
+</body>
+</html>
