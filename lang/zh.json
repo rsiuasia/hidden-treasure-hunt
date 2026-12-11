@@ -1,9 +1,23 @@
 {
   "lang": "zh",
   "voice": "zh-TW",
-  "preferVoices": ["Meijia", "美佳"],
+  "preferVoices": [
+    "Meijia",
+    "美佳"
+  ],
   "flag": "🇹🇼",
-  "countNumerals": ["一", "兩", "三", "四", "五", "六", "七", "八", "九", "十"],
+  "countNumerals": [
+    "一",
+    "兩",
+    "三",
+    "四",
+    "五",
+    "六",
+    "七",
+    "八",
+    "九",
+    "十"
+  ],
   "say": {
     "find": "找出{name}！",
     "count": "找出{counted}{name}！",
@@ -19,7 +33,7 @@
     "hint_in": "看看{anchor}裡面！",
     "hint_next_to": "看看{anchor}附近！",
     "hint_behind": "看看{anchor}後面！",
-    "hint_between": "看看{anchor}中間！",
+    "hint_between": "看看{anchor}和{anchor2}中間！",
     "hint_here": "就在這裡！",
     "hint_circle": "就在圓圈裡面！",
     "pictureDone": "全部找到了！",
@@ -32,14 +46,66 @@
     "start": "點一下開始！",
     "intro": "你找得到這些嗎？",
     "explore": "點點看！",
-    "great": ["好棒！", "厲害！", "哇！", "做得好！"]
+    "great": [
+      "好棒！",
+      "厲害！",
+      "哇！",
+      "做得好！"
+    ],
+    "countRelation": "找出{anchor}{relation}的{counted}{name}！",
+    "countBetween": "找出{anchor}和{anchor2}中間的{counted}{name}！",
+    "relationBetween": "找出{anchor}和{anchor2}中間的{name}！",
+    "size": "找出{size}的{name}！",
+    "chest": "寶箱打開了！有新的貼紙！",
+    "stickers": "你的貼紙！",
+    "coinSticker": "金幣貼紙！"
   },
-  "relations": { "under": "下面", "on": "上面", "in": "裡面", "behind": "後面", "next_to": "旁邊", "between": "中間" },
-  "numbers": ["零", "一", "二", "三", "四", "五", "六", "七", "八", "九", "十"],
+  "relations": {
+    "under": "下面",
+    "on": "上面",
+    "in": "裡面",
+    "behind": "後面",
+    "next_to": "旁邊",
+    "between": "中間"
+  },
+  "numbers": [
+    "零",
+    "一",
+    "二",
+    "三",
+    "四",
+    "五",
+    "六",
+    "七",
+    "八",
+    "九",
+    "十"
+  ],
   "ui": {
-    "settings": "家長設定", "language": "語言", "voiceSpeed": "說話速度", "sound": "音效", "little": "小小探險家模式（這位玩家）",
-    "unlockAll": "打開所有關卡", "reset": "重設這位玩家的進度（長按）", "stats": "統計", "close": "關閉",
-    "picturesDone": "完成的圖", "avgHints": "每張圖平均提示次數", "hintsByType": "各題型提示次數", "level": "關卡",
-    "players": ["哥哥", "弟弟", "大人"]
+    "settings": "家長設定",
+    "language": "語言",
+    "voiceSpeed": "說話速度",
+    "sound": "音效",
+    "little": "小小探險家模式（這位玩家）",
+    "unlockAll": "打開所有關卡",
+    "reset": "重設這位玩家的進度（長按）",
+    "stats": "統計",
+    "close": "關閉",
+    "picturesDone": "完成的圖",
+    "avgHints": "每張圖平均提示次數",
+    "hintsByType": "各題型提示次數",
+    "level": "關卡",
+    "players": [
+      "哥哥",
+      "弟弟",
+      "大人"
+    ],
+    "stickerBook": "貼紙本",
+    "coins": "金幣",
+    "chestSets": "寶箱貼紙"
+  },
+  "sizes": {
+    "big": "大",
+    "small": "小"
   }
 }

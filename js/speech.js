@@ -85,11 +85,20 @@ export function anchorName(env, anchorId) {
 
 export function taskSentence(task, env) {
   const S = L().say;
-  const name = objName(task.find);
-  if (task.count > 1) return fmt(S.count, { n: task.count, plural: plural(task.find), name, counter: data.objects[task.find].counter?.[settings.lang] || '', counted: counted(task.find, task.count) });
-  if (task.relation) return fmt(S.relation, { name, relation: L().relations[task.relation.type], anchor: anchorName(env, task.relation.anchor) });
-  if (task.color) return fmt(S.color, { name, color: colorName(task.color) });
-  return fmt(S.find, { name });
+  const rel = task.relation;
+  const v = {
+    name: objName(task.find), n: task.count, plural: plural(task.find), counted: counted(task.find, task.count || 1),
+    counter: data.objects[task.find].counter?.[settings.lang] || '',
+    color: task.color ? colorName(task.color) : '', size: task.size ? L().sizes?.[task.size] || task.size : '',
+    relation: rel ? L().relations[rel.type] : '', anchor: rel ? anchorName(env, rel.anchor) : '', anchor2: rel?.anchor2 ? anchorName(env, rel.anchor2) : '',
+  };
+  const between = rel?.type === 'between';
+  let key = 'find';
+  if (task.count > 1) key = rel ? (between ? 'countBetween' : 'countRelation') : 'count';
+  else if (rel) key = between ? 'relationBetween' : 'relation';
+  else if (task.size) key = 'size';
+  else if (task.color) key = 'color';
+  return fmt(S[key], v);
 }
 
 export const nameOf = (id) => objName(id);
@@ -106,5 +115,5 @@ export function thatsA(id) {
   return say('thatsA', { aname, name });
 }
 export function hintSentence(rel, env) {
-  return say(`hint_${rel.type}`, { anchor: anchorName(env, rel.anchor) });
+  return say(`hint_${rel.type}`, { anchor: anchorName(env, rel.anchor), anchor2: rel.anchor2 ? anchorName(env, rel.anchor2) : '' });
 }

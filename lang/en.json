@@ -1,7 +1,11 @@
 {
   "lang": "en",
   "voice": "en-US",
-  "preferVoices": ["Samantha", "Karen", "Daniel"],
+  "preferVoices": [
+    "Samantha",
+    "Karen",
+    "Daniel"
+  ],
   "flag": "🇺🇸",
   "say": {
     "find": "Find the {name}!",
@@ -18,7 +22,7 @@
     "hint_in": "Look in {anchor}!",
     "hint_next_to": "Look near {anchor}!",
     "hint_behind": "Look behind {anchor}!",
-    "hint_between": "Look between {anchor}!",
+    "hint_between": "Look between {anchor} and {anchor2}!",
     "hint_here": "It's right here!",
     "hint_circle": "It's in the circle!",
     "pictureDone": "You found them all!",
@@ -31,10 +35,42 @@
     "start": "Tap to start!",
     "intro": "Can you find these?",
     "explore": "Tap anything!",
-    "great": ["Great!", "Super!", "Wow!", "Well done!", "Yay!"]
+    "great": [
+      "Great!",
+      "Super!",
+      "Wow!",
+      "Well done!",
+      "Yay!"
+    ],
+    "countRelation": "Find {n} {plural} {relation} {anchor}!",
+    "countBetween": "Find {n} {plural} between {anchor} and {anchor2}!",
+    "relationBetween": "Find the {name} between {anchor} and {anchor2}!",
+    "size": "Find the {size} {name}!",
+    "chest": "The treasure chest is open! New stickers!",
+    "stickers": "Your stickers!",
+    "coinSticker": "A golden coin sticker!"
   },
-  "relations": { "under": "under", "on": "on", "in": "in", "behind": "behind", "next_to": "next to", "between": "between" },
-  "numbers": ["zero", "One", "Two", "Three", "Four", "Five", "Six", "Seven", "Eight", "Nine", "Ten"],
+  "relations": {
+    "under": "under",
+    "on": "on",
+    "in": "in",
+    "behind": "behind",
+    "next_to": "next to",
+    "between": "between"
+  },
+  "numbers": [
+    "zero",
+    "One",
+    "Two",
+    "Three",
+    "Four",
+    "Five",
+    "Six",
+    "Seven",
+    "Eight",
+    "Nine",
+    "Ten"
+  ],
   "ui": {
     "settings": "Grown-up settings",
     "language": "Language",
@@ -49,6 +85,17 @@
     "avgHints": "Average hint steps per picture",
     "hintsByType": "Hint steps by task type",
     "level": "Level",
-    "players": ["Big explorer", "Little explorer", "Grown-up"]
+    "players": [
+      "Big explorer",
+      "Little explorer",
+      "Grown-up"
+    ],
+    "stickerBook": "Sticker book",
+    "coins": "Golden coins",
+    "chestSets": "Treasure chest stickers"
+  },
+  "sizes": {
+    "big": "big",
+    "small": "little"
   }
 }
