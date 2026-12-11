@@ -1,13 +1,13 @@
 // Service worker: caches the app shell on install and each environment's art the first time it is
 // used, so the game works offline. Bump VERSION on every release (see README).
-const VERSION = 'htt-v0.1.0';
+const VERSION = 'htt-v0.2.0';
 const SHELL = [
   './', './index.html', './style.css', './manifest.json',
   './js/main.js', './js/ui.js', './js/hunt.js', './js/scene.js', './js/generator.js', './js/util.js',
   './js/data.js', './js/speech.js', './js/audio.js', './js/progress.js',
   './data/objects.json', './data/colors.json', './data/art-manifest.json', './levels/index.json',
   './lang/en.json', './lang/zh.json', './lang/ja.json', './fonts/fredoka-latin-400-normal.woff2', './fonts/fredoka-latin-600-normal.woff2',
-  './art/ui/xiaoli.svg', './art/ui/xiaoli-sleep.svg', './art/ui/chest.svg', './art/ui/chest-open.svg', './art/ui/grain.png',
+  './art/ui/xiaoli.svg', './art/ui/xiaoli-sleep.svg', './art/objects/coin.svg', './art/ui/chest.svg', './art/ui/chest-open.svg', './art/ui/grain.png',
   './icons/icon.svg', './icons/apple-touch-icon.png',
 ];
 

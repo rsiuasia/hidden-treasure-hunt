@@ -152,6 +152,7 @@ button { font: inherit; color: inherit; border: 0; cursor: pointer; touch-action
 @keyframes hintpulse { 50% { opacity: .55; } }
 .tint { position: absolute; inset: 0; z-index: 8000; pointer-events: none; }
 .tint-night { background: rgba(30, 40, 110, .2); } .tint-sunset { background: rgba(255, 140, 80, .08); }
+.tint-rain { background: rgba(90, 110, 150, .1); } .tint-snow { background: rgba(220, 235, 255, .06); }
 .tint-dusk { background: rgba(200, 120, 160, .07); } .tint-warm { background: rgba(255, 150, 80, .07); }
 .grain { position: absolute; inset: 0; z-index: 8001; pointer-events: none; opacity: .07; background: url('./art/ui/grain.png') repeat; background-size: 256px; mix-blend-mode: multiply; }
 .fx-layer { position: absolute; inset: 0; pointer-events: none; z-index: 10; }
@@ -207,6 +208,31 @@ button { font: inherit; color: inherit; border: 0; cursor: pointer; touch-action
 .celebrate.show { display: grid; animation: fadein .3s; }
 .celebrate img { width: min(50vmin, 360px); animation: bob 1.5s ease-in-out infinite; }
 .celebrate .big-num { position: absolute; font-size: 90px; font-weight: 600; color: var(--gold); text-shadow: 0 4px 0 #B8861A; top: 16%; }
+
+/* ── treasure chests + sticker book ── */
+.island-chest { position: absolute; right: 7%; top: 6%; width: clamp(40px, 7vmin, 64px); background: none; transition: transform .12s; }
+.island-chest img { width: 100%; filter: grayscale(.4) drop-shadow(0 3px 2px rgba(0,0,0,.2)); }
+.island-chest.open img { filter: drop-shadow(0 0 10px rgba(255, 210, 74, .9)); }
+.island-chest.wiggle { animation: wiggle .5s; }
+.chest-overlay { position: absolute; inset: 0; z-index: 90; background: rgba(255, 249, 238, .85); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px; }
+.chest-overlay[hidden] { display: none; }
+.chest-big { width: min(44vmin, 340px); animation: bob 1.6s ease-in-out infinite; }
+.chest-stickers { display: flex; gap: 24px; }
+.chest-stickers img { width: min(18vmin, 140px); animation: popup .6s cubic-bezier(.3, 1.6, .5, 1) both; filter: drop-shadow(0 0 14px rgba(255, 210, 74, .9)); }
+@keyframes popup { from { transform: translateY(120px) scale(.2); opacity: 0; } }
+.book { position: absolute; inset: calc(90px + var(--safe-t)) 0 0 0; overflow-y: auto; -webkit-overflow-scrolling: touch; touch-action: pan-y;
+  padding: 0 calc(24px + var(--safe-r)) calc(30px + var(--safe-b)) calc(24px + var(--safe-l)); }
+.book-sec { background: var(--frost); border-radius: 28px; padding: 14px 18px 18px; margin-bottom: 18px; box-shadow: var(--clay); }
+.book-sec h3 { margin: 0 0 10px; display: flex; align-items: center; gap: 10px; font-size: 24px; font-weight: 600; }
+.book-sec h3 .env-ico { width: 64px; height: 48px; object-fit: cover; border-radius: 10px; border: 3px solid #fff; }
+.book-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(78px, 1fr)); gap: 10px; }
+.sticker { aspect-ratio: 1; border-radius: 20px; background: rgba(255,255,255,.7); padding: 8px; position: relative; transition: transform .12s; }
+.sticker img { width: 100%; height: 100%; object-fit: contain; filter: brightness(0) opacity(.12); pointer-events: none; }
+.sticker.on { background: #fff; box-shadow: 0 3px 0 rgba(0,0,0,.08); }
+.sticker.on img { filter: none; }
+.sticker.on:active { transform: scale(.9); }
+.sticker.gold.on { background: #FFF6D0; }
+.sticker.coin::after { content: attr(data-n); position: absolute; right: 4px; bottom: 2px; font-size: 13px; font-weight: 600; color: #A8781A; }
 
 /* ── rest ── */
 .rest-wrap { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 40px; }

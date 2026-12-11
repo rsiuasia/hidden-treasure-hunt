@@ -1,5 +1,5 @@
 // Screens: title, treasure map, level, hunt (+ done sheet, explore), rest, grown-up settings.
-import { data, getLevel, getBuiltLevels, getLang, bgUrl } from './data.js';
+import { data, getLevel, getBuiltLevels, getLang, bgUrl, getEnv, objectUrl } from './data.js';
 import { speak, stopSpeech, say, nameOf, configureSpeech, hasVoice, ui } from './speech.js';
 import { sfxTap, sfxSparkle, sfxWhoosh, setSoundEnabled } from './audio.js';
 import * as progress from './progress.js';
@@ -18,6 +18,9 @@ const ISLANDS = [
 const STONE_POS = [[20, 66], [35, 42], [52, 64], [68, 40], [82, 64]];
 const AVATARS = { kid1: '👦', kid2: '🧒', grownup: '🧑' };
 const LANGS = ['en', 'zh', 'ja'];
+const ENV_IDS = ['restaurant', 'beach', 'hokkaido', 'nightmarket', 'station', 'farm', 'forest', 'park', 'home', 'harbour'];
+/** Each island's treasure chest holds a set of golden stickers. */
+const CHEST_SETS = [['apple', 'flower', 'butterfly'], ['fish', 'boat', 'bucket'], ['duck', 'ball', 'balloon'], ['bird', 'umbrella', 'kite'], ['car', 'hat', 'cup'], ['teapot', 'mitten', 'boot']];
 
 let scene, hunt, built = new Set();
 let cur = { level: 1, levelData: null, index: 0 };
@@ -56,6 +59,8 @@ export async function initUI() {
   $('#exploreNext').addEventListener('click', nextPicture);
   $('#closeSettings').addEventListener('click', closeSettings);
   $('#resumeBtn').addEventListener('click', resume);
+  $('#bookBtn').addEventListener('click', () => { sfxTap(); openBook(); });
+  $('#chestOverlay').addEventListener('click', () => { $('#chestOverlay').hidden = true; });
   holdButton($('#resetBtn'), 2000, () => { progress.resetPlayer(); closeSettings(); });
   applySettings();
 }
@@ -98,6 +103,13 @@ export function openMap() {
       const level = ii * 5 + k + 1;
       el.appendChild(stoneFor(level, isl, STONE_POS[k]));
     }
+    const chest = document.createElement('button');
+    const open = progress.chestOpened(ii);
+    chest.className = 'island-chest' + (open ? ' open' : '');
+    chest.innerHTML = `<img src="./art/ui/${open ? 'chest-open' : 'chest'}.svg" alt="">`;
+    chest.setAttribute('aria-label', 'Treasure chest');
+    chest.addEventListener('click', () => { sfxTap(); if (open) showChest(ii, false); else { chest.classList.remove('wiggle'); void chest.offsetWidth; chest.classList.add('wiggle'); } });
+    el.appendChild(chest);
     wrap.appendChild(el);
   });
 }
@@ -191,16 +203,53 @@ function showDone({ stars, wonNow, tasks, srcs }) {
       await speak(nameOf(tasks[i].find));
       imgs[i].classList.remove('say');
     }
-    if (wonNow) celebrate();
+    if (wonNow) await celebrate();
+    const island = Math.floor((cur.level - 1) / 5);
+    if (wonNow && progress.islandComplete(island) && !progress.chestOpened(island)) { progress.openChest(island); showChest(island, true); }
   })();
+}
+/** Chest overlay: the island's golden sticker set pops out. */
+async function showChest(island, fresh) {
+  const box = $('#chestStickers'); box.innerHTML = '';
+  for (const [i, id] of CHEST_SETS[island].entries()) {
+    const im = new Image(); im.alt = ''; im.src = await objectUrl(id, 'gold');
+    im.style.animationDelay = `${0.4 + i * 0.25}s`;
+    im.addEventListener('click', (e) => { e.stopPropagation(); speak(nameOf(id)); });
+    box.appendChild(im);
+  }
+  $('#chestOverlay').hidden = false;
+  sfxSparkle();
+  if (fresh) speak(say('chest'));
+}
+
+// ───────── sticker book ─────────
+async function openBook() {
+  show('stickers');
+  const got = progress.stickers();
+  const book = $('#book'); book.innerHTML = '';
+  $('#stickerCount').textContent = Object.keys(got).length;
+  speak(say('stickers'));
+  const section = (title, icon) => { const s = document.createElement('section'); s.className = 'book-sec'; s.innerHTML = `<h3>${icon}<span>${title}</span></h3><div class="book-grid"></div>`; book.appendChild(s); return s.querySelector('.book-grid'); };
+  const tile = (src, on, onTap, extra = '') => { const b = document.createElement('button'); b.className = 'sticker' + (on ? ' on' : '') + extra; b.innerHTML = `<img src="${src}" alt="" draggable="false">`; b.addEventListener('click', () => { sfxTap(); if (on) onTap(); }); return b; };
+  // golden coins (one per level) and chest sets first: they're the special ones
+  const coins = section(ui('coins'), '🪙');
+  for (let lv = 1; lv <= 30; lv++) { const t = tile('./art/objects/coin.svg', progress.hasCoin(lv), () => speak(say('coinSticker')), ' coin'); t.dataset.n = lv; coins.appendChild(t); }
+  const chests = section(ui('chestSets'), '👑');
+  for (const [ii, set] of CHEST_SETS.entries()) for (const id of set) chests.appendChild(tile(await objectUrl(id, 'gold'), progress.chestOpened(ii), () => speak(nameOf(id)), ' gold'));
+  const lang = progress.player().lang;
+  for (const envId of ENV_IDS) {
+    const env = await getEnv(envId);
+    const grid = section(env.names[lang] || env.names.en, `<img class="env-ico" src="${bgUrl(envId, env.variants[0])}" alt="">`);
+    for (const o of Object.values(data.objects).filter(x => !x.bonus && x.envs.includes(envId))) grid.appendChild(tile('./' + o.art, !!got[o.id], () => speak(nameOf(o.id))));
+  }
 }
 function celebrate() {
   const c = $('#celebrate');
   $('#celebrateNum').textContent = cur.level;
   c.classList.add('show');
   sfxSparkle();
-  speak(say('wonLevel', { n: cur.level })).then(() => setTimeout(() => c.classList.remove('show'), 800));
   c.onclick = () => c.classList.remove('show');
+  return speak(say('wonLevel', { n: cur.level })).then(() => new Promise(res => setTimeout(() => { c.classList.remove('show'); res(); }, 800)));
 }
 function startExplore() {
   sfxTap();

@@ -39,6 +39,7 @@
       <div class="avatars" id="avatars"></div>
       <div class="pill stars-pill">⭐ <span id="starCount">0</span></div>
       <button class="round resume" id="resumeBtn" aria-label="Keep playing" hidden>▶</button>
+      <button class="round" id="bookBtn" aria-label="Sticker book">📒</button>
       <div class="flags" id="flags"></div>
       <button class="round gear" id="gearBtn" aria-label="Grown-up settings (hold)">⚙️</button>
       <button class="round exit" data-exit aria-label="Exit (hold)">✖<i class="hold-ring"></i></button>
@@ -83,6 +84,24 @@
     </div>
     <div class="celebrate" id="celebrate"><img src="./art/ui/chest-open.svg" alt=""><div class="big-num" id="celebrateNum"></div></div>
   </section>
+
+  <!-- Sticker book -->
+  <section class="screen" id="screen-stickers">
+    <div class="sky-bg"></div>
+    <header class="topbar">
+      <button class="round home" data-home aria-label="Home">🏠</button>
+      <div class="level-badge">📒 <span id="stickerCount">0</span></div>
+      <div class="spacer"></div>
+      <button class="round exit" data-exit aria-label="Exit (hold)">✖<i class="hold-ring"></i></button>
+    </header>
+    <div class="book scroll" id="book"></div>
+  </section>
+
+  <!-- Treasure chest (an island is complete) -->
+  <div class="chest-overlay" id="chestOverlay" hidden>
+    <img class="chest-big" src="./art/ui/chest-open.svg" alt="">
+    <div class="chest-stickers" id="chestStickers"></div>
+  </div>
 
   <!-- Rest screen -->
   <section class="screen" id="screen-rest">

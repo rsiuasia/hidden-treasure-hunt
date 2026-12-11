@@ -66,7 +66,14 @@ export function savePartial(level, idx, little, uids, hints) {
   save();
 }
 export const getPartial = (level, idx, little) => player().partial[picKey(level, idx) + (little ? 'L' : '')] || null;
-export function addCoin() { player().coins++; save(); }
+/** Golden coin of a level's treasure picture (one bonus sticker per level). */
+export function addCoin(level) { const p = player(); p.coinLevels ||= {}; if (!p.coinLevels[level]) { p.coinLevels[level] = true; p.coins = Object.keys(p.coinLevels).length; save(); } }
+export const hasCoin = (level) => !!player().coinLevels?.[level];
+/** An island is complete when its 5 levels are won; its chest opens once. */
+export const islandComplete = (island) => [1, 2, 3, 4, 5].every(k => isWon(island * 5 + k));
+export const chestOpened = (island) => !!player().chests?.[island];
+export function openChest(island) { const p = player(); p.chests ||= {}; p.chests[island] = true; save(); }
+export const stickers = () => player().stickers;
 
 export function stats() {
   const p = player();

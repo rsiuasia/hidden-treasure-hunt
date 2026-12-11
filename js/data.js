@@ -44,6 +44,7 @@ export async function getLang(code) {
 // ── art resolution: prefer a dropped-in raster (.webp/.png) listed in data/art-manifest.json ──
 const raster = (svgPath) => data.artManifest.raster?.[svgPath] || null;
 export const bgUrl = (env, variant) => { const p = `art/scenes/${env}/${variant}.svg`; return './' + (raster(p) || p); };
+export const frontUrl = (env, variant) => { const p = `art/scenes/${env}/${variant}-front.svg`; return './' + (raster(p) || p); };
 
 const blobCache = new Map();
 const svgText = new Map();

@@ -30,7 +30,7 @@ export class SceneView {
   get S() { return this.base * this.k; }
 
   /** Build the picture. placements must be sorted back-to-front. */
-  async load({ bg, size, placements, objects, srcs, tint, mood }) {
+  async load({ bg, size, placements, objects, srcs, tint, mood, front }) {
     this.size = size;
     this.placements = placements;
     this.objects = objects;
@@ -50,11 +50,18 @@ export class SceneView {
       img.className = 'obj'; img.draggable = false; img.alt = '';
       img.src = srcs[p.uid];
       const top = p.y - 0.93 * p.h;
-      img.style.cssText = `left:${(p.x - p.w / 2).toFixed(1)}px;top:${top.toFixed(1)}px;width:${p.w.toFixed(1)}px;height:${p.h.toFixed(1)}px;z-index:${i + 1}`;
+      img.style.cssText = `left:${(p.x - p.w / 2).toFixed(1)}px;top:${top.toFixed(1)}px;width:${p.w.toFixed(1)}px;height:${p.h.toFixed(1)}px;z-index:${2 * (i + 1)}`;
       if (p.flip) img.classList.add('flip');
       frag.appendChild(img);
       this.els.set(p.uid, img);
     });
+    // foreground layer (bushes, crates, …): drawn in front of everything at or behind its depth
+    if (front) {
+      const f = new Image();
+      f.className = 'bg front'; f.src = front.url; f.draggable = false; f.width = W; f.height = H;
+      f.style.zIndex = 2 * placements.filter(p => p.z < front.z).length + 1;
+      frag.appendChild(f);
+    }
     w.appendChild(frag);
     // marks layer (found rings, hint circle) in scene coordinates
     this.marks = document.createElementNS(SVGNS, 'svg');

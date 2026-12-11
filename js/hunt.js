@@ -1,11 +1,11 @@
 // Hunt rules for one picture: tray, finding, counting, hints, anti-mashing, stars, explore mode.
 import { generatePicture } from './generator.js';
-import { data, getEnv, bgUrl, objectUrl, preloadImages } from './data.js';
+import { data, getEnv, bgUrl, frontUrl, objectUrl, preloadImages } from './data.js';
 import { speak, taskSentence, nameOf, say, numberWord, pluralOf, countedOf, thatsA, hintSentence } from './speech.js';
 import { sfxTap, sfxFound, sfxRipple, sfxJingle, sfxWhoosh } from './audio.js';
 import * as progress from './progress.js';
 
-const TINTS = { evening: 'warm', sunset: 'sunset', dusk: 'dusk', night: 'night' };
+const TINTS = { evening: 'warm', sunset: 'sunset', dusk: 'dusk', night: 'night', rain: 'rain', snow: 'snow' };
 
 export class Hunt {
   constructor({ scene, tray, hintBtn, sayBtn, peek, onDone }) {
@@ -38,7 +38,7 @@ export class Hunt {
     const srcs = {};
     await Promise.all(out.placements.map(async q => { srcs[q.uid] = await objectUrl(q.id, q.color); }));
     await preloadImages(Object.values(srcs));
-    await this.scene.load({ bg: bgUrl(picture.env, picture.variant), size: out.size, placements: out.placements, objects: data.objects, srcs, tint: TINTS[picture.variant], mood: env.mood });
+    await this.scene.load({ bg: bgUrl(picture.env, picture.variant), size: out.size, placements: out.placements, objects: data.objects, srcs, tint: TINTS[picture.variant], mood: env.mood, front: out.front && { url: frontUrl(picture.env, picture.variant), z: out.front.z } });
     this.srcs = srcs;
     // restore a half-done picture
     const part = progress.getPartial(levelNum, index, little);
@@ -117,7 +117,7 @@ export class Hunt {
     const p = this.scene.pick(x, y, q => this.isActiveTarget(q) || q.role === 'coin' && !this.coinFound);
     if (p && this.isActiveTarget(p)) return this.foundTarget(p, cx, cy);
     if (p && p.role === 'coin' && !this.coinFound) {
-      this.coinFound = true; progress.addCoin();
+      this.coinFound = true; progress.addCoin(this.levelNum);
       sfxFound(); this.scene.sparkle(cx, cy); this.scene.ring(p);
       return speak(say('coin'));
     }
