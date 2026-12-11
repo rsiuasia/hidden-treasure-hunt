@@ -152,6 +152,24 @@
    ]
   ]
  },
+ "ambient": [
+  {
+   "type": "cloud",
+   "x": 0.4026,
+   "y": 0.1563,
+   "w": 0.1098,
+   "variants": [
+    "morning",
+    "sunset"
+   ]
+  },
+  {
+   "type": "snow",
+   "variants": [
+    "snow"
+   ]
+  }
+ ],
  "slots": [
   {
    "id": "s1",

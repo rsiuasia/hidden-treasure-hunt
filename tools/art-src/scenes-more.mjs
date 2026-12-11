@@ -558,13 +558,13 @@ const hbData = () => buildData('harbour', [
 ], 1111);
 
 const ENVS = [
-  { id: 'nightmarket', names: N('Night Market', '夜市', 'よいち'), variants: ['evening', 'night'], draw: nightmarket, front: nmFront, data: nmData, mood: '#3A3A6A' },
-  { id: 'station', names: N('Station & Town', '車站和小鎮', 'えきと まち'), variants: ['day', 'rain', 'evening'], draw: station, front: stFront, data: stData, mood: '#E8DCC8' },
-  { id: 'farm', names: N('Farm', '農場', 'ぼくじょう'), variants: ['morning', 'sunset', 'snow'], draw: farm, front: fmFront, data: fmData, mood: '#CFE8B8' },
-  { id: 'forest', names: N('Forest', '森林', 'もり'), variants: ['day', 'autumn', 'night'], draw: forest, front: frFront, data: frData, mood: '#BFDDB0' },
-  { id: 'park', names: N('Park', '公園', 'こうえん'), variants: ['day', 'sunset', 'snow'], draw: park, front: pkFront, data: pkData, mood: '#CFE8B8' },
+  { id: 'nightmarket', names: N('Night Market', '夜市', 'よいち'), variants: ['evening', 'night'], draw: nightmarket, front: nmFront, data: nmData, mood: '#3A3A6A' , ambient: [{ type: 'steam', x: 375, y: 1040, w: 260 }, { type: 'steam', x: 1705, y: 1040, w: 200 }] },
+  { id: 'station', names: N('Station & Town', '車站和小鎮', 'えきと まち'), variants: ['day', 'rain', 'evening'], draw: station, front: stFront, data: stData, mood: '#E8DCC8' , ambient: [{ type: 'cloud', x: 1900, y: 150, w: 300, variants: ['day', 'evening'] }, { type: 'rain', variants: ['rain'] }] },
+  { id: 'farm', names: N('Farm', '農場', 'ぼくじょう'), variants: ['morning', 'sunset', 'snow'], draw: farm, front: fmFront, data: fmData, mood: '#CFE8B8' , ambient: [{ type: 'cloud', x: 1100, y: 320, w: 300, variants: ['morning', 'sunset'] }, { type: 'snow', variants: ['snow'] }] },
+  { id: 'forest', names: N('Forest', '森林', 'もり'), variants: ['day', 'autumn', 'night'], draw: forest, front: frFront, data: frData, mood: '#BFDDB0' , ambient: [{ type: 'fireflies', x: 0, y: 900, w: W, h: 1100, variants: ['night'] }, { type: 'leaves', variants: ['autumn'] }] },
+  { id: 'park', names: N('Park', '公園', 'こうえん'), variants: ['day', 'sunset', 'snow'], draw: park, front: pkFront, data: pkData, mood: '#CFE8B8' , ambient: [{ type: 'cloud', x: 900, y: 380, w: 280, variants: ['day', 'sunset'] }, { type: 'steam', x: 2300, y: 990, w: 160, kind: 'spray', variants: ['day', 'sunset'] }, { type: 'snow', variants: ['snow'] }] },
   { id: 'home', names: N('Home', '家裡', 'おうち'), variants: ['day', 'night'], draw: home, front: hmFront, data: hmData, mood: '#F2E0D0' },
-  { id: 'harbour', names: N('Harbour', '港口和海底', 'みなとと うみの なか'), variants: ['day', 'sunset'], draw: harbour, front: hbFront, data: hbData, mood: '#9CD0E0' },
+  { id: 'harbour', names: N('Harbour', '港口和海底', 'みなとと うみの なか'), variants: ['day', 'sunset'], draw: harbour, front: hbFront, data: hbData, mood: '#9CD0E0' , ambient: [{ type: 'waves', x: 0, y: 840, w: W, h: 60 }, { type: 'bubbles', x: 200, y: 1000, w: 2300, h: 850 }, { type: 'cloud', x: 1600, y: 330, w: 280 }] },
 ];
 for (const e of ENVS) writeEnv(e);
 void lt;

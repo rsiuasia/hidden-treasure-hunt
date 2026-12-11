@@ -11,6 +11,7 @@ const TABLES = [
   { id: 'table1', cx: 620, cy: 1330, rx: 420, ry: 110, foot: 1690, cloth: '#FFF6E6' },
   { id: 'table2', cx: 1760, cy: 1500, rx: 470, ry: 120, foot: 1830, cloth: '#FFE48A' },
 ];
+const LANTERN_X = [420, 1360, 2300];
 function restaurant(v) {
   const ev = v === 'evening';
   const r = rng(11);
@@ -44,15 +45,8 @@ function restaurant(v) {
   // shelf
   s += `<rect x="2070" y="300" width="600" height="700" rx="18" fill="#E6C49A" stroke="#C8A070" stroke-width="6"/>`;
   for (const y of [560, 880]) s += `<rect x="2060" y="${y}" width="620" height="32" rx="8" ${pp('#A86A44', 5)}/><path d="M2110 ${y + 32} L2140 ${y + 70} M2620 ${y + 32} L2590 ${y + 70}" stroke="#8A5A3C" stroke-width="12"/>`;
-  // lanterns
-  for (const [x, y] of [[420, 240], [1360, 200], [2300, 230]]) {
-    if (ev) s += `<circle cx="${x}" cy="${y}" r="260" fill="url(#glow)"/>`;
-    s += `<path d="M${x} 110 L${x} ${y - 90}" stroke="#7A3A2C" stroke-width="6"/>`;
-    s += `<ellipse cx="${x}" cy="${y}" rx="78" ry="95" ${pp(ev ? '#FF6A4A' : '#E8473A', 7)}/>`;
-    s += `<path d="M${x - 40} ${y - 85} Q${x - 70} ${y} ${x - 40} ${y + 85} M${x} ${y - 95} L${x} ${y + 95} M${x + 40} ${y - 85} Q${x + 70} ${y} ${x + 40} ${y + 85}" fill="none" stroke="#B8302A" stroke-width="5"/>`;
-    s += `<rect x="${x - 40}" y="${y - 108}" width="80" height="24" rx="6" fill="#E8B84A"/><rect x="${x - 40}" y="${y + 84}" width="80" height="24" rx="6" fill="#E8B84A"/>`;
-    s += `<path d="M${x} ${y + 108} L${x} ${y + 170}" stroke="#E8B84A" stroke-width="10"/>`;
-  }
+  // lanterns are a separate swaying sprite (ambient layer); only their warm glow is painted here
+  if (ev) for (const x of LANTERN_X) s += `<circle cx="${x}" cy="260" r="260" fill="url(#glow)"/>`;
   // floor
   s += `<rect y="1268" width="${W}" height="${H - 1268}" fill="url(#floor)"/>`;
   for (let i = -8; i <= 8; i++) s += `<path d="M${1366 + i * 120} 1268 L${1366 + i * 420} ${H}" stroke="#8A5A3C" stroke-width="5" opacity=".35"/>`;
@@ -269,8 +263,11 @@ const hokkaidoData = () => buildData('hokkaido', [
 
 // ───────────────────────── write ─────────────────────────
 const ENVS = [
-  { id: 'restaurant', names: { en: 'Dim Sum Restaurant', zh: '港式飲茶', ja: 'ちゅうかりょうりや' }, variants: ['day', 'evening'], draw: restaurant, data: restaurantData, mood: '#F3D9B5' },
-  { id: 'beach', names: { en: 'Beach', zh: '海邊', ja: 'うみ' }, variants: ['morning', 'sunset', 'night'], draw: beach, data: beachData, mood: '#BFE6EA' },
-  { id: 'hokkaido', names: { en: 'Snowy Village', zh: '北海道雪村', ja: 'ゆきの むら' }, variants: ['day', 'dusk', 'night'], draw: hokkaido, data: hokkaidoData, mood: '#DCE8F6' },
+  { id: 'restaurant', names: { en: 'Dim Sum Restaurant', zh: '港式飲茶', ja: 'ちゅうかりょうりや' }, variants: ['day', 'evening'], draw: restaurant, data: restaurantData, mood: '#F3D9B5',
+    ambient: [...LANTERN_X.map((x, i) => ({ type: 'lantern', x: x - 100, y: 110, w: 200, delay: i * 0.7 }))] },
+  { id: 'beach', names: { en: 'Beach', zh: '海邊', ja: 'うみ' }, variants: ['morning', 'sunset', 'night'], draw: beach, data: beachData, mood: '#BFE6EA',
+    ambient: [{ type: 'waves', x: 0, y: 1185, w: W, h: 60 }, { type: 'cloud', x: 1300, y: 200, w: 320, variants: ['morning', 'sunset'] }, { type: 'cloud', x: 300, y: 450, w: 220, variants: ['morning'] }] },
+  { id: 'hokkaido', names: { en: 'Snowy Village', zh: '北海道雪村', ja: 'ゆきの むら' }, variants: ['day', 'dusk', 'night'], draw: hokkaido, data: hokkaidoData, mood: '#DCE8F6',
+    ambient: [{ type: 'steam', x: 420, y: 1740, w: 320 }, { type: 'cloud', x: 1200, y: 420, w: 260, variants: ['day'] }, { type: 'snow' }] },
 ];
 for (const e of ENVS) writeEnv(e);

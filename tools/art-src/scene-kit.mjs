@@ -68,6 +68,9 @@ export function writeEnv(e) {
   }
   const d = e.data();
   const front = e.front ? { depth: e.front.depth, shapes: e.front.shapes.map(s => s.map(([x, y]) => [+(x / W).toFixed(4), +(y / H).toFixed(4)])) } : undefined;
-  write(`data/environments/${e.id}.json`, JSON.stringify({ id: e.id, names: e.names, variants: e.variants, size: [W, H], mood: e.mood, ...(front ? { front } : {}), ...d }, null, 1) + '\n');
+  // ambient motion: world-space pieces (x, y, w, h in scene px → fractions) and screen-space weather
+  const ambient = (e.ambient || []).map(a => ({ ...a, ...(a.x != null ? { x: +(a.x / W).toFixed(4) } : {}), ...(a.y != null ? { y: +(a.y / H).toFixed(4) } : {}),
+    ...(a.w != null ? { w: +(a.w / W).toFixed(4) } : {}), ...(a.h != null ? { h: +(a.h / H).toFixed(4) } : {}) }));
+  write(`data/environments/${e.id}.json`, JSON.stringify({ id: e.id, names: e.names, variants: e.variants, size: [W, H], mood: e.mood, ...(front ? { front } : {}), ...(ambient.length ? { ambient } : {}), ...d }, null, 1) + '\n');
   console.log(e.id.padEnd(12), 'slots', String(d.slots.length).padStart(3), 'zones', String(d.zones.length).padStart(3), 'anchors', d.anchors.length);
 }

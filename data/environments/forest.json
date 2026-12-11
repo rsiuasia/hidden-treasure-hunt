@@ -38,6 +38,24 @@
    ]
   ]
  },
+ "ambient": [
+  {
+   "type": "fireflies",
+   "x": 0,
+   "y": 0.4395,
+   "w": 1,
+   "h": 0.5371,
+   "variants": [
+    "night"
+   ]
+  },
+  {
+   "type": "leaves",
+   "variants": [
+    "autumn"
+   ]
+  }
+ ],
  "slots": [
   {
    "id": "s1",

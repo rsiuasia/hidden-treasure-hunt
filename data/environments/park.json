@@ -38,6 +38,35 @@
    ]
   ]
  },
+ "ambient": [
+  {
+   "type": "cloud",
+   "x": 0.3294,
+   "y": 0.1855,
+   "w": 0.1025,
+   "variants": [
+    "day",
+    "sunset"
+   ]
+  },
+  {
+   "type": "steam",
+   "x": 0.8419,
+   "y": 0.4834,
+   "w": 0.0586,
+   "kind": "spray",
+   "variants": [
+    "day",
+    "sunset"
+   ]
+  },
+  {
+   "type": "snow",
+   "variants": [
+    "snow"
+   ]
+  }
+ ],
  "slots": [
   {
    "id": "s1",

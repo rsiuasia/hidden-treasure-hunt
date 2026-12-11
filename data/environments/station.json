@@ -38,6 +38,24 @@
    ]
   ]
  },
+ "ambient": [
+  {
+   "type": "cloud",
+   "x": 0.6955,
+   "y": 0.0732,
+   "w": 0.1098,
+   "variants": [
+    "day",
+    "evening"
+   ]
+  },
+  {
+   "type": "rain",
+   "variants": [
+    "rain"
+   ]
+  }
+ ],
  "slots": [
   {
    "id": "s1",

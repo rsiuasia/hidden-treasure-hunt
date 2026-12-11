@@ -38,7 +38,8 @@ export class Hunt {
     const srcs = {};
     await Promise.all(out.placements.map(async q => { srcs[q.uid] = await objectUrl(q.id, q.color); }));
     await preloadImages(Object.values(srcs));
-    await this.scene.load({ bg: bgUrl(picture.env, picture.variant), size: out.size, placements: out.placements, objects: data.objects, srcs, tint: TINTS[picture.variant], mood: env.mood, front: out.front && { url: frontUrl(picture.env, picture.variant), z: out.front.z } });
+    await this.scene.load({ bg: bgUrl(picture.env, picture.variant), size: out.size, placements: out.placements, objects: data.objects, srcs, tint: TINTS[picture.variant], mood: env.mood, front: out.front && { url: frontUrl(picture.env, picture.variant), z: out.front.z },
+      ambient: (env.ambient || []).filter(a => !a.variants || a.variants.includes(picture.variant)) });
     this.srcs = srcs;
     // restore a half-done picture
     const part = progress.getPartial(levelNum, index, little);
@@ -250,8 +251,17 @@ export class Hunt {
   }
   stop() { clearTimeout(this.idleT); clearTimeout(this.pauseT); this.done = true; }
 
+  /** Warm up the next picture (background, foreground layer, every sprite) while this one is played. */
   preloadNext() {
     const next = this.level.pictures[this.index + 1];
-    if (next) preloadImages([bgUrl(next.env, next.variant)]);
+    if (!next) return;
+    const idle = window.requestIdleCallback || ((f) => setTimeout(f, 1500));
+    idle(async () => {
+      const env = await getEnv(next.env);
+      const out = generatePicture({ picture: next, level: this.level, index: this.index + 1, objects: data.objects, env, opts: { little: this.little } });
+      const urls = [bgUrl(next.env, next.variant), ...(env.front ? [frontUrl(next.env, next.variant)] : [])];
+      for (const key of new Set(out.placements.map(q => `${q.id}|${q.color || ''}`))) { const [id, c] = key.split('|'); urls.push(await objectUrl(id, c || null)); }
+      preloadImages(urls);
+    });
   }
 }

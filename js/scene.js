@@ -7,6 +7,9 @@ import { hitShape } from './generator.js';
 const SVGNS = 'http://www.w3.org/2000/svg';
 const MIN_HIT_CSS = 28; // half of the 56 × 56 CSS px minimum target
 const TAP_MOVE = 10, TAP_MS = 350, DOUBLE_MS = 300;
+/** Objects that get a little curl of steam. */
+const STEAMY = new Set(['steamer', 'ramen', 'teacup', 'teapot', 'shavedice']);
+const MAX_STEAM = 6;
 
 export class SceneView {
   constructor(viewport) {
@@ -14,6 +17,9 @@ export class SceneView {
     this.world = document.createElement('div');
     this.world.className = 'world';
     this.vp.appendChild(this.world);
+    this.weather = document.createElement('div');
+    this.weather.className = 'weather';
+    this.vp.appendChild(this.weather);
     this.fx = document.createElement('div');
     this.fx.className = 'fx-layer';
     this.vp.appendChild(this.fx);
@@ -30,7 +36,7 @@ export class SceneView {
   get S() { return this.base * this.k; }
 
   /** Build the picture. placements must be sorted back-to-front. */
-  async load({ bg, size, placements, objects, srcs, tint, mood, front }) {
+  async load({ bg, size, placements, objects, srcs, tint, mood, front, ambient = [] }) {
     this.size = size;
     this.placements = placements;
     this.objects = objects;
@@ -40,26 +46,40 @@ export class SceneView {
     w.style.width = W + 'px'; w.style.height = H + 'px';
     this.vp.style.background = mood || '#EAF2FB';
     const bgImg = new Image();
-    bgImg.className = 'bg'; bgImg.src = bg; bgImg.draggable = false;
+    bgImg.className = 'bg'; bgImg.src = bg; bgImg.draggable = false; bgImg.decoding = 'async';
     bgImg.width = W; bgImg.height = H;
     w.appendChild(bgImg);
     this.els = new Map();
     const frag = document.createDocumentFragment();
+    let steam = 0;
     placements.forEach((p, i) => {
       const img = new Image();
-      img.className = 'obj'; img.draggable = false; img.alt = '';
+      img.className = 'obj'; img.draggable = false; img.alt = ''; img.decoding = 'async';
       img.src = srcs[p.uid];
       const top = p.y - 0.93 * p.h;
-      img.style.cssText = `left:${(p.x - p.w / 2).toFixed(1)}px;top:${top.toFixed(1)}px;width:${p.w.toFixed(1)}px;height:${p.h.toFixed(1)}px;z-index:${2 * (i + 1)}`;
+      img.style.cssText = `left:${(p.x - p.w / 2).toFixed(1)}px;top:${top.toFixed(1)}px;width:${p.w.toFixed(1)}px;height:${p.h.toFixed(1)}px;z-index:${3 * (i + 1)}`;
       if (p.flip) img.classList.add('flip');
       frag.appendChild(img);
       this.els.set(p.uid, img);
+      if (STEAMY.has(p.id) && steam < MAX_STEAM) { // a curl of steam just above it
+        steam++;
+        frag.appendChild(this.ambientEl({ type: 'steam', small: true }, p.x - p.w * 0.35, top - p.h * 0.55, p.w * 0.7, p.h * 0.7, 3 * (i + 1) + 1, i * 0.37));
+      }
     });
+    // ambient motion pieces (clouds, lanterns, waves, steam, bubbles, fireflies) in scene coordinates
+    for (const [k, a] of ambient.entries()) {
+      if (['snow', 'rain', 'leaves'].includes(a.type)) continue;
+      frag.appendChild(this.ambientEl(a, a.x * W, a.y * H, (a.w || 0.1) * W, (a.h || 0) * H, a.type === 'fireflies' ? 8500 : 1, a.delay ?? k * 0.9));
+    }
+    // weather in screen space (cheap: one small tiled layer moved by transform)
+    const wx = ambient.find(a => ['snow', 'rain', 'leaves'].includes(a.type));
+    this.weather.className = 'weather' + (wx ? ' ' + wx.type : '');
+    this.weather.innerHTML = wx ? '<i class="w1"></i><i class="w2"></i>' : '';
     // foreground layer (bushes, crates, …): drawn in front of everything at or behind its depth
     if (front) {
       const f = new Image();
       f.className = 'bg front'; f.src = front.url; f.draggable = false; f.width = W; f.height = H;
-      f.style.zIndex = 2 * placements.filter(p => p.z < front.z).length + 1;
+      f.style.zIndex = 3 * placements.filter(p => p.z < front.z).length + 2;
       frag.appendChild(f);
     }
     w.appendChild(frag);
@@ -78,6 +98,32 @@ export class SceneView {
     w.appendChild(grain);
     await bgImg.decode().catch(() => {});
     this.fit(false);
+  }
+
+  /** One ambient piece. CSS animates it (transform/opacity only); it never takes taps. */
+  ambientEl(a, x, y, w, h, z, delay) {
+    const el = document.createElement('div');
+    el.className = `amb amb-${a.type}${a.small ? ' small' : ''}${a.kind ? ' ' + a.kind : ''}`;
+    el.style.cssText = `left:${x.toFixed(0)}px;top:${y.toFixed(0)}px;width:${w.toFixed(0)}px;${h ? `height:${h.toFixed(0)}px;` : ''}z-index:${z};--d:${(-delay).toFixed(2)}s`;
+    if (a.type === 'lantern') el.innerHTML = '<img src="./art/ui/lantern.svg" alt="" draggable="false">';
+    else if (a.type === 'steam') el.innerHTML = '<i></i><i></i><i></i>';
+    else if (a.type === 'waves') el.innerHTML = '<i></i>';
+    else if (a.type === 'bubbles' || a.type === 'fireflies') {
+      for (let i = 0; i < (a.type === 'bubbles' ? 14 : 22); i++) {
+        const d = document.createElement('i');
+        const r = (i * 0.6180339887) % 1, r2 = (i * 0.7548776662) % 1;
+        d.style.cssText = `left:${(r * 100).toFixed(1)}%;top:${(r2 * 100).toFixed(1)}%;--d:${(-i * 0.83).toFixed(2)}s;--s:${(0.6 + r2 * 0.8).toFixed(2)}`;
+        el.appendChild(d);
+      }
+    }
+    return el;
+  }
+
+  /** While the camera moves, keep the world on its own GPU layer; afterwards let Safari re-raster it sharply. */
+  setMoving(on) {
+    clearTimeout(this.movingT);
+    if (on) this.world.classList.add('moving');
+    else this.movingT = setTimeout(() => this.world.classList.remove('moving'), 250);
   }
 
   /** Fit whole scene in the viewport (zoom 1×). keep = keep current view centre on resize. */
@@ -129,6 +175,7 @@ export class SceneView {
     vp.addEventListener('pointerdown', (e) => {
       vp.setPointerCapture?.(e.pointerId);
       this.stopAnim();
+      this.setMoving(true);
       this.pointers.set(e.pointerId, { x: e.clientX, y: e.clientY });
       if (this.pointers.size === 1) {
         this.pan = { x: e.clientX, y: e.clientY, tx: this.tx, ty: this.ty };
@@ -166,6 +213,7 @@ export class SceneView {
         this.pinch = null; this.pan = null;
         this.settle();
         this.onGesture(false);
+        if (!this.anim) this.setMoving(false);
       }
     };
     vp.addEventListener('pointerup', up);
@@ -173,6 +221,7 @@ export class SceneView {
     vp.addEventListener('wheel', (e) => {
       e.preventDefault();
       const r = vp.getBoundingClientRect();
+      this.setMoving(true); this.setMoving(false);
       this.zoomAround(e.clientX - r.left, e.clientY - r.top, this.k * Math.exp(-e.deltaY * 0.0015));
       this.clampHard(); this.apply();
     }, { passive: false });
@@ -232,6 +281,7 @@ export class SceneView {
   stopAnim() { if (this.anim) { cancelAnimationFrame(this.anim); this.anim = null; } }
   tween(from, to, ms) {
     this.stopAnim();
+    this.setMoving(true);
     const t0 = performance.now();
     return new Promise(res => {
       const step = (now) => {
@@ -239,7 +289,7 @@ export class SceneView {
         this.k = from.k + (to.k - from.k) * e;
         this.tx = from.tx + (to.tx - from.tx) * e; this.ty = from.ty + (to.ty - from.ty) * e;
         this.apply();
-        if (t < 1) this.anim = requestAnimationFrame(step); else { this.anim = null; res(); }
+        if (t < 1) this.anim = requestAnimationFrame(step); else { this.anim = null; if (!this.pointers.size) this.setMoving(false); res(); }
       };
       this.anim = requestAnimationFrame(step);
     });
