@@ -1,0 +1,272 @@
+{
+ "level": 3,
+ "chapter": 1,
+ "tray": "picture+word",
+ "difficulty": {
+  "scale": [
+   0.925,
+   0.869
+  ],
+  "fillers": [
+   17,
+   20
+  ],
+  "overlap": 0,
+  "maxOcclusion": 0,
+  "decoys": "none",
+  "camouflage": false
+ },
+ "pictures": [
+  {
+   "env": "restaurant",
+   "variant": "day",
+   "seed": 3001,
+   "tasks": [
+    {
+     "find": "cup"
+    },
+    {
+     "find": "chopsticks"
+    },
+    {
+     "find": "ramen"
+    },
+    {
+     "find": "siumai"
+    },
+    {
+     "find": "corn"
+    },
+    {
+     "find": "teapot"
+    }
+   ]
+  },
+  {
+   "env": "beach",
+   "variant": "night",
+   "seed": 3038,
+   "tasks": [
+    {
+     "find": "hat"
+    },
+    {
+     "find": "kite"
+    },
+    {
+     "find": "bird"
+    },
+    {
+     "find": "boot"
+    },
+    {
+     "find": "watermelon"
+    },
+    {
+     "find": "seal"
+    }
+   ]
+  },
+  {
+   "env": "beach",
+   "variant": "sunset",
+   "seed": 3075,
+   "tasks": [
+    {
+     "find": "fish"
+    },
+    {
+     "find": "car"
+    },
+    {
+     "find": "bird"
+    },
+    {
+     "find": "seal"
+    },
+    {
+     "find": "flipflop"
+    },
+    {
+     "find": "spade"
+    }
+   ]
+  },
+  {
+   "env": "hokkaido",
+   "variant": "dusk",
+   "seed": 3112,
+   "tasks": [
+    {
+     "find": "mitten"
+    },
+    {
+     "find": "bear"
+    },
+    {
+     "find": "fox"
+    },
+    {
+     "find": "crane"
+    },
+    {
+     "find": "snowman"
+    },
+    {
+     "find": "beanie"
+    }
+   ]
+  },
+  {
+   "env": "restaurant",
+   "variant": "day",
+   "seed": 3149,
+   "tasks": [
+    {
+     "find": "teacup"
+    },
+    {
+     "find": "dumpling"
+    },
+    {
+     "find": "hargow"
+    },
+    {
+     "find": "spoon"
+    },
+    {
+     "find": "bowl"
+    },
+    {
+     "find": "steamer"
+    }
+   ]
+  },
+  {
+   "env": "beach",
+   "variant": "night",
+   "seed": 3186,
+   "tasks": [
+    {
+     "find": "icecream"
+    },
+    {
+     "find": "fish"
+    },
+    {
+     "find": "flower"
+    },
+    {
+     "find": "hat"
+    },
+    {
+     "find": "boot"
+    },
+    {
+     "find": "kite"
+    }
+   ]
+  },
+  {
+   "env": "hokkaido",
+   "variant": "dusk",
+   "seed": 3223,
+   "tasks": [
+    {
+     "find": "owl"
+    },
+    {
+     "find": "banana"
+    },
+    {
+     "find": "beanie"
+    },
+    {
+     "find": "crab"
+    },
+    {
+     "find": "orange"
+    },
+    {
+     "find": "boat"
+    }
+   ]
+  },
+  {
+   "env": "beach",
+   "variant": "night",
+   "seed": 3260,
+   "tasks": [
+    {
+     "find": "starfish"
+    },
+    {
+     "find": "teddy"
+    },
+    {
+     "find": "car"
+    },
+    {
+     "find": "apple"
+    },
+    {
+     "find": "ball"
+    },
+    {
+     "find": "butterfly"
+    }
+   ]
+  },
+  {
+   "env": "restaurant",
+   "variant": "evening",
+   "seed": 3297,
+   "tasks": [
+    {
+     "find": "chili"
+    },
+    {
+     "find": "mooncake"
+    },
+    {
+     "find": "eggtart"
+    },
+    {
+     "find": "spoon"
+    },
+    {
+     "find": "bowl"
+    },
+    {
+     "find": "melon"
+    }
+   ]
+  },
+  {
+   "env": "beach",
+   "variant": "night",
+   "seed": 3334,
+   "tasks": [
+    {
+     "find": "duck"
+    },
+    {
+     "find": "bucket"
+    },
+    {
+     "find": "seagull"
+    },
+    {
+     "find": "shell"
+    },
+    {
+     "find": "book"
+    },
+    {
+     "find": "lifebuoy"
+    }
+   ],
+   "coin": true
+  }
+ ]
+}
