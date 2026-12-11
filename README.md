@@ -11,12 +11,8 @@ it loads, and progress lives only in `localStorage`.
 | Phase | What | State |
 |---|---|---|
 | 1 | Engine (pan/zoom viewer, generator, validator, hunt rules, hints, stars, progress, map, Home/Exit), English voice, restaurant + beach + Hokkaido, levels 1–4 | ✅ done |
-| 2 | Levels 5–30, 7 more environments, scatter-heavy busy scenes, voice/relation tasks in level data, sticker book, chests, zh/ja voice check | ⏳ next |
-| 3 | Slot editor, ART_GUIDE.md, ambient motion pass, iPad performance pass | ⏳ later |
-
-Already in place ahead of Phase 2: `count` and `voice` tray modes, colour/relation sentences, decoys,
-scatter zones, the 21–30 lock chain, Little Explorer mode, treasure coins, zh-TW and ja language files
-(with Japanese counter readings) — they just need the level data that uses them.
+| 2 | All 30 levels (300 pictures), 10 environments, 126 objects, very busy scenes (up to ~180 objects), count / voice / colour / size / position tasks, the 21–30 lock chain, zh-TW + ja, sticker book, island treasure chests, golden coins, Little Explorer | ✅ done |
+| 3 | Slot editor, ART_GUIDE.md, ambient motion pass, iPad performance pass | ⏳ next |
 
 ## Run it locally
 
@@ -70,12 +66,18 @@ use `class="m"` / `class="a"`, which read `--main` / `--accent`). Add an entry t
 
 **An environment** — paint `art/scenes/<env>/<variant>.svg` at 2732 × 2048 (no findable objects in the
 background!) and write `data/environments/<env>.json` with `variants`, `anchors` (with en/zh/ja names),
-40–80 `slots` and 6–12 `zones`. `tools/art-src/scenes.mjs` shows how the first three were made from
-one set of geometry.
+40–80 `slots` and 6–12 `zones`. A slot's `relations` say where it is (`on`, `under`, `in`, `next_to`,
+`behind`, or `between` with `anchor` + `anchor2`). For "behind", add a foreground layer
+`art/scenes/<env>/<variant>-front.svg` (just the bush/crates/stump, transparent elsewhere) and its
+outline in the env's `front: { depth, shapes }`; it is drawn in front of every object at that depth or
+further back. `tools/art-src/scenes.mjs` and `scenes-more.mjs` paint all ten environments and sample
+their slots from the same geometry (helpers in `scene-kit.mjs`).
 
 **A level** — `node tools/make-levels.mjs <maxLevel>` writes `levels/level-NN.json` (10 pictures each,
 tasks chosen and checked with the generator) and `levels/index.json`. You can also hand-edit a level:
-each picture is `{ env, variant, seed, tasks: [{ find, count?, color?, relation? }], coin? }`.
+each picture is `{ env, variant, seed, tasks: [{ find, count?, color?, size?, relation? }], coin? }`
+(`size` is `big` or `small`; `relation` is `{ type, anchor, anchor2? }`). Levels 1–4 are kept as they
+are unless you pass `--force`, so saved progress stays valid.
 Run the validator afterwards.
 
 ## Swap in painted art
@@ -96,7 +98,7 @@ Settings → Pages → *Deploy from a branch* → `main` / `(root)` → Save. Th
 `https://rsiuasia.github.io/hidden-treasure-hunt/`. All paths are relative, so it works from the
 sub-folder.
 
-**On every release bump the cache version** in `sw.js` (`const VERSION = 'htt-v0.1.0'`) so iPads pick
+**On every release bump the cache version** in `sw.js` (`const VERSION = 'htt-v0.2.0'`) so iPads pick
 up the new files; old caches are deleted when the new worker activates.
 
 On the iPad: open the URL in Safari → Share → *Add to Home Screen*. The game then opens full screen
