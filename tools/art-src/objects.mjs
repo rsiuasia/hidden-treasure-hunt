@@ -1,19 +1,21 @@
 // Draws every findable object as a small painted SVG (viewBox 0 0 100 100, standing on y≈92)
 // and writes data/objects.json + data/colors.json.  Run: node tools/art-src/objects.mjs
 import { write, dk, P } from './common.mjs';
+import { addMore } from './objects-more.mjs';
 
 export const COLORS = {
-  red:    { main: '#E85A5A', names: { en: 'red', zh: '紅色', ja: 'あか' } },
-  blue:   { main: '#4A86E8', names: { en: 'blue', zh: '藍色', ja: 'あお' } },
-  yellow: { main: '#FFC94A', names: { en: 'yellow', zh: '黃色', ja: 'きいろ' } },
-  green:  { main: '#6FB85C', names: { en: 'green', zh: '綠色', ja: 'みどり' } },
-  white:  { main: '#F7F3EA', names: { en: 'white', zh: '白色', ja: 'しろ' } },
-  pink:   { main: '#FF9EC0', names: { en: 'pink', zh: '粉紅色', ja: 'ピンク' } },
-  orange: { main: '#FF9A4A', names: { en: 'orange', zh: '橘色', ja: 'オレンジ' } },
-  purple: { main: '#A27BE0', names: { en: 'purple', zh: '紫色', ja: 'むらさき' } },
-  brown:  { main: '#A9744F', names: { en: 'brown', zh: '咖啡色', ja: 'ちゃいろ' } },
-  black:  { main: '#55506A', names: { en: 'black', zh: '黑色', ja: 'くろ' } },
-  grey:   { main: '#A8A9B4', names: { en: 'grey', zh: '灰色', ja: 'はいいろ' } },
+  red:    { main: '#E85A5A', names: { en: 'red', zh: '紅色', ja: 'あかい' } },
+  blue:   { main: '#4A86E8', names: { en: 'blue', zh: '藍色', ja: 'あおい' } },
+  yellow: { main: '#FFC94A', names: { en: 'yellow', zh: '黃色', ja: 'きいろい' } },
+  green:  { main: '#6FB85C', names: { en: 'green', zh: '綠色', ja: 'みどりの' } },
+  white:  { main: '#F7F3EA', names: { en: 'white', zh: '白色', ja: 'しろい' } },
+  pink:   { main: '#FF9EC0', names: { en: 'pink', zh: '粉紅色', ja: 'ピンクの' } },
+  orange: { main: '#FF9A4A', names: { en: 'orange', zh: '橘色', ja: 'オレンジの' } },
+  purple: { main: '#A27BE0', names: { en: 'purple', zh: '紫色', ja: 'むらさきの' } },
+  brown:  { main: '#A9744F', names: { en: 'brown', zh: '咖啡色', ja: 'ちゃいろい' } },
+  black:  { main: '#55506A', names: { en: 'black', zh: '黑色', ja: 'くろい' } },
+  grey:   { main: '#A8A9B4', names: { en: 'grey', zh: '灰色', ja: 'はいいろの' } },
+  gold:   { main: '#FFD24A', names: { en: 'golden', zh: '金色', ja: 'きんいろの' } },
 };
 for (const c of Object.values(COLORS)) c.dark = dk(c.main);
 
@@ -23,7 +25,7 @@ const shut = (x, y) => `<path d="M${x - 3} ${y} Q${x} ${y + 2.6} ${x + 3} ${y}" 
 const cheek = (x, y) => `<ellipse cx="${x}" cy="${y}" rx="3.6" ry="2.2" fill="#FF8FA0" opacity=".55" stroke="none"/>`;
 const smile = (x, y, w = 3.2) => `<path d="M${x - w} ${y} Q${x} ${y + w * 0.9} ${x + w} ${y}" fill="none" stroke="${INK}" stroke-width="1.7"/>`;
 const hl = (x, y, rx, ry, rot = -25) => `<ellipse cx="${x}" cy="${y}" rx="${rx}" ry="${ry}" transform="rotate(${rot} ${x} ${y})" fill="#fff" opacity=".42" stroke="none"/>`;
-const M = 'class="m"', A = 'class="a"';
+const M = 'class="m"', A = 'class="a"', MS = 'class="ms"';
 
 // cats: placement tags (ground, table, shelf, water, sky, roof, ice, sill) + meaning tags.
 // counter.ja must be one of the reading tables in lang/ja.json.
@@ -498,14 +500,43 @@ def({ id: 'coin', n: ['golden coin', '金幣', 'きんか'], pl: 'golden coins',
 <circle ${P('#FFD24A')} cx="50" cy="60" r="28"/><circle cx="50" cy="60" r="20" fill="none" stroke="#E0A92A" stroke-width="2.6"/>
 <path d="M50 46 L54 56 L64 56 L56 62 L59 72 L50 66 L41 72 L44 62 L36 56 L46 56Z" fill="#FFF1A8" stroke="#E0A92A" stroke-width="1.6"/>${hl(38, 46, 6, 3)}` });
 
+addMore({ def, P, M, A, MS, eye, shut, cheek, smile, hl, INK });
+
+// Existing objects also live in the Phase 2 environments (and new placement tags).
+const MORE_ENVS = {
+  cat: ['home', 'park', 'farm', 'station', 'nightmarket'], dog: ['park', 'farm', 'home', 'station'], bird: ['park', 'forest', 'farm', 'station', 'harbour'],
+  duck: ['farm', 'park'], ball: ['park', 'home'], apple: ['farm', 'home', 'nightmarket', 'forest'], umbrella: ['station', 'park', 'nightmarket'],
+  kite: ['park', 'farm'], balloon: ['park', 'nightmarket', 'home'], book: ['home', 'station', 'park'], teddy: ['home', 'park'],
+  flower: ['home', 'park', 'farm', 'forest'], hat: ['park', 'station', 'home', 'farm'], cup: ['home'], fish: ['harbour', 'nightmarket', 'park'],
+  car: ['home', 'park'], butterfly: ['park', 'forest', 'farm'], snail: ['forest', 'park', 'farm'], frog: ['forest', 'park', 'farm'],
+  banana: ['home', 'nightmarket'], orange: ['home', 'nightmarket'], sunglasses: ['park', 'station', 'harbour'], icecream: ['park', 'nightmarket'],
+  dumpling: ['nightmarket'], bao: ['nightmarket', 'station'], teapot: ['home'], teacup: ['home'], chopsticks: ['nightmarket', 'home'],
+  bowl: ['home', 'nightmarket'], eggtart: ['nightmarket'], springroll: ['nightmarket'], corn: ['farm', 'nightmarket'], ramen: ['nightmarket'],
+  melon: ['farm', 'nightmarket'], watermelon: ['farm', 'nightmarket', 'park'], shell: ['harbour'], starfish: ['harbour'], crab: ['harbour'],
+  seagull: ['harbour'], boat: ['harbour', 'park'], turtle: ['harbour', 'park'], octopus: ['harbour'], lifebuoy: ['harbour'], seal: ['harbour'],
+  owl: ['forest'], fox: ['forest', 'farm'], deer: ['forest'], rabbit: ['forest', 'farm', 'park', 'home'], bear: ['forest'],
+  mitten: ['home'], beanie: ['home'], boot: ['home', 'station', 'farm'], bucket: ['farm', 'park', 'harbour'], spade: ['farm', 'park'], sandcastle: ['park'],
+  coin: ['nightmarket', 'station', 'farm', 'forest', 'park', 'home', 'harbour'],
+};
+const MORE_CATS = {
+  fish: ['underwater'], octopus: ['underwater'], crab: ['underwater'], shell: ['underwater'], starfish: ['underwater'], turtle: ['underwater'], seal: ['underwater'],
+  bird: ['tree', 'bench'], owl: ['tree'], butterfly: ['tree'], kite: ['tree'], cat: ['bench'], dog: ['bench'], book: ['bench'], hat: ['bench'],
+  icecream: ['bench'], teddy: ['bench'], ball: ['bench'], sunglasses: ['bench'], apple: ['bench', 'tree'], banana: ['bench'], balloon: ['bench', 'tree'],
+  cup: ['bench'], bao: ['bench'], seagull: ['bench'], umbrella: ['bench'], coin: ['bench', 'tree', 'underwater', 'water'], rabbit: ['bench'],
+};
+for (const o of O) {
+  if (MORE_ENVS[o.id]) o.envs = [...new Set([...o.envs, ...MORE_ENVS[o.id]])];
+  if (MORE_CATS[o.id]) o.cats = [...new Set([...o.cats, ...MORE_CATS[o.id]])];
+}
+
 // ───────────── write files ─────────────
 const objects = [];
 for (const o of O) {
   const colorable = !!o.colors;
   const def0 = colorable ? COLORS[o.colors[0]] : null;
   const acc = o.accent ? COLORS[o.accent] : COLORS.white;
-  const style = colorable || /class="a"/.test(o.svg)
-    ? `<style>.m{fill:var(--main,${def0 ? def0.main : '#E85A5A'});stroke:var(--main-dk,${def0 ? def0.dark : '#A8383F'})}.a{fill:var(--accent,${acc.main});stroke:var(--accent-dk,${acc.dark})}</style>` : '';
+  const style = colorable || /class="(a|ms)"/.test(o.svg)
+    ? `<style>.m{fill:var(--main,${def0 ? def0.main : '#E85A5A'});stroke:var(--main-dk,${def0 ? def0.dark : '#A8383F'})}.ms{fill:none;stroke:var(--main,${def0 ? def0.main : '#E85A5A'})}.a{fill:var(--accent,${acc.main});stroke:var(--accent-dk,${acc.dark})}</style>` : '';
   const shadow = o.shadow === false ? '' : `<ellipse cx="50" cy="93" rx="30" ry="4.5" fill="#3A3350" opacity=".13"/>`;
   const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="200" height="200">${style}${shadow}<g stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round">${o.svg.trim()}</g></svg>\n`;
   write(`art/objects/${o.id}.svg`, svg);

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="200" height="200"><style>.m{fill:var(--main,#4A86E8);stroke:var(--main-dk,#315899)}.ms{fill:none;stroke:var(--main,#4A86E8)}.a{fill:var(--accent,#F7F3EA);stroke:var(--accent-dk,#a3a09a)}</style><ellipse cx="50" cy="93" rx="30" ry="4.5" fill="#3A3350" opacity=".13"/><g stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"><rect class="m" x="17" y="50" width="12" height="24" rx="6"/><rect class="m" x="71" y="50" width="12" height="24" rx="6"/>
+<rect fill="#55506A" stroke="#383546" x="34" y="80" width="12" height="12" rx="3"/><rect fill="#55506A" stroke="#383546" x="54" y="80" width="12" height="12" rx="3"/>
+<rect class="m" x="28" y="46" width="44" height="38" rx="9"/>
+<rect fill="#FFE27A" stroke="#C0A040" x="39" y="56" width="22" height="14" rx="4"/>
+<path d="M50 18 L50 8" stroke="#55506A" stroke-width="3"/><circle fill="#E85A5A" stroke="#993b3b" cx="50" cy="7" r="4"/>
+<rect class="m" x="32" y="16" width="36" height="28" rx="9"/>
+<circle fill="#FFE27A" stroke="#C0A040" cx="42" cy="29" r="5.5"/><circle fill="#FFE27A" stroke="#C0A040" cx="58" cy="29" r="5.5"/><path d="M47 37 Q50 39.7 53 37" fill="none" stroke="#3A3350" stroke-width="1.7"/></g></svg>

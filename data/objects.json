@@ -29,12 +29,18 @@
     "shelf",
     "sill",
     "roof",
-    "ice"
+    "ice",
+    "bench"
    ],
    "envs": [
     "restaurant",
     "beach",
-    "hokkaido"
+    "hokkaido",
+    "home",
+    "park",
+    "farm",
+    "station",
+    "nightmarket"
    ],
    "baseSize": 0.09,
    "hit": {
@@ -64,12 +70,17 @@
    "categories": [
     "animal",
     "ground",
-    "ice"
+    "ice",
+    "bench"
    ],
    "envs": [
     "restaurant",
     "beach",
-    "hokkaido"
+    "hokkaido",
+    "park",
+    "farm",
+    "home",
+    "station"
    ],
    "baseSize": 0.096,
    "hit": {
@@ -109,12 +120,19 @@
     "ground",
     "table",
     "sill",
-    "shelf"
+    "shelf",
+    "tree",
+    "bench"
    ],
    "envs": [
     "restaurant",
     "beach",
-    "hokkaido"
+    "hokkaido",
+    "park",
+    "forest",
+    "farm",
+    "station",
+    "harbour"
    ],
    "baseSize": 0.066,
    "hit": {
@@ -155,7 +173,9 @@
    "envs": [
     "restaurant",
     "beach",
-    "hokkaido"
+    "hokkaido",
+    "farm",
+    "park"
    ],
    "baseSize": 0.0816,
    "hit": {
@@ -193,12 +213,15 @@
     "ground",
     "shelf",
     "ice",
-    "water"
+    "water",
+    "bench"
    ],
    "envs": [
     "restaurant",
     "beach",
-    "hokkaido"
+    "hokkaido",
+    "park",
+    "home"
    ],
    "baseSize": 0.0696,
    "hit": {
@@ -234,12 +257,18 @@
     "fruit",
     "table",
     "shelf",
-    "ground"
+    "ground",
+    "bench",
+    "tree"
    ],
    "envs": [
     "restaurant",
     "beach",
-    "hokkaido"
+    "hokkaido",
+    "farm",
+    "home",
+    "nightmarket",
+    "forest"
    ],
    "baseSize": 0.06,
    "hit": {
@@ -277,12 +306,16 @@
    "categories": [
     "thing",
     "ground",
-    "ice"
+    "ice",
+    "bench"
    ],
    "envs": [
     "restaurant",
     "beach",
-    "hokkaido"
+    "hokkaido",
+    "station",
+    "park",
+    "nightmarket"
    ],
    "baseSize": 0.09,
    "hit": {
@@ -317,11 +350,14 @@
    ],
    "categories": [
     "toy",
-    "sky"
+    "sky",
+    "tree"
    ],
    "envs": [
     "beach",
-    "hokkaido"
+    "hokkaido",
+    "park",
+    "farm"
    ],
    "baseSize": 0.078,
    "hit": {
@@ -359,12 +395,17 @@
    "categories": [
     "toy",
     "sky",
-    "ground"
+    "ground",
+    "bench",
+    "tree"
    ],
    "envs": [
     "restaurant",
     "beach",
-    "hokkaido"
+    "hokkaido",
+    "park",
+    "nightmarket",
+    "home"
    ],
    "baseSize": 0.0624,
    "hit": {
@@ -402,12 +443,16 @@
     "table",
     "shelf",
     "ground",
-    "sill"
+    "sill",
+    "bench"
    ],
    "envs": [
     "restaurant",
     "beach",
-    "hokkaido"
+    "hokkaido",
+    "home",
+    "station",
+    "park"
    ],
    "baseSize": 0.0672,
    "hit": {
@@ -439,12 +484,15 @@
     "ground",
     "shelf",
     "table",
-    "sill"
+    "sill",
+    "bench"
    ],
    "envs": [
     "restaurant",
     "beach",
-    "hokkaido"
+    "hokkaido",
+    "home",
+    "park"
    ],
    "baseSize": 0.078,
    "hit": {
@@ -488,7 +536,11 @@
    "envs": [
     "restaurant",
     "beach",
-    "hokkaido"
+    "hokkaido",
+    "home",
+    "park",
+    "farm",
+    "forest"
    ],
    "baseSize": 0.0624,
    "hit": {
@@ -525,12 +577,17 @@
     "thing",
     "ground",
     "table",
-    "shelf"
+    "shelf",
+    "bench"
    ],
    "envs": [
     "restaurant",
     "beach",
-    "hokkaido"
+    "hokkaido",
+    "park",
+    "station",
+    "home",
+    "farm"
    ],
    "baseSize": 0.0744,
    "hit": {
@@ -568,10 +625,12 @@
     "thing",
     "table",
     "shelf",
-    "sill"
+    "sill",
+    "bench"
    ],
    "envs": [
-    "restaurant"
+    "restaurant",
+    "home"
    ],
    "baseSize": 0.054,
    "hit": {
@@ -608,12 +667,16 @@
     "animal",
     "water",
     "sea",
-    "tank"
+    "tank",
+    "underwater"
    ],
    "envs": [
     "restaurant",
     "beach",
-    "hokkaido"
+    "hokkaido",
+    "harbour",
+    "nightmarket",
+    "park"
    ],
    "baseSize": 0.0696,
    "hit": {
@@ -655,7 +718,9 @@
    "envs": [
     "restaurant",
     "beach",
-    "hokkaido"
+    "hokkaido",
+    "home",
+    "park"
    ],
    "baseSize": 0.0792,
    "hit": {
@@ -692,11 +757,15 @@
     "animal",
     "sky",
     "ground",
-    "sill"
+    "sill",
+    "tree"
    ],
    "envs": [
     "beach",
-    "restaurant"
+    "restaurant",
+    "park",
+    "forest",
+    "farm"
    ],
    "baseSize": 0.06,
    "hit": {
@@ -730,7 +799,10 @@
    ],
    "envs": [
     "restaurant",
-    "beach"
+    "beach",
+    "forest",
+    "park",
+    "farm"
    ],
    "baseSize": 0.06,
    "hit": {
@@ -764,7 +836,10 @@
    ],
    "envs": [
     "beach",
-    "restaurant"
+    "restaurant",
+    "forest",
+    "park",
+    "farm"
    ],
    "baseSize": 0.0672,
    "hit": {
@@ -796,12 +871,15 @@
     "fruit",
     "table",
     "shelf",
-    "ground"
+    "ground",
+    "bench"
    ],
    "envs": [
     "restaurant",
     "beach",
-    "hokkaido"
+    "hokkaido",
+    "home",
+    "nightmarket"
    ],
    "baseSize": 0.0672,
    "hit": {
@@ -838,7 +916,9 @@
    "envs": [
     "restaurant",
     "beach",
-    "hokkaido"
+    "hokkaido",
+    "home",
+    "nightmarket"
    ],
    "baseSize": 0.0552,
    "hit": {
@@ -874,11 +954,15 @@
    "categories": [
     "thing",
     "ground",
-    "table"
+    "table",
+    "bench"
    ],
    "envs": [
     "beach",
-    "restaurant"
+    "restaurant",
+    "park",
+    "station",
+    "harbour"
    ],
    "baseSize": 0.0696,
    "hit": {
@@ -914,11 +998,14 @@
    "categories": [
     "food",
     "table",
-    "ground"
+    "ground",
+    "bench"
    ],
    "envs": [
     "beach",
-    "restaurant"
+    "restaurant",
+    "park",
+    "nightmarket"
    ],
    "baseSize": 0.054,
    "hit": {
@@ -950,7 +1037,8 @@
     "table"
    ],
    "envs": [
-    "restaurant"
+    "restaurant",
+    "nightmarket"
    ],
    "baseSize": 0.06,
    "hit": {
@@ -979,10 +1067,13 @@
    "colorable": false,
    "categories": [
     "food",
-    "table"
+    "table",
+    "bench"
    ],
    "envs": [
-    "restaurant"
+    "restaurant",
+    "nightmarket",
+    "station"
    ],
    "baseSize": 0.0624,
    "hit": {
@@ -1054,7 +1145,8 @@
     "shelf"
    ],
    "envs": [
-    "restaurant"
+    "restaurant",
+    "home"
    ],
    "baseSize": 0.0816,
    "hit": {
@@ -1087,7 +1179,8 @@
     "shelf"
    ],
    "envs": [
-    "restaurant"
+    "restaurant",
+    "home"
    ],
    "baseSize": 0.048,
    "hit": {
@@ -1119,7 +1212,9 @@
     "table"
    ],
    "envs": [
-    "restaurant"
+    "restaurant",
+    "nightmarket",
+    "home"
    ],
    "baseSize": 0.078,
    "hit": {
@@ -1158,7 +1253,9 @@
     "shelf"
    ],
    "envs": [
-    "restaurant"
+    "restaurant",
+    "home",
+    "nightmarket"
    ],
    "baseSize": 0.066,
    "hit": {
@@ -1190,7 +1287,8 @@
     "table"
    ],
    "envs": [
-    "restaurant"
+    "restaurant",
+    "nightmarket"
    ],
    "baseSize": 0.0576,
    "hit": {
@@ -1286,7 +1384,8 @@
     "table"
    ],
    "envs": [
-    "restaurant"
+    "restaurant",
+    "nightmarket"
    ],
    "baseSize": 0.0672,
    "hit": {
@@ -1414,11 +1513,13 @@
    "categories": [
     "sea",
     "ground",
-    "shelf"
+    "shelf",
+    "underwater"
    ],
    "envs": [
     "beach",
-    "restaurant"
+    "restaurant",
+    "harbour"
    ],
    "baseSize": 0.054,
    "hit": {
@@ -1449,10 +1550,12 @@
     "animal",
     "sea",
     "ground",
-    "water"
+    "water",
+    "underwater"
    ],
    "envs": [
-    "beach"
+    "beach",
+    "harbour"
    ],
    "baseSize": 0.0624,
    "hit": {
@@ -1483,11 +1586,13 @@
     "animal",
     "sea",
     "ground",
-    "water"
+    "water",
+    "underwater"
    ],
    "envs": [
     "beach",
-    "hokkaido"
+    "hokkaido",
+    "harbour"
    ],
    "baseSize": 0.072,
    "hit": {
@@ -1526,7 +1631,10 @@
    ],
    "envs": [
     "beach",
-    "hokkaido"
+    "hokkaido",
+    "farm",
+    "park",
+    "harbour"
    ],
    "baseSize": 0.0696,
    "hit": {
@@ -1559,7 +1667,9 @@
    ],
    "envs": [
     "beach",
-    "hokkaido"
+    "hokkaido",
+    "farm",
+    "park"
    ],
    "baseSize": 0.066,
    "hit": {
@@ -1591,7 +1701,8 @@
     "ground"
    ],
    "envs": [
-    "beach"
+    "beach",
+    "park"
    ],
    "baseSize": 0.096,
    "hit": {
@@ -1624,11 +1735,13 @@
     "sky",
     "ground",
     "water",
-    "roof"
+    "roof",
+    "bench"
    ],
    "envs": [
     "beach",
-    "hokkaido"
+    "hokkaido",
+    "harbour"
    ],
    "baseSize": 0.072,
    "hit": {
@@ -1667,7 +1780,9 @@
    ],
    "envs": [
     "beach",
-    "hokkaido"
+    "hokkaido",
+    "harbour",
+    "park"
    ],
    "baseSize": 0.108,
    "hit": {
@@ -1740,7 +1855,10 @@
    ],
    "envs": [
     "beach",
-    "restaurant"
+    "restaurant",
+    "farm",
+    "nightmarket",
+    "park"
    ],
    "baseSize": 0.0696,
    "hit": {
@@ -1771,10 +1889,13 @@
     "animal",
     "sea",
     "ground",
-    "water"
+    "water",
+    "underwater"
    ],
    "envs": [
-    "beach"
+    "beach",
+    "harbour",
+    "park"
    ],
    "baseSize": 0.0816,
    "hit": {
@@ -1807,7 +1928,8 @@
     "ground"
    ],
    "envs": [
-    "beach"
+    "beach",
+    "harbour"
    ],
    "baseSize": 0.0744,
    "hit": {
@@ -1837,10 +1959,12 @@
    "categories": [
     "animal",
     "sea",
-    "water"
+    "water",
+    "underwater"
    ],
    "envs": [
-    "beach"
+    "beach",
+    "harbour"
    ],
    "baseSize": 0.0744,
    "hit": {
@@ -1905,7 +2029,9 @@
     "ice"
    ],
    "envs": [
-    "hokkaido"
+    "hokkaido",
+    "forest",
+    "farm"
    ],
    "baseSize": 0.09,
    "hit": {
@@ -1980,7 +2106,8 @@
     "shelf"
    ],
    "envs": [
-    "hokkaido"
+    "hokkaido",
+    "home"
    ],
    "baseSize": 0.0576,
    "hit": {
@@ -2045,10 +2172,12 @@
     "bird",
     "roof",
     "ground",
-    "sill"
+    "sill",
+    "tree"
    ],
    "envs": [
-    "hokkaido"
+    "hokkaido",
+    "forest"
    ],
    "baseSize": 0.0672,
    "hit": {
@@ -2078,11 +2207,16 @@
    "categories": [
     "animal",
     "ground",
-    "ice"
+    "ice",
+    "bench"
    ],
    "envs": [
     "hokkaido",
-    "restaurant"
+    "restaurant",
+    "forest",
+    "farm",
+    "park",
+    "home"
    ],
    "baseSize": 0.072,
    "hit": {
@@ -2117,7 +2251,9 @@
    ],
    "envs": [
     "hokkaido",
-    "restaurant"
+    "restaurant",
+    "farm",
+    "nightmarket"
    ],
    "baseSize": 0.06,
    "hit": {
@@ -2149,7 +2285,8 @@
     "table"
    ],
    "envs": [
-    "restaurant"
+    "restaurant",
+    "nightmarket"
    ],
    "baseSize": 0.0744,
    "hit": {
@@ -2182,7 +2319,8 @@
     "ice"
    ],
    "envs": [
-    "hokkaido"
+    "hokkaido",
+    "forest"
    ],
    "baseSize": 0.102,
    "hit": {
@@ -2214,7 +2352,8 @@
     "ground"
    ],
    "envs": [
-    "hokkaido"
+    "hokkaido",
+    "forest"
    ],
    "baseSize": 0.102,
    "hit": {
@@ -2254,7 +2393,8 @@
     "shelf"
    ],
    "envs": [
-    "hokkaido"
+    "hokkaido",
+    "home"
    ],
    "baseSize": 0.06,
    "hit": {
@@ -2293,7 +2433,10 @@
    ],
    "envs": [
     "hokkaido",
-    "beach"
+    "beach",
+    "home",
+    "station",
+    "farm"
    ],
    "baseSize": 0.06,
    "hit": {
@@ -2329,7 +2472,9 @@
    ],
    "envs": [
     "hokkaido",
-    "restaurant"
+    "restaurant",
+    "farm",
+    "nightmarket"
    ],
    "baseSize": 0.0672,
    "hit": {
@@ -2361,11 +2506,13 @@
     "sea",
     "ice",
     "water",
-    "ground"
+    "ground",
+    "underwater"
    ],
    "envs": [
     "hokkaido",
-    "beach"
+    "beach",
+    "harbour"
    ],
    "baseSize": 0.09,
    "hit": {
@@ -2399,12 +2546,23 @@
     "shelf",
     "sill",
     "ice",
-    "roof"
+    "roof",
+    "bench",
+    "tree",
+    "underwater",
+    "water"
    ],
    "envs": [
     "restaurant",
     "beach",
-    "hokkaido"
+    "hokkaido",
+    "nightmarket",
+    "station",
+    "farm",
+    "forest",
+    "park",
+    "home",
+    "harbour"
    ],
    "baseSize": 0.042,
    "hit": {
@@ -2415,6 +2573,2203 @@
     "ry": 0.36
    },
    "bonus": true
+  },
+  {
+   "id": "bubbletea",
+   "art": "art/objects/bubbletea.svg",
+   "names": {
+    "en": "bubble tea",
+    "zh": "珍珠奶茶",
+    "ja": "タピオカミルクティー"
+   },
+   "plural": {
+    "en": "bubble teas"
+   },
+   "counter": {
+    "zh": "杯",
+    "ja": "はい"
+   },
+   "colorable": false,
+   "categories": [
+    "food",
+    "table",
+    "bench",
+    "ground"
+   ],
+   "envs": [
+    "nightmarket",
+    "station",
+    "park"
+   ],
+   "baseSize": 0.0552,
+   "hit": {
+    "type": "ellipse",
+    "cx": 0.5,
+    "cy": 0.62,
+    "rx": 0.42,
+    "ry": 0.36
+   }
+  },
+  {
+   "id": "skewer",
+   "art": "art/objects/skewer.svg",
+   "names": {
+    "en": "skewer",
+    "zh": "烤肉串",
+    "ja": "くしやき"
+   },
+   "plural": {
+    "en": "skewers"
+   },
+   "counter": {
+    "zh": "串",
+    "ja": "ほん"
+   },
+   "colorable": false,
+   "categories": [
+    "food",
+    "table"
+   ],
+   "envs": [
+    "nightmarket"
+   ],
+   "baseSize": 0.0624,
+   "hit": {
+    "type": "ellipse",
+    "cx": 0.5,
+    "cy": 0.62,
+    "rx": 0.42,
+    "ry": 0.36
+   }
+  },
+  {
+   "id": "cottoncandy",
+   "art": "art/objects/cottoncandy.svg",
+   "names": {
+    "en": "cotton candy",
+    "zh": "棉花糖",
+    "ja": "わたあめ"
+   },
+   "plural": {
+    "en": "cotton candies"
+   },
+   "counter": {
+    "zh": "支",
+    "ja": "ほん"
+   },
+   "colorable": true,
+   "colors": [
+    "pink",
+    "blue",
+    "purple"
+   ],
+   "categories": [
+    "food",
+    "table",
+    "ground"
+   ],
+   "envs": [
+    "nightmarket",
+    "park"
+   ],
+   "baseSize": 0.066,
+   "hit": {
+    "type": "ellipse",
+    "cx": 0.5,
+    "cy": 0.62,
+    "rx": 0.42,
+    "ry": 0.36
+   }
+  },
+  {
+   "id": "pinwheel",
+   "art": "art/objects/pinwheel.svg",
+   "names": {
+    "en": "pinwheel",
+    "zh": "風車",
+    "ja": "かざぐるま"
+   },
+   "plural": {
+    "en": "pinwheels"
+   },
+   "counter": {
+    "zh": "個",
+    "ja": "こ"
+   },
+   "colorable": true,
+   "colors": [
+    "red",
+    "blue",
+    "green",
+    "purple"
+   ],
+   "categories": [
+    "toy",
+    "ground",
+    "table"
+   ],
+   "envs": [
+    "nightmarket",
+    "park",
+    "farm"
+   ],
+   "baseSize": 0.066,
+   "hit": {
+    "type": "ellipse",
+    "cx": 0.5,
+    "cy": 0.62,
+    "rx": 0.42,
+    "ry": 0.36
+   }
+  },
+  {
+   "id": "scooter",
+   "art": "art/objects/scooter.svg",
+   "names": {
+    "en": "scooter",
+    "zh": "機車",
+    "ja": "バイク"
+   },
+   "plural": {
+    "en": "scooters"
+   },
+   "counter": {
+    "zh": "台",
+    "ja": "だい"
+   },
+   "colorable": true,
+   "colors": [
+    "red",
+    "blue",
+    "green",
+    "yellow"
+   ],
+   "categories": [
+    "thing",
+    "ground"
+   ],
+   "envs": [
+    "nightmarket",
+    "station"
+   ],
+   "baseSize": 0.108,
+   "hit": {
+    "type": "ellipse",
+    "cx": 0.5,
+    "cy": 0.62,
+    "rx": 0.42,
+    "ry": 0.36
+   }
+  },
+  {
+   "id": "robot",
+   "art": "art/objects/robot.svg",
+   "names": {
+    "en": "toy robot",
+    "zh": "機器人",
+    "ja": "ロボット"
+   },
+   "plural": {
+    "en": "toy robots"
+   },
+   "counter": {
+    "zh": "個",
+    "ja": "こ"
+   },
+   "colorable": true,
+   "colors": [
+    "blue",
+    "red",
+    "grey"
+   ],
+   "categories": [
+    "toy",
+    "ground",
+    "shelf",
+    "table"
+   ],
+   "envs": [
+    "nightmarket",
+    "home"
+   ],
+   "baseSize": 0.0696,
+   "hit": {
+    "type": "ellipse",
+    "cx": 0.5,
+    "cy": 0.62,
+    "rx": 0.42,
+    "ry": 0.36
+   }
+  },
+  {
+   "id": "popcorn",
+   "art": "art/objects/popcorn.svg",
+   "names": {
+    "en": "popcorn",
+    "zh": "爆米花",
+    "ja": "ポップコーン"
+   },
+   "plural": {
+    "en": "boxes of popcorn"
+   },
+   "counter": {
+    "zh": "盒",
+    "ja": "こ"
+   },
+   "colorable": false,
+   "categories": [
+    "food",
+    "table",
+    "bench",
+    "ground"
+   ],
+   "envs": [
+    "nightmarket",
+    "park"
+   ],
+   "baseSize": 0.06,
+   "hit": {
+    "type": "ellipse",
+    "cx": 0.5,
+    "cy": 0.62,
+    "rx": 0.42,
+    "ry": 0.36
+   }
+  },
+  {
+   "id": "sausage",
+   "art": "art/objects/sausage.svg",
+   "names": {
+    "en": "sausage",
+    "zh": "香腸",
+    "ja": "ソーセージ"
+   },
+   "plural": {
+    "en": "sausages"
+   },
+   "counter": {
+    "zh": "根",
+    "ja": "ほん"
+   },
+   "colorable": false,
+   "categories": [
+    "food",
+    "table"
+   ],
+   "envs": [
+    "nightmarket"
+   ],
+   "baseSize": 0.06,
+   "hit": {
+    "type": "ellipse",
+    "cx": 0.5,
+    "cy": 0.62,
+    "rx": 0.42,
+    "ry": 0.36
+   }
+  },
+  {
+   "id": "shavedice",
+   "art": "art/objects/shavedice.svg",
+   "names": {
+    "en": "shaved ice",
+    "zh": "剉冰",
+    "ja": "かきごおり"
+   },
+   "plural": {
+    "en": "bowls of shaved ice"
+   },
+   "counter": {
+    "zh": "碗",
+    "ja": "はい"
+   },
+   "colorable": true,
+   "colors": [
+    "pink",
+    "green",
+    "yellow"
+   ],
+   "categories": [
+    "food",
+    "table"
+   ],
+   "envs": [
+    "nightmarket"
+   ],
+   "baseSize": 0.0672,
+   "hit": {
+    "type": "ellipse",
+    "cx": 0.5,
+    "cy": 0.62,
+    "rx": 0.42,
+    "ry": 0.36
+   }
+  },
+  {
+   "id": "pineapple",
+   "art": "art/objects/pineapple.svg",
+   "names": {
+    "en": "pineapple",
+    "zh": "鳳梨",
+    "ja": "パイナップル"
+   },
+   "plural": {
+    "en": "pineapples"
+   },
+   "counter": {
+    "zh": "顆",
+    "ja": "こ"
+   },
+   "colorable": false,
+   "categories": [
+    "food",
+    "fruit",
+    "table",
+    "ground",
+    "shelf"
+   ],
+   "envs": [
+    "nightmarket",
+    "home"
+   ],
+   "baseSize": 0.0672,
+   "hit": {
+    "type": "ellipse",
+    "cx": 0.5,
+    "cy": 0.62,
+    "rx": 0.42,
+    "ry": 0.36
+   }
+  },
+  {
+   "id": "bicycle",
+   "art": "art/objects/bicycle.svg",
+   "names": {
+    "en": "bicycle",
+    "zh": "腳踏車",
+    "ja": "じてんしゃ"
+   },
+   "plural": {
+    "en": "bicycles"
+   },
+   "counter": {
+    "zh": "台",
+    "ja": "だい"
+   },
+   "colorable": true,
+   "colors": [
+    "red",
+    "blue",
+    "green",
+    "yellow"
+   ],
+   "categories": [
+    "thing",
+    "ground"
+   ],
+   "envs": [
+    "station",
+    "park",
+    "farm"
+   ],
+   "baseSize": 0.108,
+   "hit": {
+    "type": "ellipse",
+    "cx": 0.5,
+    "cy": 0.62,
+    "rx": 0.42,
+    "ry": 0.36
+   }
+  },
+  {
+   "id": "bus",
+   "art": "art/objects/bus.svg",
+   "names": {
+    "en": "bus",
+    "zh": "公車",
+    "ja": "バス"
+   },
+   "plural": {
+    "en": "buses"
+   },
+   "counter": {
+    "zh": "台",
+    "ja": "だい"
+   },
+   "colorable": true,
+   "colors": [
+    "yellow",
+    "red",
+    "green",
+    "blue"
+   ],
+   "categories": [
+    "thing",
+    "ground"
+   ],
+   "envs": [
+    "station"
+   ],
+   "baseSize": 0.12,
+   "hit": {
+    "type": "ellipse",
+    "cx": 0.5,
+    "cy": 0.62,
+    "rx": 0.42,
+    "ry": 0.36
+   }
+  },
+  {
+   "id": "suitcase",
+   "art": "art/objects/suitcase.svg",
+   "names": {
+    "en": "suitcase",
+    "zh": "行李箱",
+    "ja": "スーツケース"
+   },
+   "plural": {
+    "en": "suitcases"
+   },
+   "counter": {
+    "zh": "個",
+    "ja": "こ"
+   },
+   "colorable": true,
+   "colors": [
+    "blue",
+    "red",
+    "purple",
+    "green"
+   ],
+   "categories": [
+    "thing",
+    "ground"
+   ],
+   "envs": [
+    "station",
+    "home"
+   ],
+   "baseSize": 0.072,
+   "hit": {
+    "type": "ellipse",
+    "cx": 0.5,
+    "cy": 0.62,
+    "rx": 0.42,
+    "ry": 0.36
+   }
+  },
+  {
+   "id": "backpack",
+   "art": "art/objects/backpack.svg",
+   "names": {
+    "en": "backpack",
+    "zh": "背包",
+    "ja": "リュック"
+   },
+   "plural": {
+    "en": "backpacks"
+   },
+   "counter": {
+    "zh": "個",
+    "ja": "こ"
+   },
+   "colorable": true,
+   "colors": [
+    "red",
+    "blue",
+    "yellow",
+    "green"
+   ],
+   "categories": [
+    "thing",
+    "ground",
+    "bench"
+   ],
+   "envs": [
+    "station",
+    "park",
+    "home",
+    "forest"
+   ],
+   "baseSize": 0.0672,
+   "hit": {
+    "type": "ellipse",
+    "cx": 0.5,
+    "cy": 0.62,
+    "rx": 0.42,
+    "ry": 0.36
+   }
+  },
+  {
+   "id": "cone",
+   "art": "art/objects/cone.svg",
+   "names": {
+    "en": "traffic cone",
+    "zh": "三角錐",
+    "ja": "コーン"
+   },
+   "plural": {
+    "en": "traffic cones"
+   },
+   "counter": {
+    "zh": "個",
+    "ja": "こ"
+   },
+   "colorable": false,
+   "categories": [
+    "thing",
+    "ground"
+   ],
+   "envs": [
+    "station",
+    "park"
+   ],
+   "baseSize": 0.06,
+   "hit": {
+    "type": "ellipse",
+    "cx": 0.5,
+    "cy": 0.62,
+    "rx": 0.42,
+    "ry": 0.36
+   }
+  },
+  {
+   "id": "pigeon",
+   "art": "art/objects/pigeon.svg",
+   "names": {
+    "en": "pigeon",
+    "zh": "鴿子",
+    "ja": "ハト"
+   },
+   "plural": {
+    "en": "pigeons"
+   },
+   "counter": {
+    "zh": "隻",
+    "ja": "わ"
+   },
+   "colorable": false,
+   "categories": [
+    "animal",
+    "bird",
+    "ground",
+    "roof",
+    "sky",
+    "bench",
+    "tree"
+   ],
+   "envs": [
+    "station",
+    "park",
+    "nightmarket"
+   ],
+   "baseSize": 0.0624,
+   "hit": {
+    "type": "ellipse",
+    "cx": 0.5,
+    "cy": 0.62,
+    "rx": 0.42,
+    "ry": 0.36
+   }
+  },
+  {
+   "id": "mailbox",
+   "art": "art/objects/mailbox.svg",
+   "names": {
+    "en": "mailbox",
+    "zh": "郵筒",
+    "ja": "ポスト"
+   },
+   "plural": {
+    "en": "mailboxes"
+   },
+   "counter": {
+    "zh": "個",
+    "ja": "こ"
+   },
+   "colorable": false,
+   "categories": [
+    "thing",
+    "ground"
+   ],
+   "envs": [
+    "station"
+   ],
+   "baseSize": 0.0744,
+   "hit": {
+    "type": "ellipse",
+    "cx": 0.5,
+    "cy": 0.62,
+    "rx": 0.42,
+    "ry": 0.36
+   }
+  },
+  {
+   "id": "newspaper",
+   "art": "art/objects/newspaper.svg",
+   "names": {
+    "en": "newspaper",
+    "zh": "報紙",
+    "ja": "しんぶん"
+   },
+   "plural": {
+    "en": "newspapers"
+   },
+   "counter": {
+    "zh": "份",
+    "ja": "まい"
+   },
+   "colorable": false,
+   "categories": [
+    "thing",
+    "ground",
+    "bench",
+    "table"
+   ],
+   "envs": [
+    "station",
+    "home",
+    "park"
+   ],
+   "baseSize": 0.0672,
+   "hit": {
+    "type": "ellipse",
+    "cx": 0.5,
+    "cy": 0.62,
+    "rx": 0.42,
+    "ry": 0.36
+   }
+  },
+  {
+   "id": "clock",
+   "art": "art/objects/clock.svg",
+   "names": {
+    "en": "alarm clock",
+    "zh": "鬧鐘",
+    "ja": "めざましどけい"
+   },
+   "plural": {
+    "en": "alarm clocks"
+   },
+   "counter": {
+    "zh": "個",
+    "ja": "こ"
+   },
+   "colorable": true,
+   "colors": [
+    "red",
+    "blue",
+    "yellow",
+    "green"
+   ],
+   "categories": [
+    "thing",
+    "shelf",
+    "table",
+    "sill"
+   ],
+   "envs": [
+    "station",
+    "home"
+   ],
+   "baseSize": 0.06,
+   "hit": {
+    "type": "ellipse",
+    "cx": 0.5,
+    "cy": 0.62,
+    "rx": 0.42,
+    "ry": 0.36
+   }
+  },
+  {
+   "id": "cow",
+   "art": "art/objects/cow.svg",
+   "names": {
+    "en": "cow",
+    "zh": "乳牛",
+    "ja": "うし"
+   },
+   "plural": {
+    "en": "cows"
+   },
+   "counter": {
+    "zh": "頭",
+    "ja": "とう"
+   },
+   "colorable": false,
+   "categories": [
+    "animal",
+    "ground"
+   ],
+   "envs": [
+    "farm"
+   ],
+   "baseSize": 0.1104,
+   "hit": {
+    "type": "ellipse",
+    "cx": 0.5,
+    "cy": 0.62,
+    "rx": 0.42,
+    "ry": 0.36
+   }
+  },
+  {
+   "id": "pig",
+   "art": "art/objects/pig.svg",
+   "names": {
+    "en": "pig",
+    "zh": "小豬",
+    "ja": "ぶた"
+   },
+   "plural": {
+    "en": "pigs"
+   },
+   "counter": {
+    "zh": "隻",
+    "ja": "ひき"
+   },
+   "colorable": false,
+   "categories": [
+    "animal",
+    "ground"
+   ],
+   "envs": [
+    "farm"
+   ],
+   "baseSize": 0.0864,
+   "hit": {
+    "type": "ellipse",
+    "cx": 0.5,
+    "cy": 0.62,
+    "rx": 0.42,
+    "ry": 0.36
+   }
+  },
+  {
+   "id": "sheep",
+   "art": "art/objects/sheep.svg",
+   "names": {
+    "en": "sheep",
+    "zh": "綿羊",
+    "ja": "ひつじ"
+   },
+   "plural": {
+    "en": "sheep"
+   },
+   "counter": {
+    "zh": "隻",
+    "ja": "ひき"
+   },
+   "colorable": false,
+   "categories": [
+    "animal",
+    "ground"
+   ],
+   "envs": [
+    "farm"
+   ],
+   "baseSize": 0.09,
+   "hit": {
+    "type": "ellipse",
+    "cx": 0.5,
+    "cy": 0.62,
+    "rx": 0.42,
+    "ry": 0.36
+   }
+  },
+  {
+   "id": "chicken",
+   "art": "art/objects/chicken.svg",
+   "names": {
+    "en": "hen",
+    "zh": "母雞",
+    "ja": "にわとり"
+   },
+   "plural": {
+    "en": "hens"
+   },
+   "counter": {
+    "zh": "隻",
+    "ja": "わ"
+   },
+   "colorable": false,
+   "categories": [
+    "animal",
+    "bird",
+    "ground",
+    "roof"
+   ],
+   "envs": [
+    "farm"
+   ],
+   "baseSize": 0.0744,
+   "hit": {
+    "type": "ellipse",
+    "cx": 0.5,
+    "cy": 0.62,
+    "rx": 0.42,
+    "ry": 0.36
+   }
+  },
+  {
+   "id": "chick",
+   "art": "art/objects/chick.svg",
+   "names": {
+    "en": "chick",
+    "zh": "小雞",
+    "ja": "ひよこ"
+   },
+   "plural": {
+    "en": "chicks"
+   },
+   "counter": {
+    "zh": "隻",
+    "ja": "わ"
+   },
+   "colorable": false,
+   "categories": [
+    "animal",
+    "bird",
+    "ground",
+    "table"
+   ],
+   "envs": [
+    "farm",
+    "park"
+   ],
+   "baseSize": 0.048,
+   "hit": {
+    "type": "ellipse",
+    "cx": 0.5,
+    "cy": 0.62,
+    "rx": 0.42,
+    "ry": 0.36
+   }
+  },
+  {
+   "id": "horse",
+   "art": "art/objects/horse.svg",
+   "names": {
+    "en": "horse",
+    "zh": "馬",
+    "ja": "うま"
+   },
+   "plural": {
+    "en": "horses"
+   },
+   "counter": {
+    "zh": "匹",
+    "ja": "とう"
+   },
+   "colorable": false,
+   "categories": [
+    "animal",
+    "ground"
+   ],
+   "envs": [
+    "farm"
+   ],
+   "baseSize": 0.114,
+   "hit": {
+    "type": "ellipse",
+    "cx": 0.5,
+    "cy": 0.62,
+    "rx": 0.42,
+    "ry": 0.36
+   }
+  },
+  {
+   "id": "carrot",
+   "art": "art/objects/carrot.svg",
+   "names": {
+    "en": "carrot",
+    "zh": "紅蘿蔔",
+    "ja": "にんじん"
+   },
+   "plural": {
+    "en": "carrots"
+   },
+   "counter": {
+    "zh": "根",
+    "ja": "ほん"
+   },
+   "colorable": false,
+   "categories": [
+    "food",
+    "ground",
+    "table",
+    "shelf"
+   ],
+   "envs": [
+    "farm",
+    "home"
+   ],
+   "baseSize": 0.06,
+   "hit": {
+    "type": "ellipse",
+    "cx": 0.5,
+    "cy": 0.62,
+    "rx": 0.42,
+    "ry": 0.36
+   }
+  },
+  {
+   "id": "egg",
+   "art": "art/objects/egg.svg",
+   "names": {
+    "en": "egg",
+    "zh": "雞蛋",
+    "ja": "たまご"
+   },
+   "plural": {
+    "en": "eggs"
+   },
+   "counter": {
+    "zh": "顆",
+    "ja": "こ"
+   },
+   "colorable": false,
+   "categories": [
+    "food",
+    "ground",
+    "table",
+    "shelf"
+   ],
+   "envs": [
+    "farm",
+    "home"
+   ],
+   "baseSize": 0.0456,
+   "hit": {
+    "type": "ellipse",
+    "cx": 0.5,
+    "cy": 0.62,
+    "rx": 0.42,
+    "ry": 0.36
+   }
+  },
+  {
+   "id": "pumpkin",
+   "art": "art/objects/pumpkin.svg",
+   "names": {
+    "en": "pumpkin",
+    "zh": "南瓜",
+    "ja": "かぼちゃ"
+   },
+   "plural": {
+    "en": "pumpkins"
+   },
+   "counter": {
+    "zh": "顆",
+    "ja": "こ"
+   },
+   "colorable": false,
+   "categories": [
+    "food",
+    "ground",
+    "table"
+   ],
+   "envs": [
+    "farm",
+    "forest"
+   ],
+   "baseSize": 0.078,
+   "hit": {
+    "type": "ellipse",
+    "cx": 0.5,
+    "cy": 0.62,
+    "rx": 0.42,
+    "ry": 0.36
+   }
+  },
+  {
+   "id": "tomato",
+   "art": "art/objects/tomato.svg",
+   "names": {
+    "en": "tomato",
+    "zh": "番茄",
+    "ja": "トマト"
+   },
+   "plural": {
+    "en": "tomatoes"
+   },
+   "counter": {
+    "zh": "顆",
+    "ja": "こ"
+   },
+   "colorable": false,
+   "categories": [
+    "food",
+    "fruit",
+    "ground",
+    "table",
+    "shelf"
+   ],
+   "envs": [
+    "farm",
+    "home"
+   ],
+   "baseSize": 0.0504,
+   "hit": {
+    "type": "ellipse",
+    "cx": 0.5,
+    "cy": 0.62,
+    "rx": 0.42,
+    "ry": 0.36
+   }
+  },
+  {
+   "id": "basket",
+   "art": "art/objects/basket.svg",
+   "names": {
+    "en": "basket",
+    "zh": "籃子",
+    "ja": "かご"
+   },
+   "plural": {
+    "en": "baskets"
+   },
+   "counter": {
+    "zh": "個",
+    "ja": "こ"
+   },
+   "colorable": false,
+   "categories": [
+    "thing",
+    "ground",
+    "table"
+   ],
+   "envs": [
+    "farm",
+    "forest",
+    "park"
+   ],
+   "baseSize": 0.0744,
+   "hit": {
+    "type": "ellipse",
+    "cx": 0.5,
+    "cy": 0.62,
+    "rx": 0.42,
+    "ry": 0.36
+   }
+  },
+  {
+   "id": "wateringcan",
+   "art": "art/objects/wateringcan.svg",
+   "names": {
+    "en": "watering can",
+    "zh": "澆水壺",
+    "ja": "じょうろ"
+   },
+   "plural": {
+    "en": "watering cans"
+   },
+   "counter": {
+    "zh": "個",
+    "ja": "こ"
+   },
+   "colorable": true,
+   "colors": [
+    "green",
+    "blue",
+    "red",
+    "yellow"
+   ],
+   "categories": [
+    "thing",
+    "ground"
+   ],
+   "envs": [
+    "farm",
+    "park",
+    "home"
+   ],
+   "baseSize": 0.078,
+   "hit": {
+    "type": "ellipse",
+    "cx": 0.5,
+    "cy": 0.62,
+    "rx": 0.42,
+    "ry": 0.36
+   }
+  },
+  {
+   "id": "milk",
+   "art": "art/objects/milk.svg",
+   "names": {
+    "en": "milk bottle",
+    "zh": "牛奶瓶",
+    "ja": "ぎゅうにゅう"
+   },
+   "plural": {
+    "en": "milk bottles"
+   },
+   "counter": {
+    "zh": "瓶",
+    "ja": "ほん"
+   },
+   "colorable": false,
+   "categories": [
+    "food",
+    "table",
+    "shelf",
+    "ground",
+    "sill"
+   ],
+   "envs": [
+    "farm",
+    "home"
+   ],
+   "baseSize": 0.0504,
+   "hit": {
+    "type": "ellipse",
+    "cx": 0.5,
+    "cy": 0.62,
+    "rx": 0.42,
+    "ry": 0.36
+   }
+  },
+  {
+   "id": "mushroom",
+   "art": "art/objects/mushroom.svg",
+   "names": {
+    "en": "mushroom",
+    "zh": "香菇",
+    "ja": "きのこ"
+   },
+   "plural": {
+    "en": "mushrooms"
+   },
+   "counter": {
+    "zh": "朵",
+    "ja": "ほん"
+   },
+   "colorable": true,
+   "colors": [
+    "red",
+    "brown",
+    "yellow"
+   ],
+   "categories": [
+    "plant",
+    "ground"
+   ],
+   "envs": [
+    "forest",
+    "farm"
+   ],
+   "baseSize": 0.06,
+   "hit": {
+    "type": "ellipse",
+    "cx": 0.5,
+    "cy": 0.62,
+    "rx": 0.42,
+    "ry": 0.36
+   }
+  },
+  {
+   "id": "squirrel",
+   "art": "art/objects/squirrel.svg",
+   "names": {
+    "en": "squirrel",
+    "zh": "松鼠",
+    "ja": "リス"
+   },
+   "plural": {
+    "en": "squirrels"
+   },
+   "counter": {
+    "zh": "隻",
+    "ja": "ひき"
+   },
+   "colorable": false,
+   "categories": [
+    "animal",
+    "ground",
+    "tree",
+    "roof",
+    "bench"
+   ],
+   "envs": [
+    "forest",
+    "park"
+   ],
+   "baseSize": 0.0744,
+   "hit": {
+    "type": "ellipse",
+    "cx": 0.5,
+    "cy": 0.62,
+    "rx": 0.42,
+    "ry": 0.36
+   }
+  },
+  {
+   "id": "acorn",
+   "art": "art/objects/acorn.svg",
+   "names": {
+    "en": "acorn",
+    "zh": "橡實",
+    "ja": "どんぐり"
+   },
+   "plural": {
+    "en": "acorns"
+   },
+   "counter": {
+    "zh": "顆",
+    "ja": "こ"
+   },
+   "colorable": false,
+   "categories": [
+    "plant",
+    "ground",
+    "table"
+   ],
+   "envs": [
+    "forest",
+    "park"
+   ],
+   "baseSize": 0.0432,
+   "hit": {
+    "type": "ellipse",
+    "cx": 0.5,
+    "cy": 0.62,
+    "rx": 0.42,
+    "ry": 0.36
+   }
+  },
+  {
+   "id": "leaf",
+   "art": "art/objects/leaf.svg",
+   "names": {
+    "en": "leaf",
+    "zh": "葉子",
+    "ja": "はっぱ"
+   },
+   "plural": {
+    "en": "leaves"
+   },
+   "counter": {
+    "zh": "片",
+    "ja": "まい"
+   },
+   "colorable": true,
+   "colors": [
+    "red",
+    "orange",
+    "yellow",
+    "green"
+   ],
+   "categories": [
+    "plant",
+    "ground",
+    "water",
+    "table",
+    "bench"
+   ],
+   "envs": [
+    "forest",
+    "park"
+   ],
+   "baseSize": 0.0552,
+   "hit": {
+    "type": "ellipse",
+    "cx": 0.5,
+    "cy": 0.62,
+    "rx": 0.42,
+    "ry": 0.36
+   }
+  },
+  {
+   "id": "pinecone",
+   "art": "art/objects/pinecone.svg",
+   "names": {
+    "en": "pinecone",
+    "zh": "松果",
+    "ja": "まつぼっくり"
+   },
+   "plural": {
+    "en": "pinecones"
+   },
+   "counter": {
+    "zh": "顆",
+    "ja": "こ"
+   },
+   "colorable": false,
+   "categories": [
+    "plant",
+    "ground"
+   ],
+   "envs": [
+    "forest"
+   ],
+   "baseSize": 0.0504,
+   "hit": {
+    "type": "ellipse",
+    "cx": 0.5,
+    "cy": 0.62,
+    "rx": 0.42,
+    "ry": 0.36
+   }
+  },
+  {
+   "id": "ladybug",
+   "art": "art/objects/ladybug.svg",
+   "names": {
+    "en": "ladybug",
+    "zh": "瓢蟲",
+    "ja": "てんとうむし"
+   },
+   "plural": {
+    "en": "ladybugs"
+   },
+   "counter": {
+    "zh": "隻",
+    "ja": "ひき"
+   },
+   "colorable": false,
+   "categories": [
+    "animal",
+    "ground",
+    "tree",
+    "table",
+    "sill",
+    "bench"
+   ],
+   "envs": [
+    "forest",
+    "park",
+    "farm"
+   ],
+   "baseSize": 0.048,
+   "hit": {
+    "type": "ellipse",
+    "cx": 0.5,
+    "cy": 0.62,
+    "rx": 0.42,
+    "ry": 0.36
+   }
+  },
+  {
+   "id": "bee",
+   "art": "art/objects/bee.svg",
+   "names": {
+    "en": "bee",
+    "zh": "蜜蜂",
+    "ja": "ミツバチ"
+   },
+   "plural": {
+    "en": "bees"
+   },
+   "counter": {
+    "zh": "隻",
+    "ja": "ひき"
+   },
+   "colorable": false,
+   "categories": [
+    "animal",
+    "sky",
+    "ground",
+    "tree"
+   ],
+   "envs": [
+    "forest",
+    "farm",
+    "park"
+   ],
+   "baseSize": 0.0504,
+   "hit": {
+    "type": "ellipse",
+    "cx": 0.5,
+    "cy": 0.62,
+    "rx": 0.42,
+    "ry": 0.36
+   }
+  },
+  {
+   "id": "strawberry",
+   "art": "art/objects/strawberry.svg",
+   "names": {
+    "en": "strawberry",
+    "zh": "草莓",
+    "ja": "いちご"
+   },
+   "plural": {
+    "en": "strawberries"
+   },
+   "counter": {
+    "zh": "顆",
+    "ja": "こ"
+   },
+   "colorable": false,
+   "categories": [
+    "food",
+    "fruit",
+    "ground",
+    "table"
+   ],
+   "envs": [
+    "forest",
+    "farm",
+    "home",
+    "nightmarket"
+   ],
+   "baseSize": 0.0504,
+   "hit": {
+    "type": "ellipse",
+    "cx": 0.5,
+    "cy": 0.62,
+    "rx": 0.42,
+    "ry": 0.36
+   }
+  },
+  {
+   "id": "beetle",
+   "art": "art/objects/beetle.svg",
+   "names": {
+    "en": "beetle",
+    "zh": "獨角仙",
+    "ja": "カブトムシ"
+   },
+   "plural": {
+    "en": "beetles"
+   },
+   "counter": {
+    "zh": "隻",
+    "ja": "ひき"
+   },
+   "colorable": false,
+   "categories": [
+    "animal",
+    "ground",
+    "tree"
+   ],
+   "envs": [
+    "forest"
+   ],
+   "baseSize": 0.06,
+   "hit": {
+    "type": "ellipse",
+    "cx": 0.5,
+    "cy": 0.62,
+    "rx": 0.42,
+    "ry": 0.36
+   }
+  },
+  {
+   "id": "skateboard",
+   "art": "art/objects/skateboard.svg",
+   "names": {
+    "en": "skateboard",
+    "zh": "滑板",
+    "ja": "スケボー"
+   },
+   "plural": {
+    "en": "skateboards"
+   },
+   "counter": {
+    "zh": "塊",
+    "ja": "まい"
+   },
+   "colorable": true,
+   "colors": [
+    "red",
+    "blue",
+    "green",
+    "purple"
+   ],
+   "categories": [
+    "toy",
+    "ground"
+   ],
+   "envs": [
+    "park",
+    "station"
+   ],
+   "baseSize": 0.084,
+   "hit": {
+    "type": "ellipse",
+    "cx": 0.5,
+    "cy": 0.62,
+    "rx": 0.42,
+    "ry": 0.36
+   }
+  },
+  {
+   "id": "frisbee",
+   "art": "art/objects/frisbee.svg",
+   "names": {
+    "en": "flying disc",
+    "zh": "飛盤",
+    "ja": "フリスビー"
+   },
+   "plural": {
+    "en": "flying discs"
+   },
+   "counter": {
+    "zh": "個",
+    "ja": "まい"
+   },
+   "colorable": true,
+   "colors": [
+    "red",
+    "yellow",
+    "blue",
+    "green"
+   ],
+   "categories": [
+    "toy",
+    "ground",
+    "sky",
+    "tree"
+   ],
+   "envs": [
+    "park",
+    "beach"
+   ],
+   "baseSize": 0.0624,
+   "hit": {
+    "type": "ellipse",
+    "cx": 0.5,
+    "cy": 0.62,
+    "rx": 0.42,
+    "ry": 0.36
+   }
+  },
+  {
+   "id": "jumprope",
+   "art": "art/objects/jumprope.svg",
+   "names": {
+    "en": "jump rope",
+    "zh": "跳繩",
+    "ja": "なわとび"
+   },
+   "plural": {
+    "en": "jump ropes"
+   },
+   "counter": {
+    "zh": "條",
+    "ja": "ほん"
+   },
+   "colorable": true,
+   "colors": [
+    "pink",
+    "blue",
+    "green",
+    "yellow"
+   ],
+   "categories": [
+    "toy",
+    "ground",
+    "bench"
+   ],
+   "envs": [
+    "park",
+    "home"
+   ],
+   "baseSize": 0.078,
+   "hit": {
+    "type": "ellipse",
+    "cx": 0.5,
+    "cy": 0.62,
+    "rx": 0.42,
+    "ry": 0.36
+   }
+  },
+  {
+   "id": "sandwich",
+   "art": "art/objects/sandwich.svg",
+   "names": {
+    "en": "sandwich",
+    "zh": "三明治",
+    "ja": "サンドイッチ"
+   },
+   "plural": {
+    "en": "sandwiches"
+   },
+   "counter": {
+    "zh": "個",
+    "ja": "こ"
+   },
+   "colorable": false,
+   "categories": [
+    "food",
+    "table",
+    "bench",
+    "ground"
+   ],
+   "envs": [
+    "park",
+    "station",
+    "home"
+   ],
+   "baseSize": 0.06,
+   "hit": {
+    "type": "ellipse",
+    "cx": 0.5,
+    "cy": 0.62,
+    "rx": 0.42,
+    "ry": 0.36
+   }
+  },
+  {
+   "id": "lamp",
+   "art": "art/objects/lamp.svg",
+   "names": {
+    "en": "lamp",
+    "zh": "檯燈",
+    "ja": "ランプ"
+   },
+   "plural": {
+    "en": "lamps"
+   },
+   "counter": {
+    "zh": "盞",
+    "ja": "こ"
+   },
+   "colorable": true,
+   "colors": [
+    "yellow",
+    "pink",
+    "blue",
+    "green"
+   ],
+   "categories": [
+    "thing",
+    "table",
+    "shelf",
+    "ground"
+   ],
+   "envs": [
+    "home"
+   ],
+   "baseSize": 0.072,
+   "hit": {
+    "type": "ellipse",
+    "cx": 0.5,
+    "cy": 0.62,
+    "rx": 0.42,
+    "ry": 0.36
+   }
+  },
+  {
+   "id": "pillow",
+   "art": "art/objects/pillow.svg",
+   "names": {
+    "en": "pillow",
+    "zh": "枕頭",
+    "ja": "まくら"
+   },
+   "plural": {
+    "en": "pillows"
+   },
+   "counter": {
+    "zh": "個",
+    "ja": "こ"
+   },
+   "colorable": true,
+   "colors": [
+    "pink",
+    "blue",
+    "yellow",
+    "green"
+   ],
+   "categories": [
+    "thing",
+    "ground",
+    "bench",
+    "shelf"
+   ],
+   "envs": [
+    "home"
+   ],
+   "baseSize": 0.0768,
+   "hit": {
+    "type": "ellipse",
+    "cx": 0.5,
+    "cy": 0.62,
+    "rx": 0.42,
+    "ry": 0.36
+   }
+  },
+  {
+   "id": "sock",
+   "art": "art/objects/sock.svg",
+   "names": {
+    "en": "sock",
+    "zh": "襪子",
+    "ja": "くつした"
+   },
+   "plural": {
+    "en": "socks"
+   },
+   "counter": {
+    "zh": "隻",
+    "ja": "こ"
+   },
+   "colorable": true,
+   "colors": [
+    "red",
+    "blue",
+    "green",
+    "yellow"
+   ],
+   "categories": [
+    "thing",
+    "ground",
+    "bench",
+    "shelf"
+   ],
+   "envs": [
+    "home"
+   ],
+   "baseSize": 0.0552,
+   "hit": {
+    "type": "ellipse",
+    "cx": 0.5,
+    "cy": 0.62,
+    "rx": 0.42,
+    "ry": 0.36
+   }
+  },
+  {
+   "id": "toothbrush",
+   "art": "art/objects/toothbrush.svg",
+   "names": {
+    "en": "toothbrush",
+    "zh": "牙刷",
+    "ja": "はブラシ"
+   },
+   "plural": {
+    "en": "toothbrushes"
+   },
+   "counter": {
+    "zh": "支",
+    "ja": "ほん"
+   },
+   "colorable": true,
+   "colors": [
+    "blue",
+    "pink",
+    "green",
+    "yellow"
+   ],
+   "categories": [
+    "thing",
+    "shelf",
+    "table",
+    "sill"
+   ],
+   "envs": [
+    "home"
+   ],
+   "baseSize": 0.06,
+   "hit": {
+    "type": "ellipse",
+    "cx": 0.5,
+    "cy": 0.62,
+    "rx": 0.42,
+    "ry": 0.28
+   }
+  },
+  {
+   "id": "blocks",
+   "art": "art/objects/blocks.svg",
+   "names": {
+    "en": "toy block",
+    "zh": "積木",
+    "ja": "つみき"
+   },
+   "plural": {
+    "en": "toy blocks"
+   },
+   "counter": {
+    "zh": "個",
+    "ja": "こ"
+   },
+   "colorable": true,
+   "colors": [
+    "red",
+    "blue",
+    "yellow",
+    "green"
+   ],
+   "categories": [
+    "toy",
+    "ground",
+    "shelf",
+    "table"
+   ],
+   "envs": [
+    "home",
+    "park"
+   ],
+   "baseSize": 0.0552,
+   "hit": {
+    "type": "ellipse",
+    "cx": 0.5,
+    "cy": 0.62,
+    "rx": 0.42,
+    "ry": 0.36
+   }
+  },
+  {
+   "id": "crayon",
+   "art": "art/objects/crayon.svg",
+   "names": {
+    "en": "crayon",
+    "zh": "蠟筆",
+    "ja": "クレヨン"
+   },
+   "plural": {
+    "en": "crayons"
+   },
+   "counter": {
+    "zh": "支",
+    "ja": "ほん"
+   },
+   "colorable": true,
+   "colors": [
+    "red",
+    "blue",
+    "yellow",
+    "green",
+    "purple"
+   ],
+   "categories": [
+    "toy",
+    "table",
+    "ground",
+    "shelf"
+   ],
+   "envs": [
+    "home"
+   ],
+   "baseSize": 0.0576,
+   "hit": {
+    "type": "ellipse",
+    "cx": 0.5,
+    "cy": 0.62,
+    "rx": 0.42,
+    "ry": 0.26
+   }
+  },
+  {
+   "id": "key",
+   "art": "art/objects/key.svg",
+   "names": {
+    "en": "key",
+    "zh": "鑰匙",
+    "ja": "かぎ"
+   },
+   "plural": {
+    "en": "keys"
+   },
+   "counter": {
+    "zh": "把",
+    "ja": "ほん"
+   },
+   "colorable": false,
+   "categories": [
+    "thing",
+    "table",
+    "ground",
+    "shelf",
+    "sill"
+   ],
+   "envs": [
+    "home",
+    "station"
+   ],
+   "baseSize": 0.0504,
+   "hit": {
+    "type": "ellipse",
+    "cx": 0.5,
+    "cy": 0.62,
+    "rx": 0.42,
+    "ry": 0.3
+   }
+  },
+  {
+   "id": "glasses",
+   "art": "art/objects/glasses.svg",
+   "names": {
+    "en": "glasses",
+    "zh": "眼鏡",
+    "ja": "めがね"
+   },
+   "plural": {
+    "en": "glasses"
+   },
+   "counter": {
+    "zh": "副",
+    "ja": "こ"
+   },
+   "colorable": true,
+   "colors": [
+    "red",
+    "blue",
+    "black",
+    "brown"
+   ],
+   "categories": [
+    "thing",
+    "table",
+    "shelf",
+    "bench"
+   ],
+   "envs": [
+    "home",
+    "station"
+   ],
+   "baseSize": 0.0624,
+   "hit": {
+    "type": "ellipse",
+    "cx": 0.5,
+    "cy": 0.62,
+    "rx": 0.42,
+    "ry": 0.36
+   }
+  },
+  {
+   "id": "toytrain",
+   "art": "art/objects/toytrain.svg",
+   "names": {
+    "en": "toy train",
+    "zh": "玩具火車",
+    "ja": "きしゃのおもちゃ"
+   },
+   "plural": {
+    "en": "toy trains"
+   },
+   "counter": {
+    "zh": "台",
+    "ja": "だい"
+   },
+   "colorable": true,
+   "colors": [
+    "red",
+    "blue",
+    "green",
+    "yellow"
+   ],
+   "categories": [
+    "toy",
+    "ground",
+    "shelf",
+    "table"
+   ],
+   "envs": [
+    "home",
+    "station"
+   ],
+   "baseSize": 0.084,
+   "hit": {
+    "type": "ellipse",
+    "cx": 0.5,
+    "cy": 0.62,
+    "rx": 0.42,
+    "ry": 0.36
+   }
+  },
+  {
+   "id": "jellyfish",
+   "art": "art/objects/jellyfish.svg",
+   "names": {
+    "en": "jellyfish",
+    "zh": "水母",
+    "ja": "クラゲ"
+   },
+   "plural": {
+    "en": "jellyfish"
+   },
+   "counter": {
+    "zh": "隻",
+    "ja": "ひき"
+   },
+   "colorable": false,
+   "categories": [
+    "animal",
+    "sea",
+    "underwater"
+   ],
+   "envs": [
+    "harbour"
+   ],
+   "baseSize": 0.0672,
+   "hit": {
+    "type": "ellipse",
+    "cx": 0.5,
+    "cy": 0.62,
+    "rx": 0.42,
+    "ry": 0.36
+   }
+  },
+  {
+   "id": "seahorse",
+   "art": "art/objects/seahorse.svg",
+   "names": {
+    "en": "seahorse",
+    "zh": "海馬",
+    "ja": "タツノオトシゴ"
+   },
+   "plural": {
+    "en": "seahorses"
+   },
+   "counter": {
+    "zh": "隻",
+    "ja": "ひき"
+   },
+   "colorable": false,
+   "categories": [
+    "animal",
+    "sea",
+    "underwater"
+   ],
+   "envs": [
+    "harbour"
+   ],
+   "baseSize": 0.06,
+   "hit": {
+    "type": "ellipse",
+    "cx": 0.5,
+    "cy": 0.62,
+    "rx": 0.42,
+    "ry": 0.36
+   }
+  },
+  {
+   "id": "dolphin",
+   "art": "art/objects/dolphin.svg",
+   "names": {
+    "en": "dolphin",
+    "zh": "海豚",
+    "ja": "イルカ"
+   },
+   "plural": {
+    "en": "dolphins"
+   },
+   "counter": {
+    "zh": "隻",
+    "ja": "とう"
+   },
+   "colorable": false,
+   "categories": [
+    "animal",
+    "sea",
+    "underwater",
+    "water"
+   ],
+   "envs": [
+    "harbour"
+   ],
+   "baseSize": 0.102,
+   "hit": {
+    "type": "ellipse",
+    "cx": 0.5,
+    "cy": 0.62,
+    "rx": 0.42,
+    "ry": 0.36
+   }
+  },
+  {
+   "id": "whale",
+   "art": "art/objects/whale.svg",
+   "names": {
+    "en": "whale",
+    "zh": "鯨魚",
+    "ja": "クジラ"
+   },
+   "plural": {
+    "en": "whales"
+   },
+   "counter": {
+    "zh": "隻",
+    "ja": "とう"
+   },
+   "colorable": false,
+   "categories": [
+    "animal",
+    "sea",
+    "underwater",
+    "water"
+   ],
+   "envs": [
+    "harbour"
+   ],
+   "baseSize": 0.12,
+   "hit": {
+    "type": "ellipse",
+    "cx": 0.5,
+    "cy": 0.62,
+    "rx": 0.42,
+    "ry": 0.36
+   }
+  },
+  {
+   "id": "pufferfish",
+   "art": "art/objects/pufferfish.svg",
+   "names": {
+    "en": "pufferfish",
+    "zh": "河豚",
+    "ja": "フグ"
+   },
+   "plural": {
+    "en": "pufferfish"
+   },
+   "counter": {
+    "zh": "隻",
+    "ja": "ひき"
+   },
+   "colorable": false,
+   "categories": [
+    "animal",
+    "sea",
+    "underwater"
+   ],
+   "envs": [
+    "harbour"
+   ],
+   "baseSize": 0.0624,
+   "hit": {
+    "type": "ellipse",
+    "cx": 0.5,
+    "cy": 0.62,
+    "rx": 0.42,
+    "ry": 0.36
+   }
+  },
+  {
+   "id": "submarine",
+   "art": "art/objects/submarine.svg",
+   "names": {
+    "en": "submarine",
+    "zh": "潛水艇",
+    "ja": "せんすいかん"
+   },
+   "plural": {
+    "en": "submarines"
+   },
+   "counter": {
+    "zh": "艘",
+    "ja": "そう"
+   },
+   "colorable": false,
+   "categories": [
+    "thing",
+    "underwater",
+    "water"
+   ],
+   "envs": [
+    "harbour"
+   ],
+   "baseSize": 0.108,
+   "hit": {
+    "type": "ellipse",
+    "cx": 0.5,
+    "cy": 0.62,
+    "rx": 0.42,
+    "ry": 0.36
+   }
   }
  ]
 }
