@@ -1,0 +1,483 @@
+{
+ "level": 29,
+ "chapter": 6,
+ "tray": "voice",
+ "difficulty": {
+  "scale": [
+   0.362,
+   0.341
+  ],
+  "fillers": [
+   132,
+   136
+  ],
+  "overlap": 0.3,
+  "maxOcclusion": 0.45,
+  "decoys": "similar",
+  "camouflage": true
+ },
+ "pictures": [
+  {
+   "env": "hokkaido",
+   "variant": "night",
+   "seed": 29001,
+   "tasks": [
+    {
+     "find": "corn",
+     "count": 6
+    },
+    {
+     "find": "snowman",
+     "count": 6
+    },
+    {
+     "find": "umbrella",
+     "count": 4
+    },
+    {
+     "find": "flower",
+     "color": "purple"
+    },
+    {
+     "find": "beanie",
+     "color": "blue"
+    },
+    {
+     "find": "crane",
+     "size": "big"
+    }
+   ]
+  },
+  {
+   "env": "forest",
+   "variant": "night",
+   "seed": 29038,
+   "tasks": [
+    {
+     "find": "pinecone",
+     "count": 2
+    },
+    {
+     "find": "acorn",
+     "count": 6
+    },
+    {
+     "find": "strawberry",
+     "count": 3
+    },
+    {
+     "find": "backpack",
+     "color": "yellow"
+    },
+    {
+     "find": "leaf",
+     "color": "orange"
+    },
+    {
+     "find": "ladybug",
+     "size": "big"
+    },
+    {
+     "find": "beetle",
+     "count": 2,
+     "relation": {
+      "type": "on",
+      "anchor": "bigtree"
+     }
+    },
+    {
+     "find": "basket",
+     "relation": {
+      "type": "between",
+      "anchor": "stump",
+      "anchor2": "rock"
+     }
+    },
+    {
+     "find": "rabbit",
+     "relation": {
+      "type": "behind",
+      "anchor": "stump"
+     }
+    },
+    {
+     "find": "frog",
+     "relation": {
+      "type": "in",
+      "anchor": "stream"
+     }
+    }
+   ]
+  },
+  {
+   "env": "harbour",
+   "variant": "sunset",
+   "seed": 29176,
+   "tasks": [
+    {
+     "find": "dolphin",
+     "count": 3
+    },
+    {
+     "find": "jellyfish",
+     "count": 6
+    },
+    {
+     "find": "pufferfish",
+     "count": 6
+    },
+    {
+     "find": "sunglasses",
+     "color": "pink"
+    },
+    {
+     "find": "fish",
+     "color": "yellow"
+    },
+    {
+     "find": "submarine",
+     "size": "small"
+    },
+    {
+     "find": "whale",
+     "relation": {
+      "type": "between",
+      "anchor": "seaweed1",
+      "anchor2": "seaweed2"
+     }
+    }
+   ]
+  },
+  {
+   "env": "beach",
+   "variant": "night",
+   "seed": 29112,
+   "tasks": [
+    {
+     "find": "shell",
+     "count": 5
+    },
+    {
+     "find": "sandcastle",
+     "count": 6
+    },
+    {
+     "find": "flipflop",
+     "count": 6
+    },
+    {
+     "find": "kite",
+     "color": "yellow"
+    },
+    {
+     "find": "car",
+     "color": "yellow"
+    }
+   ]
+  },
+  {
+   "env": "hokkaido",
+   "variant": "day",
+   "seed": 29250,
+   "tasks": [
+    {
+     "find": "snowman",
+     "count": 3
+    },
+    {
+     "find": "dog",
+     "count": 5
+    },
+    {
+     "find": "orange",
+     "count": 6
+    },
+    {
+     "find": "umbrella",
+     "color": "purple"
+    },
+    {
+     "find": "duck",
+     "color": "yellow"
+    },
+    {
+     "find": "spade",
+     "size": "big"
+    },
+    {
+     "find": "cat",
+     "relation": {
+      "type": "on",
+      "anchor": "station"
+     }
+    },
+    {
+     "find": "ball",
+     "relation": {
+      "type": "on",
+      "anchor": "pond"
+     }
+    }
+   ]
+  },
+  {
+   "env": "farm",
+   "variant": "snow",
+   "seed": 29489,
+   "tasks": [
+    {
+     "find": "chick",
+     "count": 5
+    },
+    {
+     "find": "horse",
+     "count": 6
+    },
+    {
+     "find": "tomato",
+     "count": 3
+    },
+    {
+     "find": "wateringcan",
+     "color": "yellow"
+    },
+    {
+     "find": "bicycle",
+     "color": "red"
+    },
+    {
+     "find": "sheep",
+     "size": "big"
+    },
+    {
+     "find": "egg",
+     "relation": {
+      "type": "between",
+      "anchor": "barn",
+      "anchor2": "tractor"
+     }
+    },
+    {
+     "find": "pig",
+     "relation": {
+      "type": "behind",
+      "anchor": "bales"
+     }
+    }
+   ]
+  },
+  {
+   "env": "harbour",
+   "variant": "sunset",
+   "seed": 29223,
+   "tasks": [
+    {
+     "find": "pufferfish",
+     "count": 3
+    },
+    {
+     "find": "seahorse",
+     "count": 5
+    },
+    {
+     "find": "dolphin",
+     "count": 5
+    },
+    {
+     "find": "boat",
+     "color": "red"
+    },
+    {
+     "find": "sunglasses",
+     "color": "yellow"
+    },
+    {
+     "find": "jellyfish",
+     "size": "small"
+    },
+    {
+     "find": "whale",
+     "relation": {
+      "type": "behind",
+      "anchor": "coral"
+     }
+    },
+    {
+     "find": "submarine",
+     "relation": {
+      "type": "between",
+      "anchor": "seaweed1",
+      "anchor2": "seaweed2"
+     }
+    },
+    {
+     "find": "starfish",
+     "relation": {
+      "type": "under",
+      "anchor": "dock"
+     }
+    }
+   ]
+  },
+  {
+   "env": "harbour",
+   "variant": "day",
+   "seed": 29260,
+   "tasks": [
+    {
+     "find": "seahorse",
+     "count": 3
+    },
+    {
+     "find": "dolphin",
+     "count": 6
+    },
+    {
+     "find": "pufferfish",
+     "count": 3
+    },
+    {
+     "find": "bucket",
+     "color": "red"
+    },
+    {
+     "find": "fish",
+     "color": "orange"
+    },
+    {
+     "find": "jellyfish",
+     "size": "small"
+    },
+    {
+     "find": "whale",
+     "count": 2,
+     "relation": {
+      "type": "on",
+      "anchor": "water"
+     }
+    },
+    {
+     "find": "submarine",
+     "relation": {
+      "type": "under",
+      "anchor": "dock"
+     }
+    },
+    {
+     "find": "octopus",
+     "relation": {
+      "type": "in",
+      "anchor": "sea"
+     }
+    }
+   ]
+  },
+  {
+   "env": "harbour",
+   "variant": "day",
+   "seed": 29297,
+   "tasks": [
+    {
+     "find": "dolphin",
+     "count": 5
+    },
+    {
+     "find": "pufferfish",
+     "count": 4
+    },
+    {
+     "find": "jellyfish",
+     "count": 5
+    },
+    {
+     "find": "sunglasses",
+     "color": "blue"
+    },
+    {
+     "find": "boat",
+     "color": "blue"
+    },
+    {
+     "find": "seahorse",
+     "size": "big"
+    },
+    {
+     "find": "whale",
+     "relation": {
+      "type": "between",
+      "anchor": "seaweed1",
+      "anchor2": "seaweed2"
+     }
+    },
+    {
+     "find": "submarine",
+     "relation": {
+      "type": "behind",
+      "anchor": "coral"
+     }
+    }
+   ]
+  },
+  {
+   "env": "hokkaido",
+   "variant": "dusk",
+   "seed": 29334,
+   "tasks": [
+    {
+     "find": "crab",
+     "count": 5
+    },
+    {
+     "find": "hat",
+     "count": 2
+    },
+    {
+     "find": "book",
+     "count": 4
+    },
+    {
+     "find": "balloon",
+     "color": "blue"
+    },
+    {
+     "find": "boot",
+     "color": "blue"
+    },
+    {
+     "find": "teddy",
+     "size": "small"
+    },
+    {
+     "find": "seagull",
+     "relation": {
+      "type": "on",
+      "anchor": "redhouse"
+     }
+    },
+    {
+     "find": "owl",
+     "count": 2,
+     "relation": {
+      "type": "on",
+      "anchor": "station"
+     }
+    },
+    {
+     "find": "bird",
+     "relation": {
+      "type": "on",
+      "anchor": "bluehouse"
+     }
+    },
+    {
+     "find": "fox",
+     "relation": {
+      "type": "on",
+      "anchor": "pond"
+     }
+    }
+   ],
+   "coin": true
+  }
+ ]
+}

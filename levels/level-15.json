@@ -1,0 +1,252 @@
+{
+ "level": 15,
+ "chapter": 3,
+ "tray": "count",
+ "difficulty": {
+  "scale": [
+   0.6,
+   0.564
+  ],
+  "fillers": [
+   78,
+   82
+  ],
+  "overlap": 0.3,
+  "maxOcclusion": 0.25,
+  "decoys": "some",
+  "camouflage": false
+ },
+ "pictures": [
+  {
+   "env": "farm",
+   "variant": "morning",
+   "seed": 15001,
+   "tasks": [
+    {
+     "find": "egg",
+     "count": 3
+    },
+    {
+     "find": "butterfly",
+     "count": 5
+    },
+    {
+     "find": "pig"
+    },
+    {
+     "find": "basket"
+    }
+   ]
+  },
+  {
+   "env": "home",
+   "variant": "day",
+   "seed": 15038,
+   "tasks": [
+    {
+     "find": "sock",
+     "count": 5
+    },
+    {
+     "find": "crayon",
+     "count": 2
+    },
+    {
+     "find": "carrot",
+     "count": 2
+    },
+    {
+     "find": "lamp"
+    }
+   ]
+  },
+  {
+   "env": "park",
+   "variant": "sunset",
+   "seed": 15075,
+   "tasks": [
+    {
+     "find": "ladybug",
+     "count": 3
+    },
+    {
+     "find": "leaf",
+     "count": 2
+    },
+    {
+     "find": "pinwheel",
+     "count": 3
+    },
+    {
+     "find": "sandcastle"
+    },
+    {
+     "find": "chick"
+    }
+   ]
+  },
+  {
+   "env": "restaurant",
+   "variant": "evening",
+   "seed": 15112,
+   "tasks": [
+    {
+     "find": "spoon",
+     "count": 3
+    },
+    {
+     "find": "ramen",
+     "count": 5
+    },
+    {
+     "find": "chili"
+    },
+    {
+     "find": "teacup"
+    }
+   ]
+  },
+  {
+   "env": "station",
+   "variant": "day",
+   "seed": 15149,
+   "tasks": [
+    {
+     "find": "key",
+     "count": 4
+    },
+    {
+     "find": "sandwich",
+     "count": 4
+    },
+    {
+     "find": "book"
+    },
+    {
+     "find": "pigeon"
+    }
+   ]
+  },
+  {
+   "env": "beach",
+   "variant": "morning",
+   "seed": 15186,
+   "tasks": [
+    {
+     "find": "flipflop",
+     "count": 3
+    },
+    {
+     "find": "octopus",
+     "count": 4
+    },
+    {
+     "find": "teddy"
+    },
+    {
+     "find": "snail"
+    },
+    {
+     "find": "apple"
+    }
+   ]
+  },
+  {
+   "env": "nightmarket",
+   "variant": "night",
+   "seed": 15223,
+   "tasks": [
+    {
+     "find": "shavedice",
+     "count": 3
+    },
+    {
+     "find": "watermelon",
+     "count": 3
+    },
+    {
+     "find": "orange",
+     "count": 2
+    },
+    {
+     "find": "icecream",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "env": "home",
+   "variant": "night",
+   "seed": 15260,
+   "tasks": [
+    {
+     "find": "crayon",
+     "count": 3
+    },
+    {
+     "find": "tomato",
+     "count": 5
+    },
+    {
+     "find": "egg"
+    },
+    {
+     "find": "sock"
+    }
+   ]
+  },
+  {
+   "env": "beach",
+   "variant": "sunset",
+   "seed": 15297,
+   "tasks": [
+    {
+     "find": "car",
+     "count": 2
+    },
+    {
+     "find": "dog",
+     "count": 3
+    },
+    {
+     "find": "bird"
+    },
+    {
+     "find": "crab"
+    },
+    {
+     "find": "boot"
+    },
+    {
+     "find": "kite"
+    },
+    {
+     "find": "boat"
+    }
+   ]
+  },
+  {
+   "env": "station",
+   "variant": "rain",
+   "seed": 15334,
+   "tasks": [
+    {
+     "find": "glasses",
+     "count": 2
+    },
+    {
+     "find": "scooter",
+     "count": 3
+    },
+    {
+     "find": "bus",
+     "count": 4
+    },
+    {
+     "find": "skateboard"
+    }
+   ],
+   "coin": true
+  }
+ ]
+}

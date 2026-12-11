@@ -1,0 +1,404 @@
+{
+ "level": 19,
+ "chapter": 4,
+ "tray": "voice",
+ "difficulty": {
+  "scale": [
+   0.525,
+   0.493
+  ],
+  "fillers": [
+   93,
+   96
+  ],
+  "overlap": 0.3,
+  "maxOcclusion": 0.3,
+  "decoys": "similar",
+  "camouflage": false
+ },
+ "pictures": [
+  {
+   "env": "station",
+   "variant": "evening",
+   "seed": 19001,
+   "tasks": [
+    {
+     "find": "bao",
+     "count": 3
+    },
+    {
+     "find": "clock",
+     "color": "blue"
+    },
+    {
+     "find": "bus",
+     "color": "yellow"
+    },
+    {
+     "find": "toytrain",
+     "color": "red"
+    },
+    {
+     "find": "key",
+     "size": "big"
+    },
+    {
+     "find": "mailbox",
+     "size": "big"
+    },
+    {
+     "find": "newspaper"
+    },
+    {
+     "find": "bubbletea"
+    }
+   ]
+  },
+  {
+   "env": "forest",
+   "variant": "autumn",
+   "seed": 19038,
+   "tasks": [
+    {
+     "find": "beetle",
+     "count": 2
+    },
+    {
+     "find": "leaf",
+     "color": "green"
+    },
+    {
+     "find": "backpack",
+     "color": "red"
+    },
+    {
+     "find": "mushroom",
+     "color": "red"
+    },
+    {
+     "find": "pumpkin",
+     "size": "small"
+    },
+    {
+     "find": "pinecone",
+     "size": "big"
+    },
+    {
+     "find": "strawberry"
+    },
+    {
+     "find": "ladybug"
+    },
+    {
+     "find": "frog"
+    }
+   ]
+  },
+  {
+   "env": "hokkaido",
+   "variant": "dusk",
+   "seed": 19075,
+   "tasks": [
+    {
+     "find": "snowman",
+     "count": 3
+    },
+    {
+     "find": "mitten",
+     "color": "blue"
+    },
+    {
+     "find": "boat",
+     "color": "yellow"
+    },
+    {
+     "find": "flower",
+     "color": "purple"
+    },
+    {
+     "find": "crane",
+     "size": "big"
+    },
+    {
+     "find": "fox",
+     "size": "small"
+    },
+    {
+     "find": "rabbit"
+    },
+    {
+     "find": "hat"
+    }
+   ]
+  },
+  {
+   "env": "restaurant",
+   "variant": "evening",
+   "seed": 19112,
+   "tasks": [
+    {
+     "find": "steamer",
+     "count": 3
+    },
+    {
+     "find": "cup",
+     "color": "green"
+    },
+    {
+     "find": "teapot",
+     "color": "green"
+    },
+    {
+     "find": "bowl",
+     "color": "red"
+    },
+    {
+     "find": "chili",
+     "size": "big"
+    },
+    {
+     "find": "mooncake",
+     "size": "big"
+    },
+    {
+     "find": "hargow"
+    },
+    {
+     "find": "spoon"
+    }
+   ]
+  },
+  {
+   "env": "hokkaido",
+   "variant": "day",
+   "seed": 19149,
+   "tasks": [
+    {
+     "find": "fish",
+     "count": 3
+    },
+    {
+     "find": "mitten",
+     "color": "red"
+    },
+    {
+     "find": "umbrella",
+     "color": "green"
+    },
+    {
+     "find": "car",
+     "color": "red"
+    },
+    {
+     "find": "corn",
+     "size": "small"
+    },
+    {
+     "find": "seal",
+     "size": "small"
+    },
+    {
+     "find": "orange"
+    },
+    {
+     "find": "melon"
+    }
+   ]
+  },
+  {
+   "env": "farm",
+   "variant": "morning",
+   "seed": 19186,
+   "tasks": [
+    {
+     "find": "horse",
+     "count": 3
+    },
+    {
+     "find": "bicycle",
+     "color": "green"
+    },
+    {
+     "find": "bucket",
+     "color": "green"
+    },
+    {
+     "find": "duck",
+     "color": "white"
+    },
+    {
+     "find": "cow",
+     "size": "big"
+    },
+    {
+     "find": "sheep",
+     "size": "big"
+    },
+    {
+     "find": "milk"
+    },
+    {
+     "find": "chicken"
+    }
+   ]
+  },
+  {
+   "env": "beach",
+   "variant": "sunset",
+   "seed": 19223,
+   "tasks": [
+    {
+     "find": "turtle",
+     "count": 2
+    },
+    {
+     "find": "book",
+     "color": "green"
+    },
+    {
+     "find": "bird",
+     "color": "blue"
+    },
+    {
+     "find": "frisbee",
+     "color": "blue"
+    },
+    {
+     "find": "shell",
+     "size": "big"
+    },
+    {
+     "find": "crab",
+     "size": "small"
+    },
+    {
+     "find": "starfish"
+    },
+    {
+     "find": "spade"
+    },
+    {
+     "find": "snail"
+    }
+   ]
+  },
+  {
+   "env": "park",
+   "variant": "sunset",
+   "seed": 19260,
+   "tasks": [
+    {
+     "find": "acorn",
+     "count": 3
+    },
+    {
+     "find": "blocks",
+     "color": "yellow"
+    },
+    {
+     "find": "cottoncandy",
+     "color": "blue"
+    },
+    {
+     "find": "skateboard",
+     "color": "purple"
+    },
+    {
+     "find": "squirrel",
+     "size": "small"
+    },
+    {
+     "find": "basket",
+     "size": "big"
+    },
+    {
+     "find": "chick"
+    },
+    {
+     "find": "bee"
+    }
+   ]
+  },
+  {
+   "env": "beach",
+   "variant": "sunset",
+   "seed": 19297,
+   "tasks": [
+    {
+     "find": "dog",
+     "count": 2
+    },
+    {
+     "find": "icecream",
+     "color": "pink"
+    },
+    {
+     "find": "flipflop",
+     "color": "green"
+    },
+    {
+     "find": "balloon",
+     "color": "yellow"
+    },
+    {
+     "find": "watermelon",
+     "size": "big"
+    },
+    {
+     "find": "banana",
+     "size": "small"
+    },
+    {
+     "find": "boot"
+    },
+    {
+     "find": "octopus"
+    },
+    {
+     "find": "teddy"
+    }
+   ]
+  },
+  {
+   "env": "farm",
+   "variant": "morning",
+   "seed": 19334,
+   "tasks": [
+    {
+     "find": "tomato",
+     "count": 2
+    },
+    {
+     "find": "butterfly",
+     "color": "blue"
+    },
+    {
+     "find": "wateringcan",
+     "color": "red"
+    },
+    {
+     "find": "cat",
+     "color": "grey"
+    },
+    {
+     "find": "horse",
+     "size": "big"
+    },
+    {
+     "find": "pumpkin",
+     "size": "big"
+    },
+    {
+     "find": "carrot"
+    },
+    {
+     "find": "sheep"
+    },
+    {
+     "find": "cow"
+    }
+   ],
+   "coin": true
+  }
+ ]
+}

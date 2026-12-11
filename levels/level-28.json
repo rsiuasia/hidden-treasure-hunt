@@ -1,0 +1,578 @@
+{
+ "level": 28,
+ "chapter": 6,
+ "tray": "voice",
+ "difficulty": {
+  "scale": [
+   0.375,
+   0.352
+  ],
+  "fillers": [
+   128,
+   132
+  ],
+  "overlap": 0.3,
+  "maxOcclusion": 0.45,
+  "decoys": "similar",
+  "camouflage": true
+ },
+ "pictures": [
+  {
+   "env": "station",
+   "variant": "evening",
+   "seed": 28001,
+   "tasks": [
+    {
+     "find": "key",
+     "count": 3
+    },
+    {
+     "find": "mailbox",
+     "count": 5
+    },
+    {
+     "find": "glasses",
+     "count": 3
+    },
+    {
+     "find": "bus",
+     "color": "blue"
+    },
+    {
+     "find": "toytrain",
+     "color": "red"
+    },
+    {
+     "find": "bubbletea",
+     "size": "small"
+    },
+    {
+     "find": "newspaper",
+     "relation": {
+      "type": "between",
+      "anchor": "planter",
+      "anchor2": "busstop"
+     }
+    },
+    {
+     "find": "suitcase",
+     "relation": {
+      "type": "behind",
+      "anchor": "planter"
+     }
+    },
+    {
+     "find": "scooter",
+     "relation": {
+      "type": "on",
+      "anchor": "platform"
+     }
+    },
+    {
+     "find": "pigeon",
+     "relation": {
+      "type": "on",
+      "anchor": "station"
+     }
+    }
+   ]
+  },
+  {
+   "env": "farm",
+   "variant": "snow",
+   "seed": 28139,
+   "tasks": [
+    {
+     "find": "milk",
+     "count": 3
+    },
+    {
+     "find": "tomato",
+     "count": 2
+    },
+    {
+     "find": "carrot",
+     "count": 4
+    },
+    {
+     "find": "pinwheel",
+     "color": "blue"
+    },
+    {
+     "find": "mushroom",
+     "color": "yellow"
+    },
+    {
+     "find": "cow",
+     "size": "small"
+    },
+    {
+     "find": "pig",
+     "relation": {
+      "type": "behind",
+      "anchor": "bales"
+     }
+    },
+    {
+     "find": "sheep",
+     "count": 2,
+     "relation": {
+      "type": "next_to",
+      "anchor": "barn"
+     }
+    },
+    {
+     "find": "egg",
+     "relation": {
+      "type": "in",
+      "anchor": "field"
+     }
+    },
+    {
+     "find": "snail",
+     "relation": {
+      "type": "between",
+      "anchor": "barn",
+      "anchor2": "tractor"
+     }
+    },
+    {
+     "find": "chicken"
+    }
+   ]
+  },
+  {
+   "env": "forest",
+   "variant": "day",
+   "seed": 28176,
+   "tasks": [
+    {
+     "find": "pinecone",
+     "count": 5
+    },
+    {
+     "find": "beetle",
+     "count": 2
+    },
+    {
+     "find": "pumpkin",
+     "count": 2
+    },
+    {
+     "find": "apple",
+     "color": "red"
+    },
+    {
+     "find": "flower",
+     "color": "purple"
+    },
+    {
+     "find": "bee",
+     "size": "big"
+    },
+    {
+     "find": "bear",
+     "relation": {
+      "type": "behind",
+      "anchor": "stump"
+     }
+    },
+    {
+     "find": "fox",
+     "relation": {
+      "type": "between",
+      "anchor": "stump",
+      "anchor2": "rock"
+     }
+    },
+    {
+     "find": "frog",
+     "relation": {
+      "type": "in",
+      "anchor": "stream"
+     }
+    },
+    {
+     "find": "squirrel",
+     "relation": {
+      "type": "on",
+      "anchor": "bigtree"
+     }
+    },
+    {
+     "find": "deer"
+    },
+    {
+     "find": "butterfly"
+    }
+   ]
+  },
+  {
+   "env": "nightmarket",
+   "variant": "evening",
+   "seed": 28213,
+   "tasks": [
+    {
+     "find": "dumpling",
+     "count": 2
+    },
+    {
+     "find": "sausage",
+     "count": 4
+    },
+    {
+     "find": "skewer",
+     "count": 4
+    },
+    {
+     "find": "shavedice",
+     "color": "yellow"
+    },
+    {
+     "find": "robot",
+     "color": "grey"
+    },
+    {
+     "find": "ramen",
+     "size": "big"
+    },
+    {
+     "find": "pineapple",
+     "relation": {
+      "type": "between",
+      "anchor": "table1",
+      "anchor2": "table2"
+     }
+    },
+    {
+     "find": "banana",
+     "relation": {
+      "type": "under",
+      "anchor": "table1"
+     }
+    },
+    {
+     "find": "popcorn",
+     "relation": {
+      "type": "behind",
+      "anchor": "crates"
+     }
+    },
+    {
+     "find": "orange",
+     "relation": {
+      "type": "under",
+      "anchor": "table2"
+     }
+    },
+    {
+     "find": "eggtart"
+    }
+   ]
+  },
+  {
+   "env": "restaurant",
+   "variant": "evening",
+   "seed": 28149,
+   "tasks": [
+    {
+     "find": "steamer",
+     "count": 2
+    },
+    {
+     "find": "mooncake",
+     "count": 4
+    },
+    {
+     "find": "spoon",
+     "count": 4
+    },
+    {
+     "find": "cup",
+     "color": "white"
+    },
+    {
+     "find": "bowl",
+     "color": "blue"
+    },
+    {
+     "find": "hargow",
+     "size": "small"
+    },
+    {
+     "find": "ball",
+     "relation": {
+      "type": "under",
+      "anchor": "table1"
+     }
+    },
+    {
+     "find": "dumpling",
+     "count": 2,
+     "relation": {
+      "type": "on",
+      "anchor": "table2"
+     }
+    },
+    {
+     "find": "chili",
+     "relation": {
+      "type": "on",
+      "anchor": "shelf"
+     }
+    },
+    {
+     "find": "hat",
+     "relation": {
+      "type": "under",
+      "anchor": "table2"
+     }
+    }
+   ]
+  },
+  {
+   "env": "beach",
+   "variant": "night",
+   "seed": 28186,
+   "tasks": [
+    {
+     "find": "octopus",
+     "count": 2
+    },
+    {
+     "find": "book",
+     "count": 6
+    },
+    {
+     "find": "car",
+     "count": 6
+    },
+    {
+     "find": "duck",
+     "color": "white"
+    },
+    {
+     "find": "bucket",
+     "color": "blue"
+    },
+    {
+     "find": "seal",
+     "size": "big"
+    },
+    {
+     "find": "lifebuoy",
+     "relation": {
+      "type": "in",
+      "anchor": "pool"
+     }
+    }
+   ]
+  },
+  {
+   "env": "nightmarket",
+   "variant": "evening",
+   "seed": 28223,
+   "tasks": [
+    {
+     "find": "ramen",
+     "count": 2
+    },
+    {
+     "find": "shavedice",
+     "count": 3
+    },
+    {
+     "find": "sausage",
+     "count": 6
+    },
+    {
+     "find": "robot",
+     "color": "blue"
+    },
+    {
+     "find": "bowl",
+     "color": "white"
+    },
+    {
+     "find": "springroll",
+     "size": "big"
+    },
+    {
+     "find": "skewer",
+     "count": 2,
+     "relation": {
+      "type": "on",
+      "anchor": "stall0"
+     }
+    },
+    {
+     "find": "pineapple",
+     "relation": {
+      "type": "between",
+      "anchor": "table1",
+      "anchor2": "table2"
+     }
+    },
+    {
+     "find": "balloon",
+     "relation": {
+      "type": "behind",
+      "anchor": "crates"
+     }
+    }
+   ]
+  },
+  {
+   "env": "hokkaido",
+   "variant": "night",
+   "seed": 28260,
+   "tasks": [
+    {
+     "find": "snowman",
+     "count": 2
+    },
+    {
+     "find": "teddy",
+     "count": 2
+    },
+    {
+     "find": "mitten",
+     "count": 6
+    },
+    {
+     "find": "kite",
+     "color": "yellow"
+    },
+    {
+     "find": "fish",
+     "color": "orange"
+    },
+    {
+     "find": "melon",
+     "size": "small"
+    },
+    {
+     "find": "cat",
+     "count": 2,
+     "relation": {
+      "type": "on",
+      "anchor": "station"
+     }
+    },
+    {
+     "find": "sled",
+     "relation": {
+      "type": "on",
+      "anchor": "pond"
+     }
+    },
+    {
+     "find": "bird",
+     "relation": {
+      "type": "on",
+      "anchor": "bluehouse"
+     }
+    },
+    {
+     "find": "crab",
+     "relation": {
+      "type": "in",
+      "anchor": "spring"
+     }
+    }
+   ]
+  },
+  {
+   "env": "station",
+   "variant": "evening",
+   "seed": 28499,
+   "tasks": [
+    {
+     "find": "clock",
+     "count": 5
+    },
+    {
+     "find": "bao",
+     "count": 2
+    },
+    {
+     "find": "bicycle",
+     "count": 5
+    },
+    {
+     "find": "bus",
+     "color": "green"
+    },
+    {
+     "find": "suitcase",
+     "color": "blue"
+    },
+    {
+     "find": "cone",
+     "size": "small"
+    },
+    {
+     "find": "newspaper",
+     "relation": {
+      "type": "behind",
+      "anchor": "planter"
+     }
+    },
+    {
+     "find": "sandwich",
+     "relation": {
+      "type": "between",
+      "anchor": "planter",
+      "anchor2": "busstop"
+     }
+    },
+    {
+     "find": "dog",
+     "relation": {
+      "type": "on",
+      "anchor": "busstop"
+     }
+    }
+   ]
+  },
+  {
+   "env": "park",
+   "variant": "snow",
+   "seed": 28334,
+   "tasks": [
+    {
+     "find": "spade",
+     "count": 5
+    },
+    {
+     "find": "icecream",
+     "count": 5
+    },
+    {
+     "find": "rabbit",
+     "count": 4
+    },
+    {
+     "find": "frisbee",
+     "color": "green"
+    },
+    {
+     "find": "jumprope",
+     "color": "yellow"
+    },
+    {
+     "find": "turtle",
+     "size": "small"
+    },
+    {
+     "find": "skateboard",
+     "relation": {
+      "type": "behind",
+      "anchor": "bush"
+     }
+    }
+   ],
+   "coin": true
+  }
+ ]
+}

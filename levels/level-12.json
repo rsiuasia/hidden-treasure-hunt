@@ -1,0 +1,243 @@
+{
+ "level": 12,
+ "chapter": 3,
+ "tray": "count",
+ "difficulty": {
+  "scale": [
+   0.675,
+   0.634
+  ],
+  "fillers": [
+   67,
+   71
+  ],
+  "overlap": 0.3,
+  "maxOcclusion": 0.25,
+  "decoys": "some",
+  "camouflage": false
+ },
+ "pictures": [
+  {
+   "env": "nightmarket",
+   "variant": "evening",
+   "seed": 12001,
+   "tasks": [
+    {
+     "find": "pigeon",
+     "count": 2
+    },
+    {
+     "find": "shavedice",
+     "count": 2
+    },
+    {
+     "find": "dumpling",
+     "count": 4
+    },
+    {
+     "find": "springroll"
+    }
+   ]
+  },
+  {
+   "env": "station",
+   "variant": "evening",
+   "seed": 12038,
+   "tasks": [
+    {
+     "find": "scooter",
+     "count": 3
+    },
+    {
+     "find": "bubbletea",
+     "count": 4
+    },
+    {
+     "find": "bicycle"
+    },
+    {
+     "find": "bao"
+    }
+   ]
+  },
+  {
+   "env": "hokkaido",
+   "variant": "dusk",
+   "seed": 12075,
+   "tasks": [
+    {
+     "find": "corn",
+     "count": 2
+    },
+    {
+     "find": "rabbit",
+     "count": 5
+    },
+    {
+     "find": "owl"
+    },
+    {
+     "find": "ball"
+    }
+   ]
+  },
+  {
+   "env": "park",
+   "variant": "snow",
+   "seed": 12112,
+   "tasks": [
+    {
+     "find": "blocks",
+     "count": 2
+    },
+    {
+     "find": "jumprope",
+     "count": 2
+    },
+    {
+     "find": "popcorn"
+    },
+    {
+     "find": "frisbee"
+    },
+    {
+     "find": "chick"
+    },
+    {
+     "find": "skateboard"
+    },
+    {
+     "find": "newspaper"
+    }
+   ]
+  },
+  {
+   "env": "harbour",
+   "variant": "sunset",
+   "seed": 12149,
+   "tasks": [
+    {
+     "find": "whale",
+     "count": 4
+    },
+    {
+     "find": "dolphin",
+     "count": 3
+    },
+    {
+     "find": "lifebuoy"
+    },
+    {
+     "find": "fish"
+    }
+   ]
+  },
+  {
+   "env": "station",
+   "variant": "day",
+   "seed": 12186,
+   "tasks": [
+    {
+     "find": "mailbox",
+     "count": 3
+    },
+    {
+     "find": "glasses",
+     "count": 5
+    },
+    {
+     "find": "bus"
+    }
+   ]
+  },
+  {
+   "env": "park",
+   "variant": "sunset",
+   "seed": 12223,
+   "tasks": [
+    {
+     "find": "icecream",
+     "count": 2
+    },
+    {
+     "find": "bee",
+     "count": 4
+    },
+    {
+     "find": "book"
+    },
+    {
+     "find": "blocks"
+    },
+    {
+     "find": "cottoncandy"
+    }
+   ]
+  },
+  {
+   "env": "station",
+   "variant": "evening",
+   "seed": 12260,
+   "tasks": [
+    {
+     "find": "clock",
+     "count": 2
+    },
+    {
+     "find": "toytrain",
+     "count": 4
+    },
+    {
+     "find": "mailbox"
+    },
+    {
+     "find": "pigeon"
+    },
+    {
+     "find": "bubbletea"
+    }
+   ]
+  },
+  {
+   "env": "station",
+   "variant": "day",
+   "seed": 12297,
+   "tasks": [
+    {
+     "find": "sandwich",
+     "count": 5
+    },
+    {
+     "find": "bicycle",
+     "count": 2
+    },
+    {
+     "find": "suitcase"
+    },
+    {
+     "find": "bus"
+    }
+   ]
+  },
+  {
+   "env": "forest",
+   "variant": "day",
+   "seed": 12334,
+   "tasks": [
+    {
+     "find": "fox",
+     "count": 4
+    },
+    {
+     "find": "pumpkin",
+     "count": 3
+    },
+    {
+     "find": "backpack",
+     "count": 2
+    }
+   ],
+   "coin": true
+  }
+ ]
+}

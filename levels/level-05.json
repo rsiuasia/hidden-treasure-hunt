@@ -1,0 +1,272 @@
+{
+ "level": 5,
+ "chapter": 1,
+ "tray": "picture+word",
+ "difficulty": {
+  "scale": [
+   0.85,
+   0.799
+  ],
+  "fillers": [
+   28,
+   32
+  ],
+  "overlap": 0.08,
+  "maxOcclusion": 0.1,
+  "decoys": "none",
+  "camouflage": false
+ },
+ "pictures": [
+  {
+   "env": "park",
+   "variant": "snow",
+   "seed": 5001,
+   "tasks": [
+    {
+     "find": "snail"
+    },
+    {
+     "find": "bucket"
+    },
+    {
+     "find": "wateringcan"
+    },
+    {
+     "find": "newspaper"
+    },
+    {
+     "find": "duck"
+    },
+    {
+     "find": "popcorn"
+    }
+   ]
+  },
+  {
+   "env": "station",
+   "variant": "day",
+   "seed": 5038,
+   "tasks": [
+    {
+     "find": "cone"
+    },
+    {
+     "find": "pigeon"
+    },
+    {
+     "find": "mailbox"
+    },
+    {
+     "find": "backpack"
+    },
+    {
+     "find": "bicycle"
+    },
+    {
+     "find": "toytrain"
+    }
+   ]
+  },
+  {
+   "env": "hokkaido",
+   "variant": "day",
+   "seed": 5075,
+   "tasks": [
+    {
+     "find": "ball"
+    },
+    {
+     "find": "apple"
+    },
+    {
+     "find": "balloon"
+    },
+    {
+     "find": "orange"
+    },
+    {
+     "find": "bird"
+    },
+    {
+     "find": "fox"
+    }
+   ]
+  },
+  {
+   "env": "forest",
+   "variant": "night",
+   "seed": 5112,
+   "tasks": [
+    {
+     "find": "rabbit"
+    },
+    {
+     "find": "leaf"
+    },
+    {
+     "find": "bee"
+    },
+    {
+     "find": "pumpkin"
+    },
+    {
+     "find": "squirrel"
+    },
+    {
+     "find": "mushroom"
+    }
+   ]
+  },
+  {
+   "env": "beach",
+   "variant": "morning",
+   "seed": 5149,
+   "tasks": [
+    {
+     "find": "sunglasses"
+    },
+    {
+     "find": "kite"
+    },
+    {
+     "find": "turtle"
+    },
+    {
+     "find": "shell"
+    },
+    {
+     "find": "butterfly"
+    },
+    {
+     "find": "sandcastle"
+    }
+   ]
+  },
+  {
+   "env": "harbour",
+   "variant": "day",
+   "seed": 5186,
+   "tasks": [
+    {
+     "find": "lifebuoy"
+    },
+    {
+     "find": "whale"
+    },
+    {
+     "find": "octopus"
+    },
+    {
+     "find": "jellyfish"
+    },
+    {
+     "find": "dolphin"
+    },
+    {
+     "find": "seagull"
+    }
+   ]
+  },
+  {
+   "env": "park",
+   "variant": "day",
+   "seed": 5223,
+   "tasks": [
+    {
+     "find": "pinwheel"
+    },
+    {
+     "find": "frisbee"
+    },
+    {
+     "find": "cottoncandy"
+    },
+    {
+     "find": "bubbletea"
+    },
+    {
+     "find": "ladybug"
+    },
+    {
+     "find": "umbrella"
+    }
+   ]
+  },
+  {
+   "env": "station",
+   "variant": "rain",
+   "seed": 5260,
+   "tasks": [
+    {
+     "find": "boot"
+    },
+    {
+     "find": "clock"
+    },
+    {
+     "find": "suitcase"
+    },
+    {
+     "find": "key"
+    },
+    {
+     "find": "sandwich"
+    },
+    {
+     "find": "glasses"
+    }
+   ]
+  },
+  {
+   "env": "park",
+   "variant": "day",
+   "seed": 5297,
+   "tasks": [
+    {
+     "find": "hat"
+    },
+    {
+     "find": "basket"
+    },
+    {
+     "find": "jumprope"
+    },
+    {
+     "find": "watermelon"
+    },
+    {
+     "find": "frog"
+    },
+    {
+     "find": "book"
+    }
+   ]
+  },
+  {
+   "env": "station",
+   "variant": "day",
+   "seed": 5334,
+   "tasks": [
+    {
+     "find": "bao"
+    },
+    {
+     "find": "bus"
+    },
+    {
+     "find": "dog"
+    },
+    {
+     "find": "cat"
+    },
+    {
+     "find": "scooter"
+    },
+    {
+     "find": "skateboard"
+    }
+   ],
+   "coin": true
+  }
+ ]
+}

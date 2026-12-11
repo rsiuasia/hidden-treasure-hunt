@@ -1,0 +1,332 @@
+{
+ "level": 10,
+ "chapter": 2,
+ "tray": "picture",
+ "difficulty": {
+  "scale": [
+   0.7,
+   0.658
+  ],
+  "fillers": [
+   60,
+   64
+  ],
+  "overlap": 0.15,
+  "maxOcclusion": 0.2,
+  "decoys": "some",
+  "camouflage": false
+ },
+ "pictures": [
+  {
+   "env": "nightmarket",
+   "variant": "evening",
+   "seed": 10001,
+   "tasks": [
+    {
+     "find": "skewer"
+    },
+    {
+     "find": "sausage"
+    },
+    {
+     "find": "shavedice"
+    },
+    {
+     "find": "springroll"
+    },
+    {
+     "find": "pineapple"
+    },
+    {
+     "find": "bowl"
+    },
+    {
+     "find": "bao"
+    },
+    {
+     "find": "dumpling"
+    }
+   ]
+  },
+  {
+   "env": "home",
+   "variant": "night",
+   "seed": 10038,
+   "tasks": [
+    {
+     "find": "teacup"
+    },
+    {
+     "find": "lamp"
+    },
+    {
+     "find": "tomato"
+    },
+    {
+     "find": "sock"
+    },
+    {
+     "find": "crayon"
+    },
+    {
+     "find": "pillow"
+    },
+    {
+     "find": "robot"
+    },
+    {
+     "find": "boot"
+    }
+   ]
+  },
+  {
+   "env": "hokkaido",
+   "variant": "day",
+   "seed": 10075,
+   "tasks": [
+    {
+     "find": "car"
+    },
+    {
+     "find": "corn"
+    },
+    {
+     "find": "fish"
+    },
+    {
+     "find": "book"
+    },
+    {
+     "find": "crab"
+    },
+    {
+     "find": "rabbit"
+    },
+    {
+     "find": "melon"
+    },
+    {
+     "find": "owl"
+    }
+   ]
+  },
+  {
+   "env": "beach",
+   "variant": "night",
+   "seed": 10112,
+   "tasks": [
+    {
+     "find": "frisbee"
+    },
+    {
+     "find": "frog"
+    },
+    {
+     "find": "flipflop"
+    },
+    {
+     "find": "shell"
+    },
+    {
+     "find": "kite"
+    },
+    {
+     "find": "snail"
+    },
+    {
+     "find": "spade"
+    },
+    {
+     "find": "watermelon"
+    }
+   ]
+  },
+  {
+   "env": "forest",
+   "variant": "day",
+   "seed": 10149,
+   "tasks": [
+    {
+     "find": "beetle"
+    },
+    {
+     "find": "pinecone"
+    },
+    {
+     "find": "pumpkin"
+    },
+    {
+     "find": "mushroom"
+    },
+    {
+     "find": "butterfly"
+    },
+    {
+     "find": "fox"
+    },
+    {
+     "find": "strawberry"
+    },
+    {
+     "find": "leaf"
+    }
+   ]
+  },
+  {
+   "env": "hokkaido",
+   "variant": "day",
+   "seed": 10186,
+   "tasks": [
+    {
+     "find": "cat"
+    },
+    {
+     "find": "teddy"
+    },
+    {
+     "find": "crane"
+    },
+    {
+     "find": "flower"
+    },
+    {
+     "find": "bear"
+    },
+    {
+     "find": "mitten"
+    },
+    {
+     "find": "balloon"
+    },
+    {
+     "find": "dog"
+    }
+   ]
+  },
+  {
+   "env": "home",
+   "variant": "day",
+   "seed": 10223,
+   "tasks": [
+    {
+     "find": "suitcase"
+    },
+    {
+     "find": "key"
+    },
+    {
+     "find": "toothbrush"
+    },
+    {
+     "find": "pillow"
+    },
+    {
+     "find": "sandwich"
+    },
+    {
+     "find": "apple"
+    },
+    {
+     "find": "bowl"
+    },
+    {
+     "find": "lamp"
+    }
+   ]
+  },
+  {
+   "env": "farm",
+   "variant": "snow",
+   "seed": 10260,
+   "tasks": [
+    {
+     "find": "sheep"
+    },
+    {
+     "find": "cow"
+    },
+    {
+     "find": "pig"
+    },
+    {
+     "find": "pinwheel"
+    },
+    {
+     "find": "tomato"
+    },
+    {
+     "find": "bucket"
+    },
+    {
+     "find": "horse"
+    },
+    {
+     "find": "duck"
+    }
+   ]
+  },
+  {
+   "env": "forest",
+   "variant": "day",
+   "seed": 10297,
+   "tasks": [
+    {
+     "find": "beetle"
+    },
+    {
+     "find": "pinecone"
+    },
+    {
+     "find": "ladybug"
+    },
+    {
+     "find": "deer"
+    },
+    {
+     "find": "acorn"
+    },
+    {
+     "find": "bird"
+    },
+    {
+     "find": "pumpkin"
+    },
+    {
+     "find": "basket"
+    }
+   ]
+  },
+  {
+   "env": "hokkaido",
+   "variant": "day",
+   "seed": 10334,
+   "tasks": [
+    {
+     "find": "hat"
+    },
+    {
+     "find": "ball"
+    },
+    {
+     "find": "orange"
+    },
+    {
+     "find": "sled"
+    },
+    {
+     "find": "snowman"
+    },
+    {
+     "find": "beanie"
+    },
+    {
+     "find": "boat"
+    },
+    {
+     "find": "banana"
+    }
+   ],
+   "coin": true
+  }
+ ]
+}

@@ -1,0 +1,251 @@
+{
+ "level": 14,
+ "chapter": 3,
+ "tray": "count",
+ "difficulty": {
+  "scale": [
+   0.625,
+   0.587
+  ],
+  "fillers": [
+   75,
+   78
+  ],
+  "overlap": 0.3,
+  "maxOcclusion": 0.25,
+  "decoys": "some",
+  "camouflage": false
+ },
+ "pictures": [
+  {
+   "env": "park",
+   "variant": "day",
+   "seed": 14001,
+   "tasks": [
+    {
+     "find": "wateringcan",
+     "count": 2
+    },
+    {
+     "find": "car",
+     "count": 2
+    },
+    {
+     "find": "snail",
+     "count": 3
+    },
+    {
+     "find": "cone"
+    },
+    {
+     "find": "jumprope"
+    }
+   ]
+  },
+  {
+   "env": "restaurant",
+   "variant": "day",
+   "seed": 14038,
+   "tasks": [
+    {
+     "find": "chili",
+     "count": 2
+    },
+    {
+     "find": "spoon",
+     "count": 4
+    },
+    {
+     "find": "cup",
+     "count": 3
+    }
+   ]
+  },
+  {
+   "env": "hokkaido",
+   "variant": "night",
+   "seed": 14176,
+   "tasks": [
+    {
+     "find": "flower",
+     "count": 4
+    },
+    {
+     "find": "melon",
+     "count": 3
+    },
+    {
+     "find": "spade"
+    },
+    {
+     "find": "boat"
+    }
+   ]
+  },
+  {
+   "env": "station",
+   "variant": "rain",
+   "seed": 14112,
+   "tasks": [
+    {
+     "find": "sunglasses",
+     "count": 2
+    },
+    {
+     "find": "umbrella",
+     "count": 4
+    },
+    {
+     "find": "backpack"
+    },
+    {
+     "find": "cone"
+    },
+    {
+     "find": "suitcase"
+    }
+   ]
+  },
+  {
+   "env": "hokkaido",
+   "variant": "night",
+   "seed": 14149,
+   "tasks": [
+    {
+     "find": "fox",
+     "count": 2
+    },
+    {
+     "find": "balloon",
+     "count": 4
+    },
+    {
+     "find": "bucket"
+    },
+    {
+     "find": "cat"
+    },
+    {
+     "find": "hat"
+    }
+   ]
+  },
+  {
+   "env": "farm",
+   "variant": "snow",
+   "seed": 14186,
+   "tasks": [
+    {
+     "find": "cow",
+     "count": 2
+    },
+    {
+     "find": "chicken",
+     "count": 2
+    },
+    {
+     "find": "milk",
+     "count": 4
+    },
+    {
+     "find": "sheep"
+    }
+   ]
+  },
+  {
+   "env": "restaurant",
+   "variant": "day",
+   "seed": 14223,
+   "tasks": [
+    {
+     "find": "hargow",
+     "count": 5
+    },
+    {
+     "find": "steamer",
+     "count": 2
+    },
+    {
+     "find": "siumai"
+    },
+    {
+     "find": "cup"
+    }
+   ]
+  },
+  {
+   "env": "park",
+   "variant": "day",
+   "seed": 14260,
+   "tasks": [
+    {
+     "find": "popcorn",
+     "count": 3
+    },
+    {
+     "find": "chick",
+     "count": 3
+    },
+    {
+     "find": "acorn"
+    },
+    {
+     "find": "watermelon"
+    },
+    {
+     "find": "frisbee"
+    }
+   ]
+  },
+  {
+   "env": "restaurant",
+   "variant": "evening",
+   "seed": 14297,
+   "tasks": [
+    {
+     "find": "springroll",
+     "count": 5
+    },
+    {
+     "find": "steamer",
+     "count": 2
+    },
+    {
+     "find": "eggtart",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "env": "nightmarket",
+   "variant": "evening",
+   "seed": 14334,
+   "tasks": [
+    {
+     "find": "robot",
+     "count": 2
+    },
+    {
+     "find": "bowl",
+     "count": 2
+    },
+    {
+     "find": "pineapple"
+    },
+    {
+     "find": "strawberry"
+    },
+    {
+     "find": "icecream"
+    },
+    {
+     "find": "sausage"
+    },
+    {
+     "find": "dumpling"
+    }
+   ],
+   "coin": true
+  }
+ ]
+}

@@ -1,0 +1,407 @@
+{
+ "level": 16,
+ "chapter": 4,
+ "tray": "voice",
+ "difficulty": {
+  "scale": [
+   0.6,
+   0.564
+  ],
+  "fillers": [
+   82,
+   85
+  ],
+  "overlap": 0.3,
+  "maxOcclusion": 0.3,
+  "decoys": "similar",
+  "camouflage": false
+ },
+ "pictures": [
+  {
+   "env": "station",
+   "variant": "rain",
+   "seed": 16001,
+   "tasks": [
+    {
+     "find": "toytrain",
+     "count": 3
+    },
+    {
+     "find": "bicycle",
+     "color": "yellow"
+    },
+    {
+     "find": "sunglasses",
+     "color": "pink"
+    },
+    {
+     "find": "clock",
+     "color": "green"
+    },
+    {
+     "find": "newspaper",
+     "size": "big"
+    },
+    {
+     "find": "bao",
+     "size": "big"
+    },
+    {
+     "find": "mailbox"
+    },
+    {
+     "find": "bubbletea"
+    }
+   ]
+  },
+  {
+   "env": "forest",
+   "variant": "day",
+   "seed": 16038,
+   "tasks": [
+    {
+     "find": "mushroom",
+     "count": 2
+    },
+    {
+     "find": "flower",
+     "color": "red"
+    },
+    {
+     "find": "butterfly",
+     "color": "blue"
+    },
+    {
+     "find": "leaf",
+     "color": "red"
+    },
+    {
+     "find": "pinecone",
+     "size": "small"
+    },
+    {
+     "find": "beetle",
+     "size": "small"
+    },
+    {
+     "find": "bee"
+    },
+    {
+     "find": "acorn"
+    },
+    {
+     "find": "basket"
+    }
+   ]
+  },
+  {
+   "env": "home",
+   "variant": "day",
+   "seed": 16075,
+   "tasks": [
+    {
+     "find": "toothbrush",
+     "count": 3
+    },
+    {
+     "find": "pillow",
+     "color": "blue"
+    },
+    {
+     "find": "teapot",
+     "color": "blue"
+    },
+    {
+     "find": "cup",
+     "color": "yellow"
+    },
+    {
+     "find": "milk",
+     "size": "small"
+    },
+    {
+     "find": "sock",
+     "size": "big"
+    },
+    {
+     "find": "mitten"
+    },
+    {
+     "find": "bowl"
+    }
+   ]
+  },
+  {
+   "env": "hokkaido",
+   "variant": "dusk",
+   "seed": 16112,
+   "tasks": [
+    {
+     "find": "seal",
+     "count": 3
+    },
+    {
+     "find": "beanie",
+     "color": "purple"
+    },
+    {
+     "find": "ball",
+     "color": "blue"
+    },
+    {
+     "find": "duck",
+     "color": "yellow"
+    },
+    {
+     "find": "corn",
+     "size": "big"
+    },
+    {
+     "find": "snowman",
+     "size": "big"
+    },
+    {
+     "find": "seagull"
+    },
+    {
+     "find": "crane"
+    }
+   ]
+  },
+  {
+   "env": "forest",
+   "variant": "day",
+   "seed": 16149,
+   "tasks": [
+    {
+     "find": "strawberry",
+     "count": 3
+    },
+    {
+     "find": "mushroom",
+     "color": "brown"
+    },
+    {
+     "find": "bird",
+     "color": "red"
+    },
+    {
+     "find": "apple",
+     "color": "red"
+    },
+    {
+     "find": "pinecone",
+     "size": "small"
+    },
+    {
+     "find": "deer",
+     "size": "big"
+    },
+    {
+     "find": "ladybug"
+    },
+    {
+     "find": "owl"
+    }
+   ]
+  },
+  {
+   "env": "restaurant",
+   "variant": "day",
+   "seed": 16186,
+   "tasks": [
+    {
+     "find": "mooncake",
+     "count": 2
+    },
+    {
+     "find": "fish",
+     "color": "blue"
+    },
+    {
+     "find": "teapot",
+     "color": "brown"
+    },
+    {
+     "find": "car",
+     "color": "blue"
+    },
+    {
+     "find": "hargow",
+     "size": "big"
+    },
+    {
+     "find": "banana",
+     "size": "big"
+    },
+    {
+     "find": "siumai"
+    },
+    {
+     "find": "rabbit"
+    },
+    {
+     "find": "eggtart"
+    }
+   ]
+  },
+  {
+   "env": "beach",
+   "variant": "morning",
+   "seed": 16223,
+   "tasks": [
+    {
+     "find": "octopus",
+     "count": 3
+    },
+    {
+     "find": "frisbee",
+     "color": "yellow"
+    },
+    {
+     "find": "flipflop",
+     "color": "pink"
+    },
+    {
+     "find": "hat",
+     "color": "red"
+    },
+    {
+     "find": "lifebuoy",
+     "size": "big"
+    },
+    {
+     "find": "sandcastle",
+     "size": "big"
+    },
+    {
+     "find": "frog"
+    },
+    {
+     "find": "turtle"
+    }
+   ]
+  },
+  {
+   "env": "station",
+   "variant": "rain",
+   "seed": 16260,
+   "tasks": [
+    {
+     "find": "toytrain",
+     "count": 2
+    },
+    {
+     "find": "boot",
+     "color": "blue"
+    },
+    {
+     "find": "book",
+     "color": "purple"
+    },
+    {
+     "find": "cat",
+     "color": "orange"
+    },
+    {
+     "find": "bao",
+     "size": "small"
+    },
+    {
+     "find": "dog",
+     "size": "big"
+    },
+    {
+     "find": "bubbletea"
+    },
+    {
+     "find": "sandwich"
+    },
+    {
+     "find": "bus"
+    }
+   ]
+  },
+  {
+   "env": "park",
+   "variant": "day",
+   "seed": 16297,
+   "tasks": [
+    {
+     "find": "blocks",
+     "count": 2
+    },
+    {
+     "find": "pinwheel",
+     "color": "blue"
+    },
+    {
+     "find": "wateringcan",
+     "color": "green"
+    },
+    {
+     "find": "cottoncandy",
+     "color": "pink"
+    },
+    {
+     "find": "popcorn",
+     "size": "small"
+    },
+    {
+     "find": "spade",
+     "size": "big"
+    },
+    {
+     "find": "squirrel"
+    },
+    {
+     "find": "jumprope"
+    },
+    {
+     "find": "pigeon"
+    }
+   ]
+  },
+  {
+   "env": "park",
+   "variant": "sunset",
+   "seed": 16334,
+   "tasks": [
+    {
+     "find": "butterfly",
+     "count": 2
+    },
+    {
+     "find": "cottoncandy",
+     "color": "purple"
+    },
+    {
+     "find": "bicycle",
+     "color": "red"
+    },
+    {
+     "find": "backpack",
+     "color": "red"
+    },
+    {
+     "find": "watermelon",
+     "size": "big"
+    },
+    {
+     "find": "cone",
+     "size": "big"
+    },
+    {
+     "find": "squirrel"
+    },
+    {
+     "find": "bee"
+    },
+    {
+     "find": "balloon"
+    }
+   ],
+   "coin": true
+  }
+ ]
+}

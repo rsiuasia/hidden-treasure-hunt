@@ -1,0 +1,337 @@
+{
+ "level": 26,
+ "chapter": 6,
+ "tray": "voice",
+ "difficulty": {
+  "scale": [
+   0.4,
+   0.376
+  ],
+  "fillers": [
+   120,
+   124
+  ],
+  "overlap": 0.3,
+  "maxOcclusion": 0.45,
+  "decoys": "similar",
+  "camouflage": true
+ },
+ "pictures": [
+  {
+   "env": "restaurant",
+   "variant": "evening",
+   "seed": 26001,
+   "tasks": [
+    {
+     "find": "hargow",
+     "count": 6
+    },
+    {
+     "find": "chili",
+     "count": 5
+    },
+    {
+     "find": "siumai",
+     "count": 5
+    }
+   ]
+  },
+  {
+   "env": "hokkaido",
+   "variant": "night",
+   "seed": 26038,
+   "tasks": [
+    {
+     "find": "sled",
+     "count": 6
+    },
+    {
+     "find": "ball",
+     "count": 3
+    },
+    {
+     "find": "balloon",
+     "count": 3
+    },
+    {
+     "find": "book",
+     "color": "red"
+    },
+    {
+     "find": "beanie",
+     "color": "blue"
+    },
+    {
+     "find": "snowman",
+     "size": "small"
+    },
+    {
+     "find": "seagull",
+     "relation": {
+      "type": "on",
+      "anchor": "redhouse"
+     }
+    }
+   ]
+  },
+  {
+   "env": "station",
+   "variant": "day",
+   "seed": 26075,
+   "tasks": [
+    {
+     "find": "bao",
+     "count": 5
+    },
+    {
+     "find": "toytrain",
+     "count": 4
+    },
+    {
+     "find": "cone",
+     "count": 6
+    },
+    {
+     "find": "scooter",
+     "color": "blue"
+    }
+   ]
+  },
+  {
+   "env": "farm",
+   "variant": "snow",
+   "seed": 26112,
+   "tasks": [
+    {
+     "find": "mushroom",
+     "count": 4
+    },
+    {
+     "find": "dog",
+     "count": 6
+    },
+    {
+     "find": "milk",
+     "count": 5
+    },
+    {
+     "find": "wateringcan",
+     "color": "green"
+    }
+   ]
+  },
+  {
+   "env": "hokkaido",
+   "variant": "dusk",
+   "seed": 26149,
+   "tasks": [
+    {
+     "find": "mitten",
+     "count": 4
+    },
+    {
+     "find": "corn",
+     "count": 5
+    },
+    {
+     "find": "teddy",
+     "count": 4
+    },
+    {
+     "find": "beanie",
+     "color": "green"
+    },
+    {
+     "find": "duck",
+     "color": "white"
+    },
+    {
+     "find": "banana",
+     "size": "big"
+    }
+   ]
+  },
+  {
+   "env": "beach",
+   "variant": "night",
+   "seed": 26186,
+   "tasks": [
+    {
+     "find": "icecream",
+     "count": 3
+    },
+    {
+     "find": "sandcastle",
+     "count": 3
+    },
+    {
+     "find": "frisbee",
+     "count": 2
+    },
+    {
+     "find": "sunglasses",
+     "color": "pink"
+    },
+    {
+     "find": "flipflop",
+     "color": "pink"
+    },
+    {
+     "find": "frog",
+     "size": "big"
+    },
+    {
+     "find": "orange",
+     "relation": {
+      "type": "on",
+      "anchor": "pier"
+     }
+    },
+    {
+     "find": "starfish",
+     "relation": {
+      "type": "in",
+      "anchor": "pool"
+     }
+    },
+    {
+     "find": "turtle",
+     "relation": {
+      "type": "in",
+      "anchor": "sea"
+     }
+    },
+    {
+     "find": "book",
+     "relation": {
+      "type": "next_to",
+      "anchor": "rock"
+     }
+    },
+    {
+     "find": "apple"
+    }
+   ]
+  },
+  {
+   "env": "harbour",
+   "variant": "day",
+   "seed": 26223,
+   "tasks": [
+    {
+     "find": "jellyfish",
+     "count": 2
+    },
+    {
+     "find": "pufferfish",
+     "count": 6
+    },
+    {
+     "find": "seahorse",
+     "count": 3
+    },
+    {
+     "find": "bucket",
+     "color": "blue"
+    },
+    {
+     "find": "boat",
+     "color": "red"
+    },
+    {
+     "find": "whale",
+     "size": "big"
+    },
+    {
+     "find": "submarine",
+     "relation": {
+      "type": "between",
+      "anchor": "seaweed1",
+      "anchor2": "seaweed2"
+     }
+    },
+    {
+     "find": "shell",
+     "relation": {
+      "type": "on",
+      "anchor": "dock"
+     }
+    }
+   ]
+  },
+  {
+   "env": "hokkaido",
+   "variant": "day",
+   "seed": 26260,
+   "tasks": [
+    {
+     "find": "deer",
+     "count": 4
+    },
+    {
+     "find": "ball",
+     "count": 6
+    },
+    {
+     "find": "crab",
+     "count": 5
+    },
+    {
+     "find": "kite",
+     "color": "blue"
+    }
+   ]
+  },
+  {
+   "env": "park",
+   "variant": "snow",
+   "seed": 26297,
+   "tasks": [
+    {
+     "find": "popcorn",
+     "count": 5
+    },
+    {
+     "find": "cone",
+     "count": 6
+    },
+    {
+     "find": "cottoncandy",
+     "count": 5
+    }
+   ]
+  },
+  {
+   "env": "hokkaido",
+   "variant": "night",
+   "seed": 26334,
+   "tasks": [
+    {
+     "find": "corn",
+     "count": 6
+    },
+    {
+     "find": "umbrella",
+     "count": 4
+    },
+    {
+     "find": "rabbit",
+     "count": 3
+    },
+    {
+     "find": "boot",
+     "color": "red"
+    },
+    {
+     "find": "car",
+     "color": "blue"
+    },
+    {
+     "find": "bear",
+     "size": "big"
+    }
+   ],
+   "coin": true
+  }
+ ]
+}

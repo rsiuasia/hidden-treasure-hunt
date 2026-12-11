@@ -1,0 +1,497 @@
+{
+ "level": 21,
+ "chapter": 5,
+ "tray": "voice",
+ "difficulty": {
+  "scale": [
+   0.5,
+   0.47
+  ],
+  "fillers": [
+   100,
+   104
+  ],
+  "overlap": 0.3,
+  "maxOcclusion": 0.4,
+  "decoys": "similar",
+  "camouflage": true
+ },
+ "pictures": [
+  {
+   "env": "park",
+   "variant": "day",
+   "seed": 21001,
+   "tasks": [
+    {
+     "find": "blocks",
+     "count": 3
+    },
+    {
+     "find": "cottoncandy",
+     "count": 2
+    },
+    {
+     "find": "jumprope",
+     "relation": {
+      "type": "behind",
+      "anchor": "bush"
+     }
+    },
+    {
+     "find": "popcorn",
+     "relation": {
+      "type": "between",
+      "anchor": "bench",
+      "anchor2": "sandbox"
+     }
+    },
+    {
+     "find": "chick",
+     "relation": {
+      "type": "under",
+      "anchor": "swings"
+     }
+    },
+    {
+     "find": "pigeon",
+     "relation": {
+      "type": "on",
+      "anchor": "swings"
+     }
+    },
+    {
+     "find": "ladybug",
+     "relation": {
+      "type": "in",
+      "anchor": "sandbox"
+     }
+    },
+    {
+     "find": "frisbee"
+    }
+   ]
+  },
+  {
+   "env": "restaurant",
+   "variant": "evening",
+   "seed": 21038,
+   "tasks": [
+    {
+     "find": "chili",
+     "count": 4
+    },
+    {
+     "find": "steamer",
+     "count": 3
+    },
+    {
+     "find": "hat",
+     "relation": {
+      "type": "under",
+      "anchor": "table1"
+     }
+    },
+    {
+     "find": "rabbit",
+     "relation": {
+      "type": "under",
+      "anchor": "table2"
+     }
+    },
+    {
+     "find": "mooncake",
+     "relation": {
+      "type": "on",
+      "anchor": "table2"
+     }
+    },
+    {
+     "find": "siumai",
+     "relation": {
+      "type": "on",
+      "anchor": "table3"
+     }
+    }
+   ]
+  },
+  {
+   "env": "forest",
+   "variant": "autumn",
+   "seed": 21176,
+   "tasks": [
+    {
+     "find": "bear",
+     "count": 2
+    },
+    {
+     "find": "beetle",
+     "count": 2
+    },
+    {
+     "find": "pinecone",
+     "relation": {
+      "type": "between",
+      "anchor": "stump",
+      "anchor2": "rock"
+     }
+    },
+    {
+     "find": "strawberry",
+     "count": 2,
+     "relation": {
+      "type": "next_to",
+      "anchor": "treehouse"
+     }
+    },
+    {
+     "find": "owl",
+     "relation": {
+      "type": "behind",
+      "anchor": "stump"
+     }
+    },
+    {
+     "find": "bee",
+     "relation": {
+      "type": "on",
+      "anchor": "bigtree"
+     }
+    },
+    {
+     "find": "pumpkin",
+     "relation": {
+      "type": "on",
+      "anchor": "log"
+     }
+    },
+    {
+     "find": "fox"
+    }
+   ]
+  },
+  {
+   "env": "farm",
+   "variant": "snow",
+   "seed": 21112,
+   "tasks": [
+    {
+     "find": "milk",
+     "count": 4
+    },
+    {
+     "find": "tomato",
+     "count": 2
+    },
+    {
+     "find": "chicken",
+     "relation": {
+      "type": "between",
+      "anchor": "barn",
+      "anchor2": "tractor"
+     }
+    },
+    {
+     "find": "sheep",
+     "count": 2,
+     "relation": {
+      "type": "next_to",
+      "anchor": "pond"
+     }
+    },
+    {
+     "find": "bird",
+     "relation": {
+      "type": "on",
+      "anchor": "barn"
+     }
+    },
+    {
+     "find": "frog",
+     "relation": {
+      "type": "in",
+      "anchor": "pond"
+     }
+    }
+   ]
+  },
+  {
+   "env": "home",
+   "variant": "day",
+   "seed": 21149,
+   "tasks": [
+    {
+     "find": "chopsticks",
+     "count": 3
+    },
+    {
+     "find": "beanie",
+     "count": 2
+    },
+    {
+     "find": "carrot",
+     "relation": {
+      "type": "under",
+      "anchor": "table"
+     }
+    },
+    {
+     "find": "sock",
+     "relation": {
+      "type": "behind",
+      "anchor": "plant"
+     }
+    },
+    {
+     "find": "pillow",
+     "relation": {
+      "type": "in",
+      "anchor": "toybox"
+     }
+    },
+    {
+     "find": "cup",
+     "relation": {
+      "type": "on",
+      "anchor": "bookshelf"
+     }
+    },
+    {
+     "find": "toothbrush",
+     "relation": {
+      "type": "on",
+      "anchor": "fridge"
+     }
+    },
+    {
+     "find": "teacup"
+    }
+   ]
+  },
+  {
+   "env": "beach",
+   "variant": "night",
+   "seed": 21186,
+   "tasks": [
+    {
+     "find": "ball",
+     "count": 2
+    },
+    {
+     "find": "seagull",
+     "count": 3
+    },
+    {
+     "find": "spade",
+     "relation": {
+      "type": "on",
+      "anchor": "pier"
+     }
+    },
+    {
+     "find": "balloon",
+     "count": 2,
+     "relation": {
+      "type": "next_to",
+      "anchor": "hut"
+     }
+    },
+    {
+     "find": "lifebuoy",
+     "relation": {
+      "type": "next_to",
+      "anchor": "pool"
+     }
+    },
+    {
+     "find": "starfish",
+     "relation": {
+      "type": "in",
+      "anchor": "pool"
+     }
+    },
+    {
+     "find": "banana",
+     "relation": {
+      "type": "on",
+      "anchor": "rock"
+     }
+    }
+   ]
+  },
+  {
+   "env": "hokkaido",
+   "variant": "night",
+   "seed": 21223,
+   "tasks": [
+    {
+     "find": "sled",
+     "count": 3
+    },
+    {
+     "find": "crane",
+     "count": 4
+    },
+    {
+     "find": "dog",
+     "count": 2,
+     "relation": {
+      "type": "on",
+      "anchor": "pond"
+     }
+    },
+    {
+     "find": "cat",
+     "relation": {
+      "type": "on",
+      "anchor": "bluehouse"
+     }
+    },
+    {
+     "find": "boat",
+     "relation": {
+      "type": "in",
+      "anchor": "spring"
+     }
+    }
+   ]
+  },
+  {
+   "env": "forest",
+   "variant": "day",
+   "seed": 21462,
+   "tasks": [
+    {
+     "find": "bear",
+     "count": 4
+    },
+    {
+     "find": "deer",
+     "count": 2
+    },
+    {
+     "find": "beetle",
+     "count": 2,
+     "relation": {
+      "type": "on",
+      "anchor": "bigtree"
+     }
+    },
+    {
+     "find": "leaf",
+     "relation": {
+      "type": "in",
+      "anchor": "stream"
+     }
+    },
+    {
+     "find": "acorn",
+     "relation": {
+      "type": "between",
+      "anchor": "stump",
+      "anchor2": "rock"
+     }
+    },
+    {
+     "find": "basket",
+     "relation": {
+      "type": "behind",
+      "anchor": "stump"
+     }
+    }
+   ]
+  },
+  {
+   "env": "station",
+   "variant": "day",
+   "seed": 21297,
+   "tasks": [
+    {
+     "find": "skateboard",
+     "count": 3
+    },
+    {
+     "find": "bus",
+     "count": 4
+    },
+    {
+     "find": "suitcase",
+     "count": 2,
+     "relation": {
+      "type": "on",
+      "anchor": "platform"
+     }
+    },
+    {
+     "find": "mailbox",
+     "relation": {
+      "type": "behind",
+      "anchor": "planter"
+     }
+    },
+    {
+     "find": "bicycle",
+     "relation": {
+      "type": "between",
+      "anchor": "planter",
+      "anchor2": "busstop"
+     }
+    }
+   ]
+  },
+  {
+   "env": "hokkaido",
+   "variant": "day",
+   "seed": 21334,
+   "tasks": [
+    {
+     "find": "snowman",
+     "count": 2
+    },
+    {
+     "find": "sled",
+     "count": 2
+    },
+    {
+     "find": "owl",
+     "relation": {
+      "type": "on",
+      "anchor": "bluehouse"
+     }
+    },
+    {
+     "find": "seagull",
+     "relation": {
+      "type": "on",
+      "anchor": "redhouse"
+     }
+    },
+    {
+     "find": "crane",
+     "count": 2,
+     "relation": {
+      "type": "on",
+      "anchor": "pond"
+     }
+    },
+    {
+     "find": "melon",
+     "relation": {
+      "type": "next_to",
+      "anchor": "lamp"
+     }
+    },
+    {
+     "find": "bird",
+     "relation": {
+      "type": "on",
+      "anchor": "station"
+     }
+    },
+    {
+     "find": "bucket"
+    }
+   ],
+   "coin": true
+  }
+ ]
+}

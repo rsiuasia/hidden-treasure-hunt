@@ -1,0 +1,302 @@
+{
+ "level": 8,
+ "chapter": 2,
+ "tray": "picture",
+ "difficulty": {
+  "scale": [
+   0.775,
+   0.728
+  ],
+  "fillers": [
+   38,
+   42
+  ],
+  "overlap": 0.15,
+  "maxOcclusion": 0.2,
+  "decoys": "some",
+  "camouflage": false
+ },
+ "pictures": [
+  {
+   "env": "restaurant",
+   "variant": "day",
+   "seed": 8001,
+   "tasks": [
+    {
+     "find": "mooncake"
+    },
+    {
+     "find": "hargow"
+    },
+    {
+     "find": "siumai"
+    },
+    {
+     "find": "watermelon"
+    },
+    {
+     "find": "teacup"
+    },
+    {
+     "find": "dumpling"
+    },
+    {
+     "find": "bowl"
+    }
+   ]
+  },
+  {
+   "env": "home",
+   "variant": "night",
+   "seed": 8038,
+   "tasks": [
+    {
+     "find": "toothbrush"
+    },
+    {
+     "find": "jumprope"
+    },
+    {
+     "find": "milk"
+    },
+    {
+     "find": "sock"
+    },
+    {
+     "find": "strawberry"
+    },
+    {
+     "find": "carrot"
+    },
+    {
+     "find": "crayon"
+    }
+   ]
+  },
+  {
+   "env": "station",
+   "variant": "evening",
+   "seed": 8075,
+   "tasks": [
+    {
+     "find": "toytrain"
+    },
+    {
+     "find": "skateboard"
+    },
+    {
+     "find": "glasses"
+    },
+    {
+     "find": "book"
+    },
+    {
+     "find": "sunglasses"
+    },
+    {
+     "find": "newspaper"
+    },
+    {
+     "find": "cat"
+    }
+   ]
+  },
+  {
+   "env": "harbour",
+   "variant": "sunset",
+   "seed": 8112,
+   "tasks": [
+    {
+     "find": "jellyfish"
+    },
+    {
+     "find": "dolphin"
+    },
+    {
+     "find": "fish"
+    },
+    {
+     "find": "boat"
+    },
+    {
+     "find": "seahorse"
+    },
+    {
+     "find": "octopus"
+    },
+    {
+     "find": "bird"
+    }
+   ]
+  },
+  {
+   "env": "station",
+   "variant": "evening",
+   "seed": 8149,
+   "tasks": [
+    {
+     "find": "pigeon"
+    },
+    {
+     "find": "sandwich"
+    },
+    {
+     "find": "umbrella"
+    },
+    {
+     "find": "clock"
+    },
+    {
+     "find": "backpack"
+    },
+    {
+     "find": "bicycle"
+    },
+    {
+     "find": "bus"
+    }
+   ]
+  },
+  {
+   "env": "home",
+   "variant": "night",
+   "seed": 8186,
+   "tasks": [
+    {
+     "find": "tomato"
+    },
+    {
+     "find": "egg"
+    },
+    {
+     "find": "mitten"
+    },
+    {
+     "find": "teapot"
+    },
+    {
+     "find": "car"
+    },
+    {
+     "find": "milk"
+    },
+    {
+     "find": "cup"
+    }
+   ]
+  },
+  {
+   "env": "hokkaido",
+   "variant": "dusk",
+   "seed": 8223,
+   "tasks": [
+    {
+     "find": "sled"
+    },
+    {
+     "find": "corn"
+    },
+    {
+     "find": "snowman"
+    },
+    {
+     "find": "bucket"
+    },
+    {
+     "find": "dog"
+    },
+    {
+     "find": "banana"
+    },
+    {
+     "find": "balloon"
+    }
+   ]
+  },
+  {
+   "env": "harbour",
+   "variant": "sunset",
+   "seed": 8260,
+   "tasks": [
+    {
+     "find": "pufferfish"
+    },
+    {
+     "find": "starfish"
+    },
+    {
+     "find": "crab"
+    },
+    {
+     "find": "lifebuoy"
+    },
+    {
+     "find": "whale"
+    },
+    {
+     "find": "jellyfish"
+    },
+    {
+     "find": "seagull"
+    }
+   ]
+  },
+  {
+   "env": "home",
+   "variant": "day",
+   "seed": 8297,
+   "tasks": [
+    {
+     "find": "boot"
+    },
+    {
+     "find": "toothbrush"
+    },
+    {
+     "find": "egg"
+    },
+    {
+     "find": "blocks"
+    },
+    {
+     "find": "beanie"
+    },
+    {
+     "find": "wateringcan"
+    },
+    {
+     "find": "strawberry"
+    }
+   ]
+  },
+  {
+   "env": "station",
+   "variant": "rain",
+   "seed": 8334,
+   "tasks": [
+    {
+     "find": "scooter"
+    },
+    {
+     "find": "key"
+    },
+    {
+     "find": "suitcase"
+    },
+    {
+     "find": "mailbox"
+    },
+    {
+     "find": "bubbletea"
+    },
+    {
+     "find": "hat"
+    },
+    {
+     "find": "cone"
+    }
+   ],
+   "coin": true
+  }
+ ]
+}

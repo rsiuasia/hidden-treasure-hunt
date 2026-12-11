@@ -1,0 +1,416 @@
+{
+ "level": 20,
+ "chapter": 4,
+ "tray": "voice",
+ "difficulty": {
+  "scale": [
+   0.5,
+   0.47
+  ],
+  "fillers": [
+   96,
+   100
+  ],
+  "overlap": 0.3,
+  "maxOcclusion": 0.3,
+  "decoys": "similar",
+  "camouflage": false
+ },
+ "pictures": [
+  {
+   "env": "farm",
+   "variant": "sunset",
+   "seed": 20001,
+   "tasks": [
+    {
+     "find": "egg",
+     "count": 2
+    },
+    {
+     "find": "pinwheel",
+     "color": "green"
+    },
+    {
+     "find": "kite",
+     "color": "green"
+    },
+    {
+     "find": "flower",
+     "color": "yellow"
+    },
+    {
+     "find": "chicken",
+     "size": "big"
+    },
+    {
+     "find": "milk",
+     "size": "big"
+    },
+    {
+     "find": "pig"
+    },
+    {
+     "find": "ladybug"
+    },
+    {
+     "find": "strawberry"
+    }
+   ]
+  },
+  {
+   "env": "beach",
+   "variant": "sunset",
+   "seed": 20038,
+   "tasks": [
+    {
+     "find": "sandcastle",
+     "count": 2
+    },
+    {
+     "find": "ball",
+     "color": "blue"
+    },
+    {
+     "find": "sunglasses",
+     "color": "red"
+    },
+    {
+     "find": "flipflop",
+     "color": "green"
+    },
+    {
+     "find": "lifebuoy",
+     "size": "big"
+    },
+    {
+     "find": "turtle",
+     "size": "small"
+    },
+    {
+     "find": "frog"
+    },
+    {
+     "find": "seagull"
+    },
+    {
+     "find": "crab"
+    }
+   ]
+  },
+  {
+   "env": "forest",
+   "variant": "night",
+   "seed": 20075,
+   "tasks": [
+    {
+     "find": "beetle",
+     "count": 2
+    },
+    {
+     "find": "leaf",
+     "color": "orange"
+    },
+    {
+     "find": "backpack",
+     "color": "red"
+    },
+    {
+     "find": "butterfly",
+     "color": "yellow"
+    },
+    {
+     "find": "pinecone",
+     "size": "big"
+    },
+    {
+     "find": "deer",
+     "size": "small"
+    },
+    {
+     "find": "pumpkin"
+    },
+    {
+     "find": "owl"
+    },
+    {
+     "find": "fox"
+    }
+   ]
+  },
+  {
+   "env": "station",
+   "variant": "rain",
+   "seed": 20112,
+   "tasks": [
+    {
+     "find": "suitcase",
+     "count": 3
+    },
+    {
+     "find": "glasses",
+     "color": "brown"
+    },
+    {
+     "find": "bus",
+     "color": "red"
+    },
+    {
+     "find": "clock",
+     "color": "red"
+    },
+    {
+     "find": "key",
+     "size": "big"
+    },
+    {
+     "find": "cone",
+     "size": "big"
+    },
+    {
+     "find": "skateboard"
+    },
+    {
+     "find": "mailbox"
+    }
+   ]
+  },
+  {
+   "env": "beach",
+   "variant": "night",
+   "seed": 20149,
+   "tasks": [
+    {
+     "find": "duck",
+     "count": 3
+    },
+    {
+     "find": "cat",
+     "color": "white"
+    },
+    {
+     "find": "boat",
+     "color": "green"
+    },
+    {
+     "find": "book",
+     "color": "blue"
+    },
+    {
+     "find": "starfish",
+     "size": "big"
+    },
+    {
+     "find": "shell",
+     "size": "small"
+    },
+    {
+     "find": "umbrella"
+    },
+    {
+     "find": "teddy"
+    }
+   ]
+  },
+  {
+   "env": "beach",
+   "variant": "night",
+   "seed": 20186,
+   "tasks": [
+    {
+     "find": "snail",
+     "count": 2
+    },
+    {
+     "find": "fish",
+     "color": "red"
+    },
+    {
+     "find": "boot",
+     "color": "red"
+    },
+    {
+     "find": "icecream",
+     "color": "green"
+    },
+    {
+     "find": "watermelon",
+     "size": "small"
+    },
+    {
+     "find": "frog",
+     "size": "small"
+    },
+    {
+     "find": "turtle"
+    },
+    {
+     "find": "seal"
+    },
+    {
+     "find": "octopus"
+    }
+   ]
+  },
+  {
+   "env": "home",
+   "variant": "night",
+   "seed": 20223,
+   "tasks": [
+    {
+     "find": "pillow",
+     "count": 2
+    },
+    {
+     "find": "lamp",
+     "color": "pink"
+    },
+    {
+     "find": "toothbrush",
+     "color": "yellow"
+    },
+    {
+     "find": "crayon",
+     "color": "purple"
+    },
+    {
+     "find": "teacup",
+     "size": "small"
+    },
+    {
+     "find": "cup",
+     "size": "big"
+    },
+    {
+     "find": "robot"
+    },
+    {
+     "find": "sock"
+    },
+    {
+     "find": "chopsticks"
+    }
+   ]
+  },
+  {
+   "env": "forest",
+   "variant": "autumn",
+   "seed": 20260,
+   "tasks": [
+    {
+     "find": "beetle",
+     "count": 2
+    },
+    {
+     "find": "mushroom",
+     "color": "red"
+    },
+    {
+     "find": "bird",
+     "color": "yellow"
+    },
+    {
+     "find": "apple",
+     "color": "green"
+    },
+    {
+     "find": "squirrel",
+     "size": "small"
+    },
+    {
+     "find": "pinecone",
+     "size": "small"
+    },
+    {
+     "find": "bee"
+    },
+    {
+     "find": "acorn"
+    },
+    {
+     "find": "basket"
+    }
+   ]
+  },
+  {
+   "env": "home",
+   "variant": "night",
+   "seed": 20297,
+   "tasks": [
+    {
+     "find": "crayon",
+     "count": 2
+    },
+    {
+     "find": "pillow",
+     "color": "green"
+    },
+    {
+     "find": "lamp",
+     "color": "yellow"
+    },
+    {
+     "find": "toothbrush",
+     "color": "blue"
+    },
+    {
+     "find": "teacup",
+     "size": "big"
+    },
+    {
+     "find": "jumprope",
+     "size": "small"
+    },
+    {
+     "find": "pineapple"
+    },
+    {
+     "find": "robot"
+    },
+    {
+     "find": "teapot"
+    }
+   ]
+  },
+  {
+   "env": "station",
+   "variant": "rain",
+   "seed": 20334,
+   "tasks": [
+    {
+     "find": "bubbletea",
+     "count": 2
+    },
+    {
+     "find": "glasses",
+     "color": "blue"
+    },
+    {
+     "find": "suitcase",
+     "color": "blue"
+    },
+    {
+     "find": "scooter",
+     "color": "blue"
+    },
+    {
+     "find": "bao",
+     "size": "small"
+    },
+    {
+     "find": "pigeon",
+     "size": "big"
+    },
+    {
+     "find": "newspaper"
+    },
+    {
+     "find": "toytrain"
+    },
+    {
+     "find": "sandwich"
+    }
+   ],
+   "coin": true
+  }
+ ]
+}

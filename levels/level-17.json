@@ -1,0 +1,407 @@
+{
+ "level": 17,
+ "chapter": 4,
+ "tray": "voice",
+ "difficulty": {
+  "scale": [
+   0.575,
+   0.54
+  ],
+  "fillers": [
+   85,
+   89
+  ],
+  "overlap": 0.3,
+  "maxOcclusion": 0.3,
+  "decoys": "similar",
+  "camouflage": false
+ },
+ "pictures": [
+  {
+   "env": "nightmarket",
+   "variant": "evening",
+   "seed": 17001,
+   "tasks": [
+    {
+     "find": "springroll",
+     "count": 3
+    },
+    {
+     "find": "robot",
+     "color": "grey"
+    },
+    {
+     "find": "shavedice",
+     "color": "yellow"
+    },
+    {
+     "find": "pinwheel",
+     "color": "red"
+    },
+    {
+     "find": "dumpling",
+     "size": "big"
+    },
+    {
+     "find": "pineapple",
+     "size": "small"
+    },
+    {
+     "find": "skewer"
+    },
+    {
+     "find": "ramen"
+    }
+   ]
+  },
+  {
+   "env": "farm",
+   "variant": "sunset",
+   "seed": 17038,
+   "tasks": [
+    {
+     "find": "chicken",
+     "count": 3
+    },
+    {
+     "find": "wateringcan",
+     "color": "yellow"
+    },
+    {
+     "find": "kite",
+     "color": "yellow"
+    },
+    {
+     "find": "duck",
+     "color": "white"
+    },
+    {
+     "find": "horse",
+     "size": "big"
+    },
+    {
+     "find": "sheep",
+     "size": "small"
+    },
+    {
+     "find": "cow"
+    },
+    {
+     "find": "tomato"
+    }
+   ]
+  },
+  {
+   "env": "beach",
+   "variant": "morning",
+   "seed": 17075,
+   "tasks": [
+    {
+     "find": "shell",
+     "count": 2
+    },
+    {
+     "find": "frisbee",
+     "color": "red"
+    },
+    {
+     "find": "icecream",
+     "color": "brown"
+    },
+    {
+     "find": "flower",
+     "color": "yellow"
+    },
+    {
+     "find": "starfish",
+     "size": "big"
+    },
+    {
+     "find": "teddy",
+     "size": "small"
+    },
+    {
+     "find": "sandcastle"
+    },
+    {
+     "find": "octopus"
+    },
+    {
+     "find": "snail"
+    }
+   ]
+  },
+  {
+   "env": "hokkaido",
+   "variant": "night",
+   "seed": 17112,
+   "tasks": [
+    {
+     "find": "sled",
+     "count": 2
+    },
+    {
+     "find": "mitten",
+     "color": "blue"
+    },
+    {
+     "find": "fish",
+     "color": "orange"
+    },
+    {
+     "find": "beanie",
+     "color": "purple"
+    },
+    {
+     "find": "melon",
+     "size": "small"
+    },
+    {
+     "find": "bear",
+     "size": "small"
+    },
+    {
+     "find": "seagull"
+    },
+    {
+     "find": "crane"
+    },
+    {
+     "find": "snowman"
+    }
+   ]
+  },
+  {
+   "env": "park",
+   "variant": "sunset",
+   "seed": 17149,
+   "tasks": [
+    {
+     "find": "spade",
+     "count": 3
+    },
+    {
+     "find": "jumprope",
+     "color": "yellow"
+    },
+    {
+     "find": "boat",
+     "color": "yellow"
+    },
+    {
+     "find": "skateboard",
+     "color": "green"
+    },
+    {
+     "find": "basket",
+     "size": "big"
+    },
+    {
+     "find": "blocks",
+     "size": "big"
+    },
+    {
+     "find": "rabbit"
+    },
+    {
+     "find": "frog"
+    }
+   ]
+  },
+  {
+   "env": "beach",
+   "variant": "sunset",
+   "seed": 17186,
+   "tasks": [
+    {
+     "find": "starfish",
+     "count": 2
+    },
+    {
+     "find": "bucket",
+     "color": "yellow"
+    },
+    {
+     "find": "umbrella",
+     "color": "purple"
+    },
+    {
+     "find": "ball",
+     "color": "yellow"
+    },
+    {
+     "find": "banana",
+     "size": "big"
+    },
+    {
+     "find": "crab",
+     "size": "small"
+    },
+    {
+     "find": "turtle"
+    },
+    {
+     "find": "orange"
+    },
+    {
+     "find": "seal"
+    }
+   ]
+  },
+  {
+   "env": "nightmarket",
+   "variant": "night",
+   "seed": 17223,
+   "tasks": [
+    {
+     "find": "chopsticks",
+     "count": 2
+    },
+    {
+     "find": "bowl",
+     "color": "white"
+    },
+    {
+     "find": "robot",
+     "color": "red"
+    },
+    {
+     "find": "scooter",
+     "color": "green"
+    },
+    {
+     "find": "sausage",
+     "size": "big"
+    },
+    {
+     "find": "skewer",
+     "size": "small"
+    },
+    {
+     "find": "strawberry"
+    },
+    {
+     "find": "springroll"
+    },
+    {
+     "find": "ramen"
+    }
+   ]
+  },
+  {
+   "env": "station",
+   "variant": "evening",
+   "seed": 17260,
+   "tasks": [
+    {
+     "find": "key",
+     "count": 3
+    },
+    {
+     "find": "glasses",
+     "color": "black"
+    },
+    {
+     "find": "suitcase",
+     "color": "blue"
+    },
+    {
+     "find": "clock",
+     "color": "red"
+    },
+    {
+     "find": "mailbox",
+     "size": "big"
+    },
+    {
+     "find": "newspaper",
+     "size": "big"
+    },
+    {
+     "find": "sunglasses"
+    },
+    {
+     "find": "sandwich"
+    }
+   ]
+  },
+  {
+   "env": "nightmarket",
+   "variant": "evening",
+   "seed": 17297,
+   "tasks": [
+    {
+     "find": "sausage",
+     "count": 2
+    },
+    {
+     "find": "shavedice",
+     "color": "pink"
+    },
+    {
+     "find": "bowl",
+     "color": "white"
+    },
+    {
+     "find": "scooter",
+     "color": "red"
+    },
+    {
+     "find": "pineapple",
+     "size": "small"
+    },
+    {
+     "find": "popcorn",
+     "size": "big"
+    },
+    {
+     "find": "eggtart"
+    },
+    {
+     "find": "chopsticks"
+    },
+    {
+     "find": "corn"
+    }
+   ]
+  },
+  {
+   "env": "hokkaido",
+   "variant": "day",
+   "seed": 17334,
+   "tasks": [
+    {
+     "find": "owl",
+     "count": 3
+    },
+    {
+     "find": "car",
+     "color": "blue"
+    },
+    {
+     "find": "beanie",
+     "color": "blue"
+    },
+    {
+     "find": "hat",
+     "color": "yellow"
+    },
+    {
+     "find": "melon",
+     "size": "small"
+    },
+    {
+     "find": "deer",
+     "size": "big"
+    },
+    {
+     "find": "sled"
+    },
+    {
+     "find": "bear"
+    }
+   ],
+   "coin": true
+  }
+ ]
+}

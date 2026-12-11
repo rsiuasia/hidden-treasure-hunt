@@ -1,0 +1,302 @@
+{
+ "level": 6,
+ "chapter": 2,
+ "tray": "picture",
+ "difficulty": {
+  "scale": [
+   0.85,
+   0.799
+  ],
+  "fillers": [
+   32,
+   35
+  ],
+  "overlap": 0.15,
+  "maxOcclusion": 0.2,
+  "decoys": "some",
+  "camouflage": false
+ },
+ "pictures": [
+  {
+   "env": "beach",
+   "variant": "morning",
+   "seed": 6001,
+   "tasks": [
+    {
+     "find": "banana"
+    },
+    {
+     "find": "starfish"
+    },
+    {
+     "find": "flipflop"
+    },
+    {
+     "find": "flower"
+    },
+    {
+     "find": "spade"
+    },
+    {
+     "find": "teddy"
+    },
+    {
+     "find": "boat"
+    }
+   ]
+  },
+  {
+   "env": "harbour",
+   "variant": "day",
+   "seed": 6038,
+   "tasks": [
+    {
+     "find": "crab"
+    },
+    {
+     "find": "seal"
+    },
+    {
+     "find": "fish"
+    },
+    {
+     "find": "pufferfish"
+    },
+    {
+     "find": "seahorse"
+    },
+    {
+     "find": "submarine"
+    },
+    {
+     "find": "turtle"
+    }
+   ]
+  },
+  {
+   "env": "forest",
+   "variant": "night",
+   "seed": 6075,
+   "tasks": [
+    {
+     "find": "acorn"
+    },
+    {
+     "find": "beetle"
+    },
+    {
+     "find": "owl"
+    },
+    {
+     "find": "strawberry"
+    },
+    {
+     "find": "deer"
+    },
+    {
+     "find": "pinecone"
+    },
+    {
+     "find": "bear"
+    }
+   ]
+  },
+  {
+   "env": "restaurant",
+   "variant": "day",
+   "seed": 6112,
+   "tasks": [
+    {
+     "find": "teapot"
+    },
+    {
+     "find": "dumpling"
+    },
+    {
+     "find": "bowl"
+    },
+    {
+     "find": "chili"
+    },
+    {
+     "find": "spoon"
+    },
+    {
+     "find": "teacup"
+    },
+    {
+     "find": "steamer"
+    }
+   ]
+  },
+  {
+   "env": "home",
+   "variant": "day",
+   "seed": 6149,
+   "tasks": [
+    {
+     "find": "carrot"
+    },
+    {
+     "find": "chopsticks"
+    },
+    {
+     "find": "blocks"
+    },
+    {
+     "find": "milk"
+    },
+    {
+     "find": "crayon"
+    },
+    {
+     "find": "sock"
+    },
+    {
+     "find": "cup"
+    }
+   ]
+  },
+  {
+   "env": "beach",
+   "variant": "morning",
+   "seed": 6186,
+   "tasks": [
+    {
+     "find": "icecream"
+    },
+    {
+     "find": "car"
+    },
+    {
+     "find": "frog"
+    },
+    {
+     "find": "shell"
+    },
+    {
+     "find": "sunglasses"
+    },
+    {
+     "find": "balloon"
+    },
+    {
+     "find": "boot"
+    }
+   ]
+  },
+  {
+   "env": "park",
+   "variant": "snow",
+   "seed": 6223,
+   "tasks": [
+    {
+     "find": "chick"
+    },
+    {
+     "find": "ladybug"
+    },
+    {
+     "find": "duck"
+    },
+    {
+     "find": "pinwheel"
+    },
+    {
+     "find": "butterfly"
+    },
+    {
+     "find": "bird"
+    },
+    {
+     "find": "icecream"
+    }
+   ]
+  },
+  {
+   "env": "nightmarket",
+   "variant": "night",
+   "seed": 6260,
+   "tasks": [
+    {
+     "find": "sausage"
+    },
+    {
+     "find": "pineapple"
+    },
+    {
+     "find": "corn"
+    },
+    {
+     "find": "robot"
+    },
+    {
+     "find": "melon"
+    },
+    {
+     "find": "eggtart"
+    },
+    {
+     "find": "skewer"
+    }
+   ]
+  },
+  {
+   "env": "nightmarket",
+   "variant": "evening",
+   "seed": 6297,
+   "tasks": [
+    {
+     "find": "ramen"
+    },
+    {
+     "find": "springroll"
+    },
+    {
+     "find": "shavedice"
+    },
+    {
+     "find": "bubbletea"
+    },
+    {
+     "find": "cottoncandy"
+    },
+    {
+     "find": "bao"
+    },
+    {
+     "find": "chopsticks"
+    }
+   ]
+  },
+  {
+   "env": "harbour",
+   "variant": "sunset",
+   "seed": 6334,
+   "tasks": [
+    {
+     "find": "octopus"
+    },
+    {
+     "find": "dolphin"
+    },
+    {
+     "find": "whale"
+    },
+    {
+     "find": "crab"
+    },
+    {
+     "find": "boat"
+    },
+    {
+     "find": "seahorse"
+    },
+    {
+     "find": "seal"
+    }
+   ],
+   "coin": true
+  }
+ ]
+}

@@ -1,5 +1,6 @@
 // Author tool: writes levels/level-NN.json from the STEP 4 tables, checking every picture with the
-// generator and re-rolling target sets that can't be placed. Run: node tools/make-levels.mjs [maxLevel]
+// generator and re-rolling target sets that can't be placed.
+// Run: node tools/make-levels.mjs [from] [to] [--force]   (levels 1–4 are kept unless --force)
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -39,39 +40,121 @@ export function difficultyFor(level) {
 }
 
 const PHASE1_ENVS = [['restaurant', 'day'], ['beach', 'morning'], ['hokkaido', 'day'], ['restaurant', 'evening'], ['beach', 'sunset'], ['hokkaido', 'dusk'], ['beach', 'night'], ['hokkaido', 'night']];
+const ALL_ENVS = ['restaurant', 'beach', 'hokkaido', 'nightmarket', 'station', 'farm', 'forest', 'park', 'home', 'harbour'];
+const DARK = /night|snow|evening|dusk/;
+const REL_WEIGHT = { behind: 3, between: 3, under: 3, in: 2, on: 2, next_to: 1 };
+
+/** Split `total` objects into tasks for this island. Returns [{kind, count}] (kind: name|count|color|size|relation). */
+function taskPlan(level, total, r) {
+  const island = Math.floor((level - 1) / 5);
+  const plan = [];
+  const push = (kind, count = 1) => plan.push({ kind, count });
+  if (island <= 1) { for (let i = 0; i < total; i++) push('name'); return plan; }
+  let left = total;
+  const counts = (k, max) => { for (let i = 0; i < k && left > 1; i++) { const c = Math.min(left - (i < k - 1 ? 2 : 0), 2 + r.int(max - 1)); if (c < 2) break; push('count', c); left -= c; } };
+  if (island === 2) { counts(2 + r.int(3), 5); }
+  else if (island === 3) { counts(1, 3); for (let i = 0; i < 3 && left > 0; i++, left--) push('color'); for (let i = 0; i < 2 && left > 0; i++, left--) push('size'); }
+  else if (island === 4) { counts(2, 4); for (let i = 0; i < 5 && left > 0; i++) { const c = left > 3 && r() < 0.35 ? 2 : 1; push('relation', c); left -= c; } }
+  else { counts(3, 6); for (let i = 0; i < 2 && left > 0; i++, left--) push('color'); if (left > 0) { push('size'); left--; } for (let i = 0; i < 4 && left > 0; i++) { const c = left > 3 && r() < 0.35 ? 2 : 1; push('relation', c); left -= c; } }
+  while (left-- > 0) push('name');
+  return plan;
+}
+
+function envRelations(env) {
+  const m = new Map();
+  for (const s of env.slots) for (const rel of s.relations || []) {
+    const k = JSON.stringify(rel);
+    if (!m.has(k)) m.set(k, { rel, slots: [] });
+    m.get(k).slots.push(s);
+  }
+  return [...m.values()].filter(x => !['sky'].includes(x.rel.anchor));
+}
+
+function buildTasks(plan, pool, env, r, used) {
+  const ordered = r.shuffle(pool).sort((a, b) => (used[a.id] || 0) - (used[b.id] || 0));
+  const taken = new Set();
+  const take = (ok) => { const o = ordered.find(x => !taken.has(x.id) && ok(x)); if (o) taken.add(o.id); return o; };
+  const rels = r.shuffle(envRelations(env));
+  const usedRel = new Set();
+  const tasks = [];
+  for (const step of plan) {
+    if (step.kind === 'relation') {
+      const weighted = rels.filter(x => !usedRel.has(JSON.stringify(x.rel))).sort((a, b) => (REL_WEIGHT[b.rel.type] || 0) - (REL_WEIGHT[a.rel.type] || 0) + (r() - 0.5) * 2.5);
+      let done = false;
+      for (const cand of weighted) {
+        if (step.count > 1 && ['behind', 'between', 'in'].includes(cand.rel.type)) continue;
+        const o = take(x => cand.slots.filter(s => x.categories.includes(s.surface)).length >= step.count + 1 || (step.count === 1 && cand.slots.some(s => x.categories.includes(s.surface))));
+        if (!o) continue;
+        usedRel.add(JSON.stringify(cand.rel));
+        tasks.push({ find: o.id, ...(step.count > 1 ? { count: step.count } : {}), relation: cand.rel });
+        done = true; break;
+      }
+      if (!done) { const o = take(() => true); if (o) tasks.push({ find: o.id }); }
+    } else if (step.kind === 'color') {
+      const o = take(x => x.colorable) || take(() => true);
+      if (o) tasks.push(o.colorable ? { find: o.id, color: r.pick(o.colors) } : { find: o.id });
+    } else if (step.kind === 'size') {
+      const o = take(() => true);
+      if (o) tasks.push({ find: o.id, size: r() < 0.6 ? 'big' : 'small' });
+    } else if (step.kind === 'count') {
+      const o = take(() => true);
+      if (o) tasks.push({ find: o.id, count: step.count });
+    } else {
+      const o = take(() => true);
+      if (o) tasks.push({ find: o.id });
+    }
+  }
+  return tasks;
+}
 
 function main() {
-  const maxLevel = +(process.argv[2] || 4);
+  const args = process.argv.slice(2);
+  const force = args.includes('--force');
+  const nums = args.filter(a => /^\d+$/.test(a)).map(Number);
+  const [from, to] = nums.length === 2 ? nums : nums.length === 1 ? [1, nums[0]] : [1, 30];
   const objects = Object.fromEntries(read('data/objects.json').objects.map(o => [o.id, o]));
-  const envs = Object.fromEntries(['restaurant', 'beach', 'hokkaido'].map(e => [e, read(`data/environments/${e}.json`)]));
+  const envs = Object.fromEntries(ALL_ENVS.map(e => [e, read(`data/environments/${e}.json`)]));
   const used = {};  // spread target choices across the whole game
-  for (let level = 1; level <= maxLevel; level++) {
+  for (let level = from; level <= to; level++) {
+    const file = path.join(ROOT, `levels/level-${String(level).padStart(2, '0')}.json`);
+    if (fs.existsSync(file) && level <= 4 && !force) { for (const p of read(path.relative(ROOT, file)).pictures) for (const t of p.tasks) used[t.find] = (used[t.find] || 0) + 1; continue; }
     const isl = ISLANDS[Math.floor((level - 1) / 5)];
     const lv = { level, chapter: Math.floor((level - 1) / 5) + 1, tray: isl.tray, difficulty: difficultyFor(level), pictures: [] };
     const rng = makeRng(level * 7919);
-    const order = rng.shuffle(PHASE1_ENVS).slice(0, 4);
+    let combos;
+    if (level <= 4) combos = PHASE1_ENVS;
+    else {
+      combos = ALL_ENVS.flatMap(e => envs[e].variants.map(v => [e, v]));
+      if (level >= 26) combos = combos.filter(([, v]) => DARK.test(v)).concat(combos.filter(([, v]) => DARK.test(v)), combos); // night & snow first
+    }
+    const order = [];
+    for (const c of rng.shuffle(combos)) { if (order.length < 4 && !order.some(o => o[0] === c[0])) order.push(c); }
     for (let i = 0; i < 10; i++) {
-      const [env, variant] = i < 4 ? order[i] : rng.pick(PHASE1_ENVS);
+      const [env, variant] = i < 4 ? order[i] : rng.pick(combos);
       let pic = null;
-      for (let attempt = 0; attempt < 40 && !pic; attempt++) {
+      for (let attempt = 0; attempt < 60 && !pic; attempt++) {
         const seed = level * 1000 + i * 37 + attempt * 101 + 1;
         const r = makeRng(seed);
-        const pool = Object.values(objects).filter(o => !o.bonus && o.envs.includes(env));
-        const byUse = r.shuffle(pool).sort((a, b) => (used[a.id] || 0) - (used[b.id] || 0));
+        const pool = Object.values(objects).filter(o => !o.bonus && o.envs.includes(env) && envs[env].slots.some(s => o.categories.includes(s.surface)));
         const n = OBJECT_COUNTS[level - 1];
-        const tasks = byUse.slice(0, n).map(o => ({ find: o.id }));
+        const tasks = level <= 4
+          ? r.shuffle(pool).sort((a, b) => (used[a.id] || 0) - (used[b.id] || 0)).slice(0, n).map(o => ({ find: o.id }))
+          : buildTasks(taskPlan(level, n, r), pool, envs[env], r, used);
+        if (tasks.reduce((a, t) => a + (t.count || 1), 0) !== n) continue;
         const spec = { env, variant, seed, tasks, ...(i === 9 ? { coin: true } : {}) };
         const out = generatePicture({ picture: spec, level: lv, index: i, objects, env: envs[env] });
-        if (out.warnings.some(w => w.startsWith('no free slot'))) { if (attempt > 35) console.warn(level, i, env, out.warnings); continue; }
+        const short = out.warnings.map(w => /^placed (\d+)\/(\d+)/.exec(w)).find(m => m && +m[1] < +m[2] * 0.92);
+        if (short || out.warnings.some(w => w.startsWith('no free slot'))) { if (attempt > 57) console.warn(level, i, env, out.warnings, JSON.stringify(tasks)); continue; }
         pic = spec;
         tasks.forEach(t => { used[t.find] = (used[t.find] || 0) + 1; });
       }
       if (!pic) throw new Error(`level ${level} picture ${i + 1}: could not build`);
       lv.pictures.push(pic);
     }
-    const file = path.join(ROOT, `levels/level-${String(level).padStart(2, '0')}.json`);
     fs.writeFileSync(file, JSON.stringify(lv, null, 1) + '\n');
-    console.log('wrote', path.relative(ROOT, file));
+    const kinds = {};
+    for (const p of lv.pictures) for (const t of p.tasks) { const k = t.relation ? 'rel:' + t.relation.type : t.color ? 'color' : t.size ? 'size' : (t.count || 1) > 1 ? 'count' : 'name'; kinds[k] = (kinds[k] || 0) + 1; }
+    console.log('wrote', path.relative(ROOT, file), JSON.stringify(kinds));
   }
   writeIndex();
 }

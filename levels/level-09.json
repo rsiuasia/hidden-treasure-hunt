@@ -1,0 +1,332 @@
+{
+ "level": 9,
+ "chapter": 2,
+ "tray": "picture",
+ "difficulty": {
+  "scale": [
+   0.737,
+   0.693
+  ],
+  "fillers": [
+   42,
+   45
+  ],
+  "overlap": 0.15,
+  "maxOcclusion": 0.2,
+  "decoys": "some",
+  "camouflage": false
+ },
+ "pictures": [
+  {
+   "env": "beach",
+   "variant": "morning",
+   "seed": 9001,
+   "tasks": [
+    {
+     "find": "snail"
+    },
+    {
+     "find": "frisbee"
+    },
+    {
+     "find": "flower"
+    },
+    {
+     "find": "sandcastle"
+    },
+    {
+     "find": "icecream"
+    },
+    {
+     "find": "flipflop"
+    },
+    {
+     "find": "ball"
+    },
+    {
+     "find": "spade"
+    }
+   ]
+  },
+  {
+   "env": "restaurant",
+   "variant": "day",
+   "seed": 9038,
+   "tasks": [
+    {
+     "find": "hargow"
+    },
+    {
+     "find": "ramen"
+    },
+    {
+     "find": "spoon"
+    },
+    {
+     "find": "eggtart"
+    },
+    {
+     "find": "mooncake"
+    },
+    {
+     "find": "chili"
+    },
+    {
+     "find": "siumai"
+    },
+    {
+     "find": "steamer"
+    }
+   ]
+  },
+  {
+   "env": "farm",
+   "variant": "snow",
+   "seed": 9075,
+   "tasks": [
+    {
+     "find": "pumpkin"
+    },
+    {
+     "find": "bee"
+    },
+    {
+     "find": "cow"
+    },
+    {
+     "find": "chicken"
+    },
+    {
+     "find": "horse"
+    },
+    {
+     "find": "basket"
+    },
+    {
+     "find": "mushroom"
+    },
+    {
+     "find": "sheep"
+    }
+   ]
+  },
+  {
+   "env": "hokkaido",
+   "variant": "night",
+   "seed": 9112,
+   "tasks": [
+    {
+     "find": "sled"
+    },
+    {
+     "find": "fox"
+    },
+    {
+     "find": "seal"
+    },
+    {
+     "find": "mitten"
+    },
+    {
+     "find": "bear"
+    },
+    {
+     "find": "deer"
+    },
+    {
+     "find": "teddy"
+    },
+    {
+     "find": "snowman"
+    }
+   ]
+  },
+  {
+   "env": "park",
+   "variant": "day",
+   "seed": 9149,
+   "tasks": [
+    {
+     "find": "acorn"
+    },
+    {
+     "find": "leaf"
+    },
+    {
+     "find": "popcorn"
+    },
+    {
+     "find": "snail"
+    },
+    {
+     "find": "cottoncandy"
+    },
+    {
+     "find": "pinwheel"
+    },
+    {
+     "find": "basket"
+    },
+    {
+     "find": "bee"
+    }
+   ]
+  },
+  {
+   "env": "farm",
+   "variant": "morning",
+   "seed": 9186,
+   "tasks": [
+    {
+     "find": "pig"
+    },
+    {
+     "find": "ladybug"
+    },
+    {
+     "find": "watermelon"
+    },
+    {
+     "find": "carrot"
+    },
+    {
+     "find": "apple"
+    },
+    {
+     "find": "horse"
+    },
+    {
+     "find": "chicken"
+    },
+    {
+     "find": "chick"
+    }
+   ]
+  },
+  {
+   "env": "hokkaido",
+   "variant": "dusk",
+   "seed": 9223,
+   "tasks": [
+    {
+     "find": "kite"
+    },
+    {
+     "find": "corn"
+    },
+    {
+     "find": "duck"
+    },
+    {
+     "find": "rabbit"
+    },
+    {
+     "find": "owl"
+    },
+    {
+     "find": "orange"
+    },
+    {
+     "find": "crane"
+    },
+    {
+     "find": "melon"
+    }
+   ]
+  },
+  {
+   "env": "park",
+   "variant": "day",
+   "seed": 9260,
+   "tasks": [
+    {
+     "find": "turtle"
+    },
+    {
+     "find": "jumprope"
+    },
+    {
+     "find": "leaf"
+    },
+    {
+     "find": "squirrel"
+    },
+    {
+     "find": "acorn"
+    },
+    {
+     "find": "butterfly"
+    },
+    {
+     "find": "frog"
+    },
+    {
+     "find": "popcorn"
+    }
+   ]
+  },
+  {
+   "env": "restaurant",
+   "variant": "day",
+   "seed": 9297,
+   "tasks": [
+    {
+     "find": "springroll"
+    },
+    {
+     "find": "mooncake"
+    },
+    {
+     "find": "chopsticks"
+    },
+    {
+     "find": "teapot"
+    },
+    {
+     "find": "hargow"
+    },
+    {
+     "find": "spoon"
+    },
+    {
+     "find": "chili"
+    },
+    {
+     "find": "eggtart"
+    }
+   ]
+  },
+  {
+   "env": "harbour",
+   "variant": "sunset",
+   "seed": 9334,
+   "tasks": [
+    {
+     "find": "submarine"
+    },
+    {
+     "find": "shell"
+    },
+    {
+     "find": "starfish"
+    },
+    {
+     "find": "seahorse"
+    },
+    {
+     "find": "seal"
+    },
+    {
+     "find": "seagull"
+    },
+    {
+     "find": "jellyfish"
+    },
+    {
+     "find": "lifebuoy"
+    }
+   ],
+   "coin": true
+  }
+ ]
+}

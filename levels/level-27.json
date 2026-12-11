@@ -1,0 +1,418 @@
+{
+ "level": 27,
+ "chapter": 6,
+ "tray": "voice",
+ "difficulty": {
+  "scale": [
+   0.388,
+   0.364
+  ],
+  "fillers": [
+   124,
+   128
+  ],
+  "overlap": 0.3,
+  "maxOcclusion": 0.45,
+  "decoys": "similar",
+  "camouflage": true
+ },
+ "pictures": [
+  {
+   "env": "station",
+   "variant": "evening",
+   "seed": 27001,
+   "tasks": [
+    {
+     "find": "bus",
+     "count": 4
+    },
+    {
+     "find": "bao",
+     "count": 5
+    },
+    {
+     "find": "newspaper",
+     "count": 4
+    },
+    {
+     "find": "bicycle",
+     "color": "yellow"
+    },
+    {
+     "find": "suitcase",
+     "color": "blue"
+    },
+    {
+     "find": "sandwich",
+     "size": "big"
+    },
+    {
+     "find": "mailbox",
+     "relation": {
+      "type": "between",
+      "anchor": "planter",
+      "anchor2": "busstop"
+     }
+    }
+   ]
+  },
+  {
+   "env": "hokkaido",
+   "variant": "dusk",
+   "seed": 27038,
+   "tasks": [
+    {
+     "find": "sled",
+     "count": 6
+    },
+    {
+     "find": "hat",
+     "count": 4
+    },
+    {
+     "find": "teddy",
+     "count": 4
+    },
+    {
+     "find": "mitten",
+     "color": "green"
+    },
+    {
+     "find": "balloon",
+     "color": "purple"
+    },
+    {
+     "find": "dog",
+     "size": "big"
+    }
+   ]
+  },
+  {
+   "env": "beach",
+   "variant": "sunset",
+   "seed": 27075,
+   "tasks": [
+    {
+     "find": "butterfly",
+     "count": 5
+    },
+    {
+     "find": "spade",
+     "count": 5
+    },
+    {
+     "find": "watermelon",
+     "count": 5
+    },
+    {
+     "find": "icecream",
+     "color": "brown"
+    },
+    {
+     "find": "frisbee",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "env": "farm",
+   "variant": "snow",
+   "seed": 27213,
+   "tasks": [
+    {
+     "find": "pig",
+     "count": 2
+    },
+    {
+     "find": "carrot",
+     "count": 5
+    },
+    {
+     "find": "sheep",
+     "count": 5
+    },
+    {
+     "find": "pinwheel",
+     "color": "blue"
+    },
+    {
+     "find": "mushroom",
+     "color": "yellow"
+    },
+    {
+     "find": "chick",
+     "size": "small"
+    },
+    {
+     "find": "egg",
+     "relation": {
+      "type": "behind",
+      "anchor": "bales"
+     }
+    },
+    {
+     "find": "pumpkin",
+     "relation": {
+      "type": "between",
+      "anchor": "barn",
+      "anchor2": "tractor"
+     }
+    }
+   ]
+  },
+  {
+   "env": "park",
+   "variant": "snow",
+   "seed": 27149,
+   "tasks": [
+    {
+     "find": "bubbletea",
+     "count": 4
+    },
+    {
+     "find": "popcorn",
+     "count": 2
+    },
+    {
+     "find": "jumprope",
+     "count": 2
+    },
+    {
+     "find": "skateboard",
+     "color": "blue"
+    },
+    {
+     "find": "leaf",
+     "color": "red"
+    },
+    {
+     "find": "acorn",
+     "size": "small"
+    },
+    {
+     "find": "blocks",
+     "relation": {
+      "type": "under",
+      "anchor": "swings"
+     }
+    },
+    {
+     "find": "backpack",
+     "count": 2,
+     "relation": {
+      "type": "on",
+      "anchor": "bench"
+     }
+    },
+    {
+     "find": "sandcastle",
+     "relation": {
+      "type": "between",
+      "anchor": "bench",
+      "anchor2": "sandbox"
+     }
+    },
+    {
+     "find": "cone",
+     "relation": {
+      "type": "behind",
+      "anchor": "bush"
+     }
+    },
+    {
+     "find": "cottoncandy"
+    }
+   ]
+  },
+  {
+   "env": "hokkaido",
+   "variant": "dusk",
+   "seed": 27186,
+   "tasks": [
+    {
+     "find": "fox",
+     "count": 4
+    },
+    {
+     "find": "melon",
+     "count": 6
+    },
+    {
+     "find": "crane",
+     "count": 5
+    },
+    {
+     "find": "beanie",
+     "color": "red"
+    },
+    {
+     "find": "boot",
+     "color": "yellow"
+    }
+   ]
+  },
+  {
+   "env": "farm",
+   "variant": "snow",
+   "seed": 27324,
+   "tasks": [
+    {
+     "find": "strawberry",
+     "count": 6
+    },
+    {
+     "find": "horse",
+     "count": 5
+    },
+    {
+     "find": "basket",
+     "count": 4
+    },
+    {
+     "find": "bicycle",
+     "color": "yellow"
+    },
+    {
+     "find": "wateringcan",
+     "color": "green"
+    }
+   ]
+  },
+  {
+   "env": "restaurant",
+   "variant": "evening",
+   "seed": 27260,
+   "tasks": [
+    {
+     "find": "mooncake",
+     "count": 5
+    },
+    {
+     "find": "spoon",
+     "count": 3
+    },
+    {
+     "find": "siumai",
+     "count": 5
+    },
+    {
+     "find": "teapot",
+     "color": "white"
+    },
+    {
+     "find": "cup",
+     "color": "yellow"
+    },
+    {
+     "find": "chili",
+     "size": "small"
+    },
+    {
+     "find": "snail",
+     "relation": {
+      "type": "under",
+      "anchor": "table2"
+     }
+    }
+   ]
+  },
+  {
+   "env": "park",
+   "variant": "snow",
+   "seed": 27297,
+   "tasks": [
+    {
+     "find": "skateboard",
+     "count": 2
+    },
+    {
+     "find": "bee",
+     "count": 2
+    },
+    {
+     "find": "acorn",
+     "count": 4
+    },
+    {
+     "find": "blocks",
+     "color": "blue"
+    },
+    {
+     "find": "leaf",
+     "color": "yellow"
+    },
+    {
+     "find": "chick",
+     "size": "small"
+    },
+    {
+     "find": "pigeon",
+     "relation": {
+      "type": "under",
+      "anchor": "swings"
+     }
+    },
+    {
+     "find": "squirrel",
+     "relation": {
+      "type": "between",
+      "anchor": "bench",
+      "anchor2": "sandbox"
+     }
+    },
+    {
+     "find": "ladybug",
+     "relation": {
+      "type": "behind",
+      "anchor": "bush"
+     }
+    },
+    {
+     "find": "jumprope",
+     "relation": {
+      "type": "on",
+      "anchor": "bench"
+     }
+    },
+    {
+     "find": "popcorn"
+    },
+    {
+     "find": "sandwich"
+    }
+   ]
+  },
+  {
+   "env": "station",
+   "variant": "evening",
+   "seed": 27334,
+   "tasks": [
+    {
+     "find": "scooter",
+     "count": 5
+    },
+    {
+     "find": "toytrain",
+     "count": 6
+    },
+    {
+     "find": "clock",
+     "count": 3
+    },
+    {
+     "find": "glasses",
+     "color": "red"
+    },
+    {
+     "find": "bus",
+     "color": "yellow"
+    },
+    {
+     "find": "key",
+     "size": "big"
+    }
+   ],
+   "coin": true
+  }
+ ]
+}

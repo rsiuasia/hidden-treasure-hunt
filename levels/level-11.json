@@ -1,0 +1,228 @@
+{
+ "level": 11,
+ "chapter": 3,
+ "tray": "count",
+ "difficulty": {
+  "scale": [
+   0.7,
+   0.658
+  ],
+  "fillers": [
+   64,
+   67
+  ],
+  "overlap": 0.3,
+  "maxOcclusion": 0.25,
+  "decoys": "some",
+  "camouflage": false
+ },
+ "pictures": [
+  {
+   "env": "restaurant",
+   "variant": "evening",
+   "seed": 11001,
+   "tasks": [
+    {
+     "find": "ramen",
+     "count": 5
+    },
+    {
+     "find": "siumai"
+    },
+    {
+     "find": "steamer"
+    },
+    {
+     "find": "mooncake"
+    }
+   ]
+  },
+  {
+   "env": "farm",
+   "variant": "sunset",
+   "seed": 11038,
+   "tasks": [
+    {
+     "find": "bee",
+     "count": 2
+    },
+    {
+     "find": "wateringcan",
+     "count": 2
+    },
+    {
+     "find": "pig",
+     "count": 2
+    },
+    {
+     "find": "carrot",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "env": "beach",
+   "variant": "sunset",
+   "seed": 11075,
+   "tasks": [
+    {
+     "find": "umbrella",
+     "count": 4
+    },
+    {
+     "find": "octopus",
+     "count": 3
+    },
+    {
+     "find": "sunglasses"
+    }
+   ]
+  },
+  {
+   "env": "hokkaido",
+   "variant": "dusk",
+   "seed": 11213,
+   "tasks": [
+    {
+     "find": "deer",
+     "count": 3
+    },
+    {
+     "find": "crane",
+     "count": 2
+    },
+    {
+     "find": "beanie"
+    },
+    {
+     "find": "sled"
+    },
+    {
+     "find": "bear"
+    }
+   ]
+  },
+  {
+   "env": "hokkaido",
+   "variant": "dusk",
+   "seed": 11149,
+   "tasks": [
+    {
+     "find": "mitten",
+     "count": 5
+    },
+    {
+     "find": "apple"
+    },
+    {
+     "find": "seal"
+    },
+    {
+     "find": "crab"
+    }
+   ]
+  },
+  {
+   "env": "nightmarket",
+   "variant": "evening",
+   "seed": 11186,
+   "tasks": [
+    {
+     "find": "shavedice",
+     "count": 3
+    },
+    {
+     "find": "sausage",
+     "count": 3
+    },
+    {
+     "find": "skewer",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "env": "harbour",
+   "variant": "sunset",
+   "seed": 11223,
+   "tasks": [
+    {
+     "find": "submarine",
+     "count": 2
+    },
+    {
+     "find": "pufferfish",
+     "count": 4
+    },
+    {
+     "find": "dolphin"
+    },
+    {
+     "find": "turtle"
+    }
+   ]
+  },
+  {
+   "env": "hokkaido",
+   "variant": "day",
+   "seed": 11260,
+   "tasks": [
+    {
+     "find": "duck",
+     "count": 3
+    },
+    {
+     "find": "umbrella",
+     "count": 3
+    },
+    {
+     "find": "cat"
+    },
+    {
+     "find": "snowman"
+    }
+   ]
+  },
+  {
+   "env": "park",
+   "variant": "snow",
+   "seed": 11297,
+   "tasks": [
+    {
+     "find": "sandcastle",
+     "count": 5
+    },
+    {
+     "find": "cone"
+    },
+    {
+     "find": "backpack"
+    },
+    {
+     "find": "cottoncandy"
+    }
+   ]
+  },
+  {
+   "env": "forest",
+   "variant": "day",
+   "seed": 11334,
+   "tasks": [
+    {
+     "find": "pinecone",
+     "count": 5
+    },
+    {
+     "find": "beetle"
+    },
+    {
+     "find": "mushroom"
+    },
+    {
+     "find": "squirrel"
+    }
+   ],
+   "coin": true
+  }
+ ]
+}

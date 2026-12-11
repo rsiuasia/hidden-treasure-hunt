@@ -1,0 +1,234 @@
+{
+ "level": 13,
+ "chapter": 3,
+ "tray": "count",
+ "difficulty": {
+  "scale": [
+   0.65,
+   0.611
+  ],
+  "fillers": [
+   71,
+   75
+  ],
+  "overlap": 0.3,
+  "maxOcclusion": 0.25,
+  "decoys": "some",
+  "camouflage": false
+ },
+ "pictures": [
+  {
+   "env": "hokkaido",
+   "variant": "dusk",
+   "seed": 13001,
+   "tasks": [
+    {
+     "find": "hat",
+     "count": 2
+    },
+    {
+     "find": "bucket",
+     "count": 3
+    },
+    {
+     "find": "banana",
+     "count": 4
+    }
+   ]
+  },
+  {
+   "env": "park",
+   "variant": "day",
+   "seed": 13038,
+   "tasks": [
+    {
+     "find": "newspaper",
+     "count": 3
+    },
+    {
+     "find": "kite",
+     "count": 2
+    },
+    {
+     "find": "squirrel",
+     "count": 2
+    },
+    {
+     "find": "frog",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "env": "restaurant",
+   "variant": "evening",
+   "seed": 13075,
+   "tasks": [
+    {
+     "find": "chopsticks",
+     "count": 2
+    },
+    {
+     "find": "teapot",
+     "count": 4
+    },
+    {
+     "find": "teacup"
+    },
+    {
+     "find": "siumai"
+    },
+    {
+     "find": "ramen"
+    }
+   ]
+  },
+  {
+   "env": "station",
+   "variant": "day",
+   "seed": 13112,
+   "tasks": [
+    {
+     "find": "skateboard",
+     "count": 4
+    },
+    {
+     "find": "toytrain",
+     "count": 2
+    },
+    {
+     "find": "boot"
+    },
+    {
+     "find": "bao"
+    },
+    {
+     "find": "scooter"
+    }
+   ]
+  },
+  {
+   "env": "station",
+   "variant": "evening",
+   "seed": 13149,
+   "tasks": [
+    {
+     "find": "dog",
+     "count": 5
+    },
+    {
+     "find": "glasses",
+     "count": 2
+    },
+    {
+     "find": "clock"
+    },
+    {
+     "find": "key"
+    }
+   ]
+  },
+  {
+   "env": "nightmarket",
+   "variant": "evening",
+   "seed": 13186,
+   "tasks": [
+    {
+     "find": "robot",
+     "count": 3
+    },
+    {
+     "find": "skewer",
+     "count": 2
+    },
+    {
+     "find": "sausage",
+     "count": 2
+    },
+    {
+     "find": "pineapple",
+     "count": 2
+    }
+   ]
+  },
+  {
+   "env": "harbour",
+   "variant": "sunset",
+   "seed": 13223,
+   "tasks": [
+    {
+     "find": "seagull",
+     "count": 5
+    },
+    {
+     "find": "whale",
+     "count": 2
+    },
+    {
+     "find": "submarine"
+    },
+    {
+     "find": "seahorse"
+    }
+   ]
+  },
+  {
+   "env": "hokkaido",
+   "variant": "dusk",
+   "seed": 13361,
+   "tasks": [
+    {
+     "find": "teddy",
+     "count": 5
+    },
+    {
+     "find": "orange",
+     "count": 4
+    }
+   ]
+  },
+  {
+   "env": "nightmarket",
+   "variant": "night",
+   "seed": 13297,
+   "tasks": [
+    {
+     "find": "eggtart",
+     "count": 2
+    },
+    {
+     "find": "chopsticks",
+     "count": 5
+    },
+    {
+     "find": "balloon"
+    },
+    {
+     "find": "skewer"
+    }
+   ]
+  },
+  {
+   "env": "harbour",
+   "variant": "sunset",
+   "seed": 13334,
+   "tasks": [
+    {
+     "find": "bird",
+     "count": 4
+    },
+    {
+     "find": "starfish",
+     "count": 3
+    },
+    {
+     "find": "shell"
+    },
+    {
+     "find": "turtle"
+    }
+   ],
+   "coin": true
+  }
+ ]
+}
