@@ -1,0 +1,1937 @@
+{
+ "id": "station",
+ "names": {
+  "en": "Station & Town",
+  "zh": "車站和小鎮",
+  "ja": "えきと まち"
+ },
+ "variants": [
+  "day",
+  "rain",
+  "evening"
+ ],
+ "size": [
+  2732,
+  2048
+ ],
+ "mood": "#E8DCC8",
+ "front": {
+  "depth": 4,
+  "shapes": [
+   [
+    [
+     0.3807,
+     0.8643
+    ],
+    [
+     0.5344,
+     0.8643
+    ],
+    [
+     0.5307,
+     0.9595
+    ],
+    [
+     0.3843,
+     0.9595
+    ]
+   ]
+  ]
+ },
+ "slots": [
+  {
+   "id": "s1",
+   "x": 0.1096,
+   "y": 0.1035,
+   "scale": 0.72,
+   "depth": 1,
+   "surface": "sky",
+   "region": "sky",
+   "area": "in the sky",
+   "relations": [
+    {
+     "type": "in",
+     "anchor": "sky"
+    }
+   ],
+   "accepts": [
+    "sky"
+   ]
+  },
+  {
+   "id": "s2",
+   "x": 0.5319,
+   "y": 0.0509,
+   "scale": 0.72,
+   "depth": 1,
+   "surface": "sky",
+   "region": "sky",
+   "area": "in the sky",
+   "relations": [
+    {
+     "type": "in",
+     "anchor": "sky"
+    }
+   ],
+   "accepts": [
+    "sky"
+   ]
+  },
+  {
+   "id": "s3",
+   "x": 0.8423,
+   "y": 0.0689,
+   "scale": 0.72,
+   "depth": 1,
+   "surface": "sky",
+   "region": "sky",
+   "area": "in the sky",
+   "relations": [
+    {
+     "type": "in",
+     "anchor": "sky"
+    }
+   ],
+   "accepts": [
+    "sky"
+   ]
+  },
+  {
+   "id": "s4",
+   "x": 0.4443,
+   "y": 0.0934,
+   "scale": 0.72,
+   "depth": 1,
+   "surface": "sky",
+   "region": "sky",
+   "area": "in the sky",
+   "relations": [
+    {
+     "type": "in",
+     "anchor": "sky"
+    }
+   ],
+   "accepts": [
+    "sky"
+   ]
+  },
+  {
+   "id": "s5",
+   "x": 0.2358,
+   "y": 0.0784,
+   "scale": 0.72,
+   "depth": 1,
+   "surface": "sky",
+   "region": "sky",
+   "area": "in the sky",
+   "relations": [
+    {
+     "type": "in",
+     "anchor": "sky"
+    }
+   ],
+   "accepts": [
+    "sky"
+   ]
+  },
+  {
+   "id": "s6",
+   "x": 0.3671,
+   "y": 0.162,
+   "scale": 0.6,
+   "depth": 1,
+   "surface": "roof",
+   "region": "roof",
+   "area": "on the station roof",
+   "relations": [
+    {
+     "type": "on",
+     "anchor": "station"
+    }
+   ],
+   "accepts": [
+    "roof"
+   ]
+  },
+  {
+   "id": "s7",
+   "x": 0.1204,
+   "y": 0.1605,
+   "scale": 0.6,
+   "depth": 1,
+   "surface": "roof",
+   "region": "roof",
+   "area": "on the station roof",
+   "relations": [
+    {
+     "type": "on",
+     "anchor": "station"
+    }
+   ],
+   "accepts": [
+    "roof"
+   ]
+  },
+  {
+   "id": "s8",
+   "x": 0.2953,
+   "y": 0.1602,
+   "scale": 0.6,
+   "depth": 1,
+   "surface": "roof",
+   "region": "roof",
+   "area": "on the station roof",
+   "relations": [
+    {
+     "type": "on",
+     "anchor": "station"
+    }
+   ],
+   "accepts": [
+    "roof"
+   ]
+  },
+  {
+   "id": "s9",
+   "x": 0.1748,
+   "y": 0.1609,
+   "scale": 0.6,
+   "depth": 1,
+   "surface": "roof",
+   "region": "roof",
+   "area": "on the station roof",
+   "relations": [
+    {
+     "type": "on",
+     "anchor": "station"
+    }
+   ],
+   "accepts": [
+    "roof"
+   ]
+  },
+  {
+   "id": "s10",
+   "x": 0.2457,
+   "y": 0.5128,
+   "scale": 0.75,
+   "depth": 2,
+   "surface": "ground",
+   "region": "platform",
+   "area": "on the platform",
+   "relations": [
+    {
+     "type": "on",
+     "anchor": "platform"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s11",
+   "x": 0.1532,
+   "y": 0.5116,
+   "scale": 0.75,
+   "depth": 2,
+   "surface": "ground",
+   "region": "platform",
+   "area": "on the platform",
+   "relations": [
+    {
+     "type": "on",
+     "anchor": "platform"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s12",
+   "x": 0.0555,
+   "y": 0.5144,
+   "scale": 0.76,
+   "depth": 2,
+   "surface": "ground",
+   "region": "platform",
+   "area": "on the platform",
+   "relations": [
+    {
+     "type": "on",
+     "anchor": "platform"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s13",
+   "x": 0.4495,
+   "y": 0.5083,
+   "scale": 0.74,
+   "depth": 2,
+   "surface": "ground",
+   "region": "platform",
+   "area": "on the platform",
+   "relations": [
+    {
+     "type": "on",
+     "anchor": "platform"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s14",
+   "x": 0.3049,
+   "y": 0.5102,
+   "scale": 0.75,
+   "depth": 2,
+   "surface": "ground",
+   "region": "platform",
+   "area": "on the platform",
+   "relations": [
+    {
+     "type": "on",
+     "anchor": "platform"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s15",
+   "x": 0.3723,
+   "y": 0.511,
+   "scale": 0.75,
+   "depth": 2,
+   "surface": "ground",
+   "region": "platform",
+   "area": "on the platform",
+   "relations": [
+    {
+     "type": "on",
+     "anchor": "platform"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s16",
+   "x": 0.2373,
+   "y": 0.4585,
+   "scale": 0.66,
+   "depth": 2,
+   "surface": "bench",
+   "region": "bench",
+   "area": "on the bench",
+   "relations": [
+    {
+     "type": "on",
+     "anchor": "bench"
+    }
+   ],
+   "accepts": [
+    "bench"
+   ]
+  },
+  {
+   "id": "s17",
+   "x": 0.2785,
+   "y": 0.4575,
+   "scale": 0.66,
+   "depth": 2,
+   "surface": "bench",
+   "region": "bench",
+   "area": "on the bench",
+   "relations": [
+    {
+     "type": "on",
+     "anchor": "bench"
+    }
+   ],
+   "accepts": [
+    "bench"
+   ]
+  },
+  {
+   "id": "s18",
+   "x": 0.1968,
+   "y": 0.4589,
+   "scale": 0.66,
+   "depth": 2,
+   "surface": "bench",
+   "region": "bench",
+   "area": "on the bench",
+   "relations": [
+    {
+     "type": "on",
+     "anchor": "bench"
+    }
+   ],
+   "accepts": [
+    "bench"
+   ]
+  },
+  {
+   "id": "s19",
+   "x": 0.7068,
+   "y": 0.3437,
+   "scale": 0.6,
+   "depth": 1,
+   "surface": "sill",
+   "region": "shops",
+   "area": "in the shop windows",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "shops"
+    }
+   ],
+   "accepts": [
+    "sill"
+   ]
+  },
+  {
+   "id": "s20",
+   "x": 0.84,
+   "y": 0.3424,
+   "scale": 0.6,
+   "depth": 1,
+   "surface": "sill",
+   "region": "shops",
+   "area": "in the shop windows",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "shops"
+    }
+   ],
+   "accepts": [
+    "sill"
+   ]
+  },
+  {
+   "id": "s21",
+   "x": 0.5922,
+   "y": 0.3426,
+   "scale": 0.6,
+   "depth": 1,
+   "surface": "sill",
+   "region": "shops",
+   "area": "in the shop windows",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "shops"
+    }
+   ],
+   "accepts": [
+    "sill"
+   ]
+  },
+  {
+   "id": "s22",
+   "x": 0.9644,
+   "y": 0.3427,
+   "scale": 0.6,
+   "depth": 1,
+   "surface": "sill",
+   "region": "shops",
+   "area": "in the shop windows",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "shops"
+    }
+   ],
+   "accepts": [
+    "sill"
+   ]
+  },
+  {
+   "id": "s23",
+   "x": 0.5151,
+   "y": 0.3432,
+   "scale": 0.6,
+   "depth": 1,
+   "surface": "sill",
+   "region": "shops",
+   "area": "in the shop windows",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "shops"
+    }
+   ],
+   "accepts": [
+    "sill"
+   ]
+  },
+  {
+   "id": "s24",
+   "x": 0.7583,
+   "y": 0.3437,
+   "scale": 0.6,
+   "depth": 1,
+   "surface": "sill",
+   "region": "shops",
+   "area": "in the shop windows",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "shops"
+    }
+   ],
+   "accepts": [
+    "sill"
+   ]
+  },
+  {
+   "id": "s25",
+   "x": 0.5052,
+   "y": 0.641,
+   "scale": 0.82,
+   "depth": 3,
+   "surface": "ground",
+   "region": "road1",
+   "area": "on the road",
+   "relations": [
+    {
+     "type": "on",
+     "anchor": "road"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s26",
+   "x": 0.1063,
+   "y": 0.6221,
+   "scale": 0.81,
+   "depth": 3,
+   "surface": "ground",
+   "region": "road1",
+   "area": "on the road",
+   "relations": [
+    {
+     "type": "on",
+     "anchor": "road"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s27",
+   "x": 0.3828,
+   "y": 0.6647,
+   "scale": 0.84,
+   "depth": 3,
+   "surface": "ground",
+   "region": "road1",
+   "area": "on the road",
+   "relations": [
+    {
+     "type": "on",
+     "anchor": "road"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s28",
+   "x": 0.2501,
+   "y": 0.6205,
+   "scale": 0.8,
+   "depth": 3,
+   "surface": "ground",
+   "region": "road1",
+   "area": "on the road",
+   "relations": [
+    {
+     "type": "on",
+     "anchor": "road"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s29",
+   "x": 0.6165,
+   "y": 0.668,
+   "scale": 0.84,
+   "depth": 3,
+   "surface": "ground",
+   "region": "crosswalk",
+   "area": "on the crosswalk",
+   "relations": [
+    {
+     "type": "on",
+     "anchor": "crosswalk"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s30",
+   "x": 0.5943,
+   "y": 0.6315,
+   "scale": 0.81,
+   "depth": 3,
+   "surface": "ground",
+   "region": "crosswalk",
+   "area": "on the crosswalk",
+   "relations": [
+    {
+     "type": "on",
+     "anchor": "crosswalk"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s31",
+   "x": 0.6812,
+   "y": 0.6737,
+   "scale": 0.84,
+   "depth": 3,
+   "surface": "ground",
+   "region": "crosswalk",
+   "area": "on the crosswalk",
+   "relations": [
+    {
+     "type": "on",
+     "anchor": "crosswalk"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s32",
+   "x": 0.8566,
+   "y": 0.6531,
+   "scale": 0.83,
+   "depth": 3,
+   "surface": "ground",
+   "region": "road2",
+   "area": "on the road",
+   "relations": [
+    {
+     "type": "on",
+     "anchor": "road"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s33",
+   "x": 0.9464,
+   "y": 0.6481,
+   "scale": 0.82,
+   "depth": 3,
+   "surface": "ground",
+   "region": "road2",
+   "area": "on the road",
+   "relations": [
+    {
+     "type": "on",
+     "anchor": "road"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s34",
+   "x": 0.7505,
+   "y": 0.6794,
+   "scale": 0.85,
+   "depth": 3,
+   "surface": "ground",
+   "region": "road2",
+   "area": "on the road",
+   "relations": [
+    {
+     "type": "on",
+     "anchor": "road"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s35",
+   "x": 0.9416,
+   "y": 0.7624,
+   "scale": 0.8,
+   "depth": 3,
+   "surface": "bench",
+   "region": "busstop",
+   "area": "at the bus stop",
+   "relations": [
+    {
+     "type": "on",
+     "anchor": "busstop"
+    }
+   ],
+   "accepts": [
+    "bench"
+   ]
+  },
+  {
+   "id": "s36",
+   "x": 0.9011,
+   "y": 0.7622,
+   "scale": 0.8,
+   "depth": 3,
+   "surface": "bench",
+   "region": "busstop",
+   "area": "at the bus stop",
+   "relations": [
+    {
+     "type": "on",
+     "anchor": "busstop"
+    }
+   ],
+   "accepts": [
+    "bench"
+   ]
+  },
+  {
+   "id": "s37",
+   "x": 0.8604,
+   "y": 0.7608,
+   "scale": 0.8,
+   "depth": 3,
+   "surface": "bench",
+   "region": "busstop",
+   "area": "at the bus stop",
+   "relations": [
+    {
+     "type": "on",
+     "anchor": "busstop"
+    }
+   ],
+   "accepts": [
+    "bench"
+   ]
+  },
+  {
+   "id": "s38",
+   "x": 0.3424,
+   "y": 0.7535,
+   "scale": 0.9,
+   "depth": 4,
+   "surface": "ground",
+   "region": "plaza-left",
+   "area": "by the platform",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "platform"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s39",
+   "x": 0.3513,
+   "y": 0.8082,
+   "scale": 0.93,
+   "depth": 4,
+   "surface": "ground",
+   "region": "plaza-left",
+   "area": "by the platform",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "platform"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s40",
+   "x": 0.2614,
+   "y": 0.764,
+   "scale": 0.9,
+   "depth": 4,
+   "surface": "ground",
+   "region": "plaza-left",
+   "area": "by the platform",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "platform"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s41",
+   "x": 0.1052,
+   "y": 0.8241,
+   "scale": 0.95,
+   "depth": 4,
+   "surface": "ground",
+   "region": "plaza-left",
+   "area": "by the platform",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "platform"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s42",
+   "x": 0.157,
+   "y": 0.7845,
+   "scale": 0.92,
+   "depth": 4,
+   "surface": "ground",
+   "region": "plaza-left",
+   "area": "by the platform",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "platform"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s43",
+   "x": 0.2039,
+   "y": 0.7482,
+   "scale": 0.89,
+   "depth": 4,
+   "surface": "ground",
+   "region": "plaza-left",
+   "area": "by the platform",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "platform"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s44",
+   "x": 0.7199,
+   "y": 0.7766,
+   "scale": 0.91,
+   "depth": 4,
+   "surface": "ground",
+   "region": "plaza-right",
+   "area": "by the crosswalk",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "crosswalk"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s45",
+   "x": 0.7689,
+   "y": 0.7382,
+   "scale": 0.88,
+   "depth": 4,
+   "surface": "ground",
+   "region": "plaza-right",
+   "area": "by the crosswalk",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "crosswalk"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s46",
+   "x": 0.6568,
+   "y": 0.7949,
+   "scale": 0.92,
+   "depth": 4,
+   "surface": "ground",
+   "region": "plaza-right",
+   "area": "by the crosswalk",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "crosswalk"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s47",
+   "x": 0.6212,
+   "y": 0.8562,
+   "scale": 0.95,
+   "depth": 4,
+   "surface": "ground",
+   "region": "between",
+   "area": "between the flower box and the bus stop",
+   "relations": [
+    {
+     "type": "between",
+     "anchor": "planter",
+     "anchor2": "busstop"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s48",
+   "x": 0.6968,
+   "y": 0.8522,
+   "scale": 0.95,
+   "depth": 4,
+   "surface": "ground",
+   "region": "between",
+   "area": "between the flower box and the bus stop",
+   "relations": [
+    {
+     "type": "between",
+     "anchor": "planter",
+     "anchor2": "busstop"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s49",
+   "x": 0.3497,
+   "y": 0.9501,
+   "scale": 1.03,
+   "depth": 5,
+   "surface": "ground",
+   "region": "front-left",
+   "area": "at the front",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "planter"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s50",
+   "x": 0.2658,
+   "y": 0.9299,
+   "scale": 1.01,
+   "depth": 5,
+   "surface": "ground",
+   "region": "front-left",
+   "area": "at the front",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "planter"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s51",
+   "x": 0.0545,
+   "y": 0.9269,
+   "scale": 1.01,
+   "depth": 5,
+   "surface": "ground",
+   "region": "front-left",
+   "area": "at the front",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "planter"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s52",
+   "x": 0.1811,
+   "y": 0.9629,
+   "scale": 1.04,
+   "depth": 5,
+   "surface": "ground",
+   "region": "front-left",
+   "area": "at the front",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "planter"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s53",
+   "x": 0.1139,
+   "y": 0.9718,
+   "scale": 1.04,
+   "depth": 5,
+   "surface": "ground",
+   "region": "front-left",
+   "area": "at the front",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "planter"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s54",
+   "x": 0.6301,
+   "y": 0.9403,
+   "scale": 1.02,
+   "depth": 5,
+   "surface": "ground",
+   "region": "front-right",
+   "area": "at the front",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "busstop"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s55",
+   "x": 0.7161,
+   "y": 0.9314,
+   "scale": 1.01,
+   "depth": 5,
+   "surface": "ground",
+   "region": "front-right",
+   "area": "at the front",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "busstop"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s56",
+   "x": 0.8203,
+   "y": 0.9786,
+   "scale": 1.05,
+   "depth": 5,
+   "surface": "ground",
+   "region": "front-right",
+   "area": "at the front",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "busstop"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s57",
+   "x": 0.8562,
+   "y": 0.9268,
+   "scale": 1.01,
+   "depth": 5,
+   "surface": "ground",
+   "region": "front-right",
+   "area": "at the front",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "busstop"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s58",
+   "x": 0.9213,
+   "y": 0.9758,
+   "scale": 1.05,
+   "depth": 5,
+   "surface": "ground",
+   "region": "front-right",
+   "area": "at the front",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "busstop"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s59",
+   "x": 0.9575,
+   "y": 0.9266,
+   "scale": 1.01,
+   "depth": 5,
+   "surface": "ground",
+   "region": "front-right",
+   "area": "at the front",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "busstop"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s60",
+   "x": 0.4392,
+   "y": 0.8525,
+   "scale": 0.95,
+   "depth": 4,
+   "surface": "ground",
+   "region": "behind-planter",
+   "area": "behind the flower box",
+   "relations": [
+    {
+     "type": "behind",
+     "anchor": "planter"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s61",
+   "x": 0.4395,
+   "y": 0.8818,
+   "scale": 0.95,
+   "depth": 4,
+   "surface": "ground",
+   "region": "behind-planter",
+   "area": "behind the flower box",
+   "relations": [
+    {
+     "type": "behind",
+     "anchor": "planter"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s62",
+   "x": 0.451,
+   "y": 0.8716,
+   "scale": 0.95,
+   "depth": 4,
+   "surface": "ground",
+   "region": "behind-planter",
+   "area": "behind the flower box",
+   "relations": [
+    {
+     "type": "behind",
+     "anchor": "planter"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s63",
+   "x": 0.4423,
+   "y": 0.8366,
+   "scale": 0.95,
+   "depth": 4,
+   "surface": "ground",
+   "region": "behind-planter",
+   "area": "behind the flower box",
+   "relations": [
+    {
+     "type": "behind",
+     "anchor": "planter"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s64",
+   "x": 0.4242,
+   "y": 0.8667,
+   "scale": 0.95,
+   "depth": 4,
+   "surface": "ground",
+   "region": "behind-planter",
+   "area": "behind the flower box",
+   "relations": [
+    {
+     "type": "behind",
+     "anchor": "planter"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s65",
+   "x": 0.4106,
+   "y": 0.8892,
+   "scale": 0.95,
+   "depth": 4,
+   "surface": "ground",
+   "region": "behind-planter",
+   "area": "behind the flower box",
+   "relations": [
+    {
+     "type": "behind",
+     "anchor": "planter"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s66",
+   "x": 0.4194,
+   "y": 0.8329,
+   "scale": 0.95,
+   "depth": 4,
+   "surface": "ground",
+   "region": "behind-planter",
+   "area": "behind the flower box",
+   "relations": [
+    {
+     "type": "behind",
+     "anchor": "planter"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s67",
+   "x": 0.4894,
+   "y": 0.8568,
+   "scale": 0.95,
+   "depth": 4,
+   "surface": "ground",
+   "region": "behind-planter",
+   "area": "behind the flower box",
+   "relations": [
+    {
+     "type": "behind",
+     "anchor": "planter"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s68",
+   "x": 0.4745,
+   "y": 0.8517,
+   "scale": 0.95,
+   "depth": 4,
+   "surface": "ground",
+   "region": "behind-planter",
+   "area": "behind the flower box",
+   "relations": [
+    {
+     "type": "behind",
+     "anchor": "planter"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s69",
+   "x": 0.4733,
+   "y": 0.8932,
+   "scale": 0.95,
+   "depth": 4,
+   "surface": "ground",
+   "region": "behind-planter",
+   "area": "behind the flower box",
+   "relations": [
+    {
+     "type": "behind",
+     "anchor": "planter"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  }
+ ],
+ "zones": [
+  {
+   "id": "sky",
+   "surface": "sky",
+   "depth": 1,
+   "scale": [
+    0.72,
+    0.72
+   ],
+   "area": "in the sky",
+   "relations": [
+    {
+     "type": "in",
+     "anchor": "sky"
+    }
+   ],
+   "poly": [
+    [
+     0.0732,
+     0.0439
+    ],
+    [
+     0.9517,
+     0.0439
+    ],
+    [
+     0.9517,
+     0.1123
+    ],
+    [
+     0.0732,
+     0.1123
+    ]
+   ]
+  },
+  {
+   "id": "roof",
+   "surface": "roof",
+   "depth": 1,
+   "scale": [
+    0.6,
+    0.6
+   ],
+   "area": "on the station roof",
+   "relations": [
+    {
+     "type": "on",
+     "anchor": "station"
+    }
+   ],
+   "poly": [
+    [
+     0.0366,
+     0.1602
+    ],
+    [
+     0.4575,
+     0.1602
+    ],
+    [
+     0.4575,
+     0.1621
+    ],
+    [
+     0.0366,
+     0.1621
+    ]
+   ]
+  },
+  {
+   "id": "platform",
+   "surface": "ground",
+   "depth": 2,
+   "scale": [
+    0.74,
+    0.76
+   ],
+   "area": "on the platform",
+   "relations": [
+    {
+     "type": "on",
+     "anchor": "platform"
+    }
+   ],
+   "poly": [
+    [
+     0.0293,
+     0.5078
+    ],
+    [
+     0.4575,
+     0.5078
+    ],
+    [
+     0.4575,
+     0.5166
+    ],
+    [
+     0.0293,
+     0.5166
+    ]
+   ]
+  },
+  {
+   "id": "bench",
+   "surface": "bench",
+   "depth": 2,
+   "scale": [
+    0.66,
+    0.66
+   ],
+   "area": "on the bench",
+   "relations": [
+    {
+     "type": "on",
+     "anchor": "bench"
+    }
+   ],
+   "poly": [
+    [
+     0.194,
+     0.457
+    ],
+    [
+     0.2855,
+     0.457
+    ],
+    [
+     0.2855,
+     0.459
+    ],
+    [
+     0.194,
+     0.459
+    ]
+   ]
+  },
+  {
+   "id": "shops",
+   "surface": "sill",
+   "depth": 1,
+   "scale": [
+    0.6,
+    0.6
+   ],
+   "area": "in the shop windows",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "shops"
+    }
+   ],
+   "poly": [
+    [
+     0.5051,
+     0.3418
+    ],
+    [
+     0.981,
+     0.3418
+    ],
+    [
+     0.981,
+     0.3438
+    ],
+    [
+     0.5051,
+     0.3438
+    ]
+   ]
+  },
+  {
+   "id": "road1",
+   "surface": "ground",
+   "depth": 3,
+   "scale": [
+    0.8,
+    0.85
+   ],
+   "area": "on the road",
+   "relations": [
+    {
+     "type": "on",
+     "anchor": "road"
+    }
+   ],
+   "poly": [
+    [
+     0.0439,
+     0.6152
+    ],
+    [
+     0.5344,
+     0.6152
+    ],
+    [
+     0.5344,
+     0.6836
+    ],
+    [
+     0.0439,
+     0.6836
+    ]
+   ]
+  },
+  {
+   "id": "crosswalk",
+   "surface": "ground",
+   "depth": 3,
+   "scale": [
+    0.8,
+    0.85
+   ],
+   "area": "on the crosswalk",
+   "relations": [
+    {
+     "type": "on",
+     "anchor": "crosswalk"
+    }
+   ],
+   "poly": [
+    [
+     0.56,
+     0.6152
+    ],
+    [
+     0.6881,
+     0.6152
+    ],
+    [
+     0.6881,
+     0.6836
+    ],
+    [
+     0.56,
+     0.6836
+    ]
+   ]
+  },
+  {
+   "id": "road2",
+   "surface": "ground",
+   "depth": 3,
+   "scale": [
+    0.8,
+    0.85
+   ],
+   "area": "on the road",
+   "relations": [
+    {
+     "type": "on",
+     "anchor": "road"
+    }
+   ],
+   "poly": [
+    [
+     0.7101,
+     0.6152
+    ],
+    [
+     0.97,
+     0.6152
+    ],
+    [
+     0.97,
+     0.6836
+    ],
+    [
+     0.7101,
+     0.6836
+    ]
+   ]
+  },
+  {
+   "id": "busstop",
+   "surface": "bench",
+   "depth": 3,
+   "scale": [
+    0.8,
+    0.8
+   ],
+   "area": "at the bus stop",
+   "relations": [
+    {
+     "type": "on",
+     "anchor": "busstop"
+    }
+   ],
+   "poly": [
+    [
+     0.8492,
+     0.7607
+    ],
+    [
+     0.9517,
+     0.7607
+    ],
+    [
+     0.9517,
+     0.7627
+    ],
+    [
+     0.8492,
+     0.7627
+    ]
+   ]
+  },
+  {
+   "id": "plaza-left",
+   "surface": "ground",
+   "depth": 4,
+   "scale": [
+    0.88,
+    0.95
+   ],
+   "area": "by the platform",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "platform"
+    }
+   ],
+   "poly": [
+    [
+     0.0293,
+     0.7324
+    ],
+    [
+     0.366,
+     0.7324
+    ],
+    [
+     0.366,
+     0.8301
+    ],
+    [
+     0.0293,
+     0.8301
+    ]
+   ]
+  },
+  {
+   "id": "plaza-right",
+   "surface": "ground",
+   "depth": 4,
+   "scale": [
+    0.88,
+    0.92
+   ],
+   "area": "by the crosswalk",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "crosswalk"
+    }
+   ],
+   "poly": [
+    [
+     0.549,
+     0.7324
+    ],
+    [
+     0.787,
+     0.7324
+    ],
+    [
+     0.787,
+     0.8008
+    ],
+    [
+     0.549,
+     0.8008
+    ]
+   ]
+  },
+  {
+   "id": "between",
+   "surface": "ground",
+   "depth": 4,
+   "scale": [
+    0.95,
+    0.96
+   ],
+   "area": "between the flower box and the bus stop",
+   "relations": [
+    {
+     "type": "between",
+     "anchor": "planter",
+     "anchor2": "busstop"
+    }
+   ],
+   "poly": [
+    [
+     0.571,
+     0.8398
+    ],
+    [
+     0.7321,
+     0.8398
+    ],
+    [
+     0.7321,
+     0.874
+    ],
+    [
+     0.571,
+     0.874
+    ]
+   ]
+  },
+  {
+   "id": "front-left",
+   "surface": "ground",
+   "depth": 5,
+   "scale": [
+    1,
+    1.05
+   ],
+   "area": "at the front",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "planter"
+    }
+   ],
+   "poly": [
+    [
+     0.0293,
+     0.918
+    ],
+    [
+     0.3587,
+     0.918
+    ],
+    [
+     0.3587,
+     0.9814
+    ],
+    [
+     0.0293,
+     0.9814
+    ]
+   ]
+  },
+  {
+   "id": "front-right",
+   "surface": "ground",
+   "depth": 5,
+   "scale": [
+    1,
+    1.05
+   ],
+   "area": "at the front",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "busstop"
+    }
+   ],
+   "poly": [
+    [
+     0.5564,
+     0.918
+    ],
+    [
+     0.97,
+     0.918
+    ],
+    [
+     0.97,
+     0.9814
+    ],
+    [
+     0.5564,
+     0.9814
+    ]
+   ]
+  }
+ ],
+ "anchors": [
+  {
+   "id": "station",
+   "x": 0.2379,
+   "y": 0.1953,
+   "names": {
+    "en": "the station",
+    "zh": "車站",
+    "ja": "えき"
+   }
+  },
+  {
+   "id": "train",
+   "x": 0.2343,
+   "y": 0.3809,
+   "names": {
+    "en": "the train",
+    "zh": "火車",
+    "ja": "でんしゃ"
+   }
+  },
+  {
+   "id": "platform",
+   "x": 0.2379,
+   "y": 0.5127,
+   "names": {
+    "en": "the platform",
+    "zh": "月台",
+    "ja": "ホーム"
+   }
+  },
+  {
+   "id": "bench",
+   "x": 0.2379,
+   "y": 0.4541,
+   "names": {
+    "en": "the bench",
+    "zh": "長椅子",
+    "ja": "ベンチ"
+   }
+  },
+  {
+   "id": "shops",
+   "x": 0.7321,
+   "y": 0.3125,
+   "names": {
+    "en": "the shops",
+    "zh": "商店",
+    "ja": "おみせ"
+   }
+  },
+  {
+   "id": "road",
+   "x": 0.2928,
+   "y": 0.6445,
+   "names": {
+    "en": "the road",
+    "zh": "馬路",
+    "ja": "どうろ"
+   }
+  },
+  {
+   "id": "crosswalk",
+   "x": 0.6223,
+   "y": 0.6445,
+   "names": {
+    "en": "the crosswalk",
+    "zh": "斑馬線",
+    "ja": "おうだんほどう"
+   }
+  },
+  {
+   "id": "busstop",
+   "x": 0.9004,
+   "y": 0.7227,
+   "names": {
+    "en": "the bus stop",
+    "zh": "公車站",
+    "ja": "バスてい"
+   }
+  },
+  {
+   "id": "planter",
+   "x": 0.4575,
+   "y": 0.9082,
+   "names": {
+    "en": "the flower box",
+    "zh": "花台",
+    "ja": "かだん"
+   }
+  },
+  {
+   "id": "sky",
+   "x": 0.5,
+   "y": 0.0781,
+   "names": {
+    "en": "the sky",
+    "zh": "天空",
+    "ja": "そら"
+   }
+  }
+ ]
+}

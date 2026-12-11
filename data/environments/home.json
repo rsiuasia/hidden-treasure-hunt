@@ -1,0 +1,2110 @@
+{
+ "id": "home",
+ "names": {
+  "en": "Home",
+  "zh": "家裡",
+  "ja": "おうち"
+ },
+ "variants": [
+  "day",
+  "night"
+ ],
+ "size": [
+  2732,
+  2048
+ ],
+ "mood": "#F2E0D0",
+ "front": {
+  "depth": 3,
+  "shapes": [
+   [
+    [
+     0.787,
+     0.8521
+    ],
+    [
+     0.937,
+     0.8521
+    ],
+    [
+     0.937,
+     0.957
+    ],
+    [
+     0.787,
+     0.957
+    ]
+   ],
+   [
+    [
+     0.0146,
+     0.7617
+    ],
+    [
+     0.1318,
+     0.7617
+    ],
+    [
+     0.1208,
+     0.957
+    ],
+    [
+     0.0256,
+     0.957
+    ]
+   ]
+  ]
+ },
+ "slots": [
+  {
+   "id": "s1",
+   "x": 0.2989,
+   "y": 0.4648,
+   "scale": 0.6,
+   "depth": 1,
+   "surface": "table",
+   "region": "counter",
+   "area": "on the kitchen counter",
+   "relations": [
+    {
+     "type": "on",
+     "anchor": "counter"
+    }
+   ],
+   "accepts": [
+    "table"
+   ]
+  },
+  {
+   "id": "s2",
+   "x": 0.0502,
+   "y": 0.4648,
+   "scale": 0.6,
+   "depth": 1,
+   "surface": "table",
+   "region": "counter",
+   "area": "on the kitchen counter",
+   "relations": [
+    {
+     "type": "on",
+     "anchor": "counter"
+    }
+   ],
+   "accepts": [
+    "table"
+   ]
+  },
+  {
+   "id": "s3",
+   "x": 0.1315,
+   "y": 0.4642,
+   "scale": 0.6,
+   "depth": 1,
+   "surface": "table",
+   "region": "counter",
+   "area": "on the kitchen counter",
+   "relations": [
+    {
+     "type": "on",
+     "anchor": "counter"
+    }
+   ],
+   "accepts": [
+    "table"
+   ]
+  },
+  {
+   "id": "s4",
+   "x": 0.2176,
+   "y": 0.4623,
+   "scale": 0.6,
+   "depth": 1,
+   "surface": "table",
+   "region": "counter",
+   "area": "on the kitchen counter",
+   "relations": [
+    {
+     "type": "on",
+     "anchor": "counter"
+    }
+   ],
+   "accepts": [
+    "table"
+   ]
+  },
+  {
+   "id": "s5",
+   "x": 0.1684,
+   "y": 0.4634,
+   "scale": 0.6,
+   "depth": 1,
+   "surface": "table",
+   "region": "counter",
+   "area": "on the kitchen counter",
+   "relations": [
+    {
+     "type": "on",
+     "anchor": "counter"
+    }
+   ],
+   "accepts": [
+    "table"
+   ]
+  },
+  {
+   "id": "s6",
+   "x": 0.2516,
+   "y": 0.4626,
+   "scale": 0.6,
+   "depth": 1,
+   "surface": "table",
+   "region": "counter",
+   "area": "on the kitchen counter",
+   "relations": [
+    {
+     "type": "on",
+     "anchor": "counter"
+    }
+   ],
+   "accepts": [
+    "table"
+   ]
+  },
+  {
+   "id": "s7",
+   "x": 0.2773,
+   "y": 0.3757,
+   "scale": 0.55,
+   "depth": 1,
+   "surface": "sill",
+   "region": "sill",
+   "area": "by the window",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "window"
+    }
+   ],
+   "accepts": [
+    "sill"
+   ]
+  },
+  {
+   "id": "s8",
+   "x": 0.2076,
+   "y": 0.3745,
+   "scale": 0.55,
+   "depth": 1,
+   "surface": "sill",
+   "region": "sill",
+   "area": "by the window",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "window"
+    }
+   ],
+   "accepts": [
+    "sill"
+   ]
+  },
+  {
+   "id": "s9",
+   "x": 0.1506,
+   "y": 0.3758,
+   "scale": 0.55,
+   "depth": 1,
+   "surface": "sill",
+   "region": "sill",
+   "area": "by the window",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "window"
+    }
+   ],
+   "accepts": [
+    "sill"
+   ]
+  },
+  {
+   "id": "s10",
+   "x": 0.387,
+   "y": 0.1848,
+   "scale": 0.55,
+   "depth": 1,
+   "surface": "shelf",
+   "region": "fridge-top",
+   "area": "on the fridge",
+   "relations": [
+    {
+     "type": "on",
+     "anchor": "fridge"
+    }
+   ],
+   "accepts": [
+    "shelf"
+   ]
+  },
+  {
+   "id": "s11",
+   "x": 0.9372,
+   "y": 0.2733,
+   "scale": 0.52,
+   "depth": 1,
+   "surface": "shelf",
+   "region": "shelf0",
+   "area": "on the bookshelf",
+   "relations": [
+    {
+     "type": "on",
+     "anchor": "bookshelf"
+    }
+   ],
+   "accepts": [
+    "shelf"
+   ]
+  },
+  {
+   "id": "s12",
+   "x": 0.8825,
+   "y": 0.2741,
+   "scale": 0.52,
+   "depth": 1,
+   "surface": "shelf",
+   "region": "shelf0",
+   "area": "on the bookshelf",
+   "relations": [
+    {
+     "type": "on",
+     "anchor": "bookshelf"
+    }
+   ],
+   "accepts": [
+    "shelf"
+   ]
+  },
+  {
+   "id": "s13",
+   "x": 0.849,
+   "y": 0.2733,
+   "scale": 0.52,
+   "depth": 1,
+   "surface": "shelf",
+   "region": "shelf0",
+   "area": "on the bookshelf",
+   "relations": [
+    {
+     "type": "on",
+     "anchor": "bookshelf"
+    }
+   ],
+   "accepts": [
+    "shelf"
+   ]
+  },
+  {
+   "id": "s14",
+   "x": 0.8812,
+   "y": 0.4008,
+   "scale": 0.52,
+   "depth": 1,
+   "surface": "shelf",
+   "region": "shelf1",
+   "area": "on the bookshelf",
+   "relations": [
+    {
+     "type": "on",
+     "anchor": "bookshelf"
+    }
+   ],
+   "accepts": [
+    "shelf"
+   ]
+  },
+  {
+   "id": "s15",
+   "x": 0.8543,
+   "y": 0.4013,
+   "scale": 0.52,
+   "depth": 1,
+   "surface": "shelf",
+   "region": "shelf1",
+   "area": "on the bookshelf",
+   "relations": [
+    {
+     "type": "on",
+     "anchor": "bookshelf"
+    }
+   ],
+   "accepts": [
+    "shelf"
+   ]
+  },
+  {
+   "id": "s16",
+   "x": 0.9452,
+   "y": 0.4012,
+   "scale": 0.52,
+   "depth": 1,
+   "surface": "shelf",
+   "region": "shelf1",
+   "area": "on the bookshelf",
+   "relations": [
+    {
+     "type": "on",
+     "anchor": "bookshelf"
+    }
+   ],
+   "accepts": [
+    "shelf"
+   ]
+  },
+  {
+   "id": "s17",
+   "x": 0.9223,
+   "y": 0.5275,
+   "scale": 0.52,
+   "depth": 1,
+   "surface": "shelf",
+   "region": "shelf2",
+   "area": "on the bookshelf",
+   "relations": [
+    {
+     "type": "on",
+     "anchor": "bookshelf"
+    }
+   ],
+   "accepts": [
+    "shelf"
+   ]
+  },
+  {
+   "id": "s18",
+   "x": 0.8513,
+   "y": 0.5267,
+   "scale": 0.52,
+   "depth": 1,
+   "surface": "shelf",
+   "region": "shelf2",
+   "area": "on the bookshelf",
+   "relations": [
+    {
+     "type": "on",
+     "anchor": "bookshelf"
+    }
+   ],
+   "accepts": [
+    "shelf"
+   ]
+  },
+  {
+   "id": "s19",
+   "x": 0.9491,
+   "y": 0.5277,
+   "scale": 0.52,
+   "depth": 1,
+   "surface": "shelf",
+   "region": "shelf2",
+   "area": "on the bookshelf",
+   "relations": [
+    {
+     "type": "on",
+     "anchor": "bookshelf"
+    }
+   ],
+   "accepts": [
+    "shelf"
+   ]
+  },
+  {
+   "id": "s20",
+   "x": 0.6675,
+   "y": 0.5355,
+   "scale": 0.7,
+   "depth": 2,
+   "surface": "bench",
+   "region": "sofa",
+   "area": "on the sofa",
+   "relations": [
+    {
+     "type": "on",
+     "anchor": "sofa"
+    }
+   ],
+   "accepts": [
+    "bench"
+   ]
+  },
+  {
+   "id": "s21",
+   "x": 0.4947,
+   "y": 0.5346,
+   "scale": 0.7,
+   "depth": 2,
+   "surface": "bench",
+   "region": "sofa",
+   "area": "on the sofa",
+   "relations": [
+    {
+     "type": "on",
+     "anchor": "sofa"
+    }
+   ],
+   "accepts": [
+    "bench"
+   ]
+  },
+  {
+   "id": "s22",
+   "x": 0.7169,
+   "y": 0.5359,
+   "scale": 0.7,
+   "depth": 2,
+   "surface": "bench",
+   "region": "sofa",
+   "area": "on the sofa",
+   "relations": [
+    {
+     "type": "on",
+     "anchor": "sofa"
+    }
+   ],
+   "accepts": [
+    "bench"
+   ]
+  },
+  {
+   "id": "s23",
+   "x": 0.5647,
+   "y": 0.5361,
+   "scale": 0.7,
+   "depth": 2,
+   "surface": "bench",
+   "region": "sofa",
+   "area": "on the sofa",
+   "relations": [
+    {
+     "type": "on",
+     "anchor": "sofa"
+    }
+   ],
+   "accepts": [
+    "bench"
+   ]
+  },
+  {
+   "id": "s24",
+   "x": 0.7997,
+   "y": 0.6315,
+   "scale": 0.7,
+   "depth": 2,
+   "surface": "ground",
+   "region": "between",
+   "area": "between the sofa and the bookshelf",
+   "relations": [
+    {
+     "type": "between",
+     "anchor": "sofa",
+     "anchor2": "bookshelf"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s25",
+   "x": 0.1027,
+   "y": 0.6562,
+   "scale": 0.74,
+   "depth": 2,
+   "surface": "ground",
+   "region": "kitchen-floor",
+   "area": "in the kitchen",
+   "relations": [
+    {
+     "type": "in",
+     "anchor": "kitchen"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s26",
+   "x": 0.1934,
+   "y": 0.6577,
+   "scale": 0.74,
+   "depth": 2,
+   "surface": "ground",
+   "region": "kitchen-floor",
+   "area": "in the kitchen",
+   "relations": [
+    {
+     "type": "in",
+     "anchor": "kitchen"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s27",
+   "x": 0.2735,
+   "y": 0.639,
+   "scale": 0.73,
+   "depth": 2,
+   "surface": "ground",
+   "region": "kitchen-floor",
+   "area": "in the kitchen",
+   "relations": [
+    {
+     "type": "in",
+     "anchor": "kitchen"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s28",
+   "x": 0.0341,
+   "y": 0.6616,
+   "scale": 0.74,
+   "depth": 2,
+   "surface": "ground",
+   "region": "kitchen-floor",
+   "area": "in the kitchen",
+   "relations": [
+    {
+     "type": "in",
+     "anchor": "kitchen"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s29",
+   "x": 0.2699,
+   "y": 0.7168,
+   "scale": 0.78,
+   "depth": 2,
+   "surface": "table",
+   "region": "table",
+   "area": "on the dining table",
+   "relations": [
+    {
+     "type": "on",
+     "anchor": "table"
+    }
+   ],
+   "accepts": [
+    "table"
+   ]
+  },
+  {
+   "id": "s30",
+   "x": 0.171,
+   "y": 0.7061,
+   "scale": 0.77,
+   "depth": 2,
+   "surface": "table",
+   "region": "table",
+   "area": "on the dining table",
+   "relations": [
+    {
+     "type": "on",
+     "anchor": "table"
+    }
+   ],
+   "accepts": [
+    "table"
+   ]
+  },
+  {
+   "id": "s31",
+   "x": 0.3214,
+   "y": 0.712,
+   "scale": 0.78,
+   "depth": 2,
+   "surface": "table",
+   "region": "table",
+   "area": "on the dining table",
+   "relations": [
+    {
+     "type": "on",
+     "anchor": "table"
+    }
+   ],
+   "accepts": [
+    "table"
+   ]
+  },
+  {
+   "id": "s32",
+   "x": 0.2329,
+   "y": 0.6956,
+   "scale": 0.76,
+   "depth": 2,
+   "surface": "table",
+   "region": "table",
+   "area": "on the dining table",
+   "relations": [
+    {
+     "type": "on",
+     "anchor": "table"
+    }
+   ],
+   "accepts": [
+    "table"
+   ]
+  },
+  {
+   "id": "s33",
+   "x": 0.1319,
+   "y": 0.6939,
+   "scale": 0.76,
+   "depth": 2,
+   "surface": "table",
+   "region": "table",
+   "area": "on the dining table",
+   "relations": [
+    {
+     "type": "on",
+     "anchor": "table"
+    }
+   ],
+   "accepts": [
+    "table"
+   ]
+  },
+  {
+   "id": "s34",
+   "x": 0.1557,
+   "y": 0.8709,
+   "scale": 0.8,
+   "depth": 3,
+   "surface": "ground",
+   "region": "under-table",
+   "area": "under the dining table",
+   "relations": [
+    {
+     "type": "under",
+     "anchor": "table"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s35",
+   "x": 0.2754,
+   "y": 0.8719,
+   "scale": 0.8,
+   "depth": 3,
+   "surface": "ground",
+   "region": "under-table",
+   "area": "under the dining table",
+   "relations": [
+    {
+     "type": "under",
+     "anchor": "table"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s36",
+   "x": 0.2155,
+   "y": 0.8651,
+   "scale": 0.8,
+   "depth": 3,
+   "surface": "ground",
+   "region": "under-table",
+   "area": "under the dining table",
+   "relations": [
+    {
+     "type": "under",
+     "anchor": "table"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s37",
+   "x": 0.6591,
+   "y": 0.7295,
+   "scale": 0.76,
+   "depth": 3,
+   "surface": "table",
+   "region": "coffee",
+   "area": "on the little table",
+   "relations": [
+    {
+     "type": "on",
+     "anchor": "coffeetable"
+    }
+   ],
+   "accepts": [
+    "table"
+   ]
+  },
+  {
+   "id": "s38",
+   "x": 0.5535,
+   "y": 0.7286,
+   "scale": 0.76,
+   "depth": 3,
+   "surface": "table",
+   "region": "coffee",
+   "area": "on the little table",
+   "relations": [
+    {
+     "type": "on",
+     "anchor": "coffeetable"
+    }
+   ],
+   "accepts": [
+    "table"
+   ]
+  },
+  {
+   "id": "s39",
+   "x": 0.622,
+   "y": 0.7288,
+   "scale": 0.76,
+   "depth": 3,
+   "surface": "table",
+   "region": "coffee",
+   "area": "on the little table",
+   "relations": [
+    {
+     "type": "on",
+     "anchor": "coffeetable"
+    }
+   ],
+   "accepts": [
+    "table"
+   ]
+  },
+  {
+   "id": "s40",
+   "x": 0.5873,
+   "y": 0.73,
+   "scale": 0.76,
+   "depth": 3,
+   "surface": "table",
+   "region": "coffee",
+   "area": "on the little table",
+   "relations": [
+    {
+     "type": "on",
+     "anchor": "coffeetable"
+    }
+   ],
+   "accepts": [
+    "table"
+   ]
+  },
+  {
+   "id": "s41",
+   "x": 0.6577,
+   "y": 0.837,
+   "scale": 0.86,
+   "depth": 3,
+   "surface": "ground",
+   "region": "rug",
+   "area": "on the rug",
+   "relations": [
+    {
+     "type": "on",
+     "anchor": "rug"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ],
+   "tone": "pink"
+  },
+  {
+   "id": "s42",
+   "x": 0.5442,
+   "y": 0.8496,
+   "scale": 0.87,
+   "depth": 3,
+   "surface": "ground",
+   "region": "rug",
+   "area": "on the rug",
+   "relations": [
+    {
+     "type": "on",
+     "anchor": "rug"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ],
+   "tone": "pink"
+  },
+  {
+   "id": "s43",
+   "x": 0.5935,
+   "y": 0.8005,
+   "scale": 0.85,
+   "depth": 3,
+   "surface": "ground",
+   "region": "rug",
+   "area": "on the rug",
+   "relations": [
+    {
+     "type": "on",
+     "anchor": "rug"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ],
+   "tone": "pink"
+  },
+  {
+   "id": "s44",
+   "x": 0.5355,
+   "y": 0.7972,
+   "scale": 0.84,
+   "depth": 3,
+   "surface": "ground",
+   "region": "rug",
+   "area": "on the rug",
+   "relations": [
+    {
+     "type": "on",
+     "anchor": "rug"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ],
+   "tone": "pink"
+  },
+  {
+   "id": "s45",
+   "x": 0.6887,
+   "y": 0.8006,
+   "scale": 0.85,
+   "depth": 3,
+   "surface": "ground",
+   "region": "rug",
+   "area": "on the rug",
+   "relations": [
+    {
+     "type": "on",
+     "anchor": "rug"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ],
+   "tone": "pink"
+  },
+  {
+   "id": "s46",
+   "x": 0.4899,
+   "y": 0.8575,
+   "scale": 0.87,
+   "depth": 3,
+   "surface": "ground",
+   "region": "rug",
+   "area": "on the rug",
+   "relations": [
+    {
+     "type": "on",
+     "anchor": "rug"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ],
+   "tone": "pink"
+  },
+  {
+   "id": "s47",
+   "x": 0.541,
+   "y": 0.9759,
+   "scale": 1.05,
+   "depth": 4,
+   "surface": "ground",
+   "region": "front",
+   "area": "at the front",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "rug"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s48",
+   "x": 0.4383,
+   "y": 0.9267,
+   "scale": 1,
+   "depth": 4,
+   "surface": "ground",
+   "region": "front",
+   "area": "at the front",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "rug"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s49",
+   "x": 0.6589,
+   "y": 0.937,
+   "scale": 1.01,
+   "depth": 4,
+   "surface": "ground",
+   "region": "front",
+   "area": "at the front",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "rug"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s50",
+   "x": 0.184,
+   "y": 0.9604,
+   "scale": 1.03,
+   "depth": 4,
+   "surface": "ground",
+   "region": "front",
+   "area": "at the front",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "rug"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s51",
+   "x": 0.2484,
+   "y": 0.9234,
+   "scale": 1,
+   "depth": 4,
+   "surface": "ground",
+   "region": "front",
+   "area": "at the front",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "rug"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s52",
+   "x": 0.7429,
+   "y": 0.9581,
+   "scale": 1.03,
+   "depth": 4,
+   "surface": "ground",
+   "region": "front",
+   "area": "at the front",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "rug"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s53",
+   "x": 0.3792,
+   "y": 0.9557,
+   "scale": 1.03,
+   "depth": 4,
+   "surface": "ground",
+   "region": "front",
+   "area": "at the front",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "rug"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s54",
+   "x": 0.847,
+   "y": 0.8713,
+   "scale": 0.8,
+   "depth": 3,
+   "surface": "ground",
+   "region": "in-toybox",
+   "area": "in the toy box",
+   "relations": [
+    {
+     "type": "in",
+     "anchor": "toybox"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s55",
+   "x": 0.8352,
+   "y": 0.8813,
+   "scale": 0.8,
+   "depth": 3,
+   "surface": "ground",
+   "region": "in-toybox",
+   "area": "in the toy box",
+   "relations": [
+    {
+     "type": "in",
+     "anchor": "toybox"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s56",
+   "x": 0.8532,
+   "y": 0.8862,
+   "scale": 0.8,
+   "depth": 3,
+   "surface": "ground",
+   "region": "in-toybox",
+   "area": "in the toy box",
+   "relations": [
+    {
+     "type": "in",
+     "anchor": "toybox"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s57",
+   "x": 0.8285,
+   "y": 0.8582,
+   "scale": 0.8,
+   "depth": 3,
+   "surface": "ground",
+   "region": "in-toybox",
+   "area": "in the toy box",
+   "relations": [
+    {
+     "type": "in",
+     "anchor": "toybox"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s58",
+   "x": 0.895,
+   "y": 0.8847,
+   "scale": 0.8,
+   "depth": 3,
+   "surface": "ground",
+   "region": "in-toybox",
+   "area": "in the toy box",
+   "relations": [
+    {
+     "type": "in",
+     "anchor": "toybox"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s59",
+   "x": 0.8995,
+   "y": 0.8615,
+   "scale": 0.8,
+   "depth": 3,
+   "surface": "ground",
+   "region": "in-toybox",
+   "area": "in the toy box",
+   "relations": [
+    {
+     "type": "in",
+     "anchor": "toybox"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s60",
+   "x": 0.8872,
+   "y": 0.8705,
+   "scale": 0.8,
+   "depth": 3,
+   "surface": "ground",
+   "region": "in-toybox",
+   "area": "in the toy box",
+   "relations": [
+    {
+     "type": "in",
+     "anchor": "toybox"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s61",
+   "x": 0.8465,
+   "y": 0.8505,
+   "scale": 0.8,
+   "depth": 3,
+   "surface": "ground",
+   "region": "in-toybox",
+   "area": "in the toy box",
+   "relations": [
+    {
+     "type": "in",
+     "anchor": "toybox"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s62",
+   "x": 0.8639,
+   "y": 0.8724,
+   "scale": 0.8,
+   "depth": 3,
+   "surface": "ground",
+   "region": "in-toybox",
+   "area": "in the toy box",
+   "relations": [
+    {
+     "type": "in",
+     "anchor": "toybox"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s63",
+   "x": 0.8629,
+   "y": 0.853,
+   "scale": 0.8,
+   "depth": 3,
+   "surface": "ground",
+   "region": "in-toybox",
+   "area": "in the toy box",
+   "relations": [
+    {
+     "type": "in",
+     "anchor": "toybox"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s64",
+   "x": 0.1256,
+   "y": 0.7903,
+   "scale": 0.82,
+   "depth": 3,
+   "surface": "ground",
+   "region": "behind-plant",
+   "area": "behind the big plant",
+   "relations": [
+    {
+     "type": "behind",
+     "anchor": "plant"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s65",
+   "x": 0.1135,
+   "y": 0.7986,
+   "scale": 0.82,
+   "depth": 3,
+   "surface": "ground",
+   "region": "behind-plant",
+   "area": "behind the big plant",
+   "relations": [
+    {
+     "type": "behind",
+     "anchor": "plant"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s66",
+   "x": 0.1337,
+   "y": 0.8112,
+   "scale": 0.82,
+   "depth": 3,
+   "surface": "ground",
+   "region": "behind-plant",
+   "area": "behind the big plant",
+   "relations": [
+    {
+     "type": "behind",
+     "anchor": "plant"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s67",
+   "x": 0.1181,
+   "y": 0.8389,
+   "scale": 0.82,
+   "depth": 3,
+   "surface": "ground",
+   "region": "behind-plant",
+   "area": "behind the big plant",
+   "relations": [
+    {
+     "type": "behind",
+     "anchor": "plant"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s68",
+   "x": 0.1336,
+   "y": 0.8313,
+   "scale": 0.82,
+   "depth": 3,
+   "surface": "ground",
+   "region": "behind-plant",
+   "area": "behind the big plant",
+   "relations": [
+    {
+     "type": "behind",
+     "anchor": "plant"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s69",
+   "x": 0.1499,
+   "y": 0.7858,
+   "scale": 0.82,
+   "depth": 3,
+   "surface": "ground",
+   "region": "behind-plant",
+   "area": "behind the big plant",
+   "relations": [
+    {
+     "type": "behind",
+     "anchor": "plant"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s70",
+   "x": 0.149,
+   "y": 0.8126,
+   "scale": 0.82,
+   "depth": 3,
+   "surface": "ground",
+   "region": "behind-plant",
+   "area": "behind the big plant",
+   "relations": [
+    {
+     "type": "behind",
+     "anchor": "plant"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s71",
+   "x": 0.1591,
+   "y": 0.8376,
+   "scale": 0.82,
+   "depth": 3,
+   "surface": "ground",
+   "region": "behind-plant",
+   "area": "behind the big plant",
+   "relations": [
+    {
+     "type": "behind",
+     "anchor": "plant"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s72",
+   "x": 0.1237,
+   "y": 0.8223,
+   "scale": 0.82,
+   "depth": 3,
+   "surface": "ground",
+   "region": "behind-plant",
+   "area": "behind the big plant",
+   "relations": [
+    {
+     "type": "behind",
+     "anchor": "plant"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s73",
+   "x": 0.1458,
+   "y": 0.7979,
+   "scale": 0.82,
+   "depth": 3,
+   "surface": "ground",
+   "region": "behind-plant",
+   "area": "behind the big plant",
+   "relations": [
+    {
+     "type": "behind",
+     "anchor": "plant"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  }
+ ],
+ "zones": [
+  {
+   "id": "counter",
+   "surface": "table",
+   "depth": 1,
+   "scale": [
+    0.6,
+    0.6
+   ],
+   "area": "on the kitchen counter",
+   "relations": [
+    {
+     "type": "on",
+     "anchor": "counter"
+    }
+   ],
+   "poly": [
+    [
+     0.0329,
+     0.4619
+    ],
+    [
+     0.3294,
+     0.4619
+    ],
+    [
+     0.3294,
+     0.4648
+    ],
+    [
+     0.0329,
+     0.4648
+    ]
+   ]
+  },
+  {
+   "id": "sill",
+   "surface": "sill",
+   "depth": 1,
+   "scale": [
+    0.55,
+    0.55
+   ],
+   "area": "by the window",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "window"
+    }
+   ],
+   "poly": [
+    [
+     0.1428,
+     0.374
+    ],
+    [
+     0.2892,
+     0.374
+    ],
+    [
+     0.2892,
+     0.376
+    ],
+    [
+     0.1428,
+     0.376
+    ]
+   ]
+  },
+  {
+   "id": "fridge-top",
+   "surface": "shelf",
+   "depth": 1,
+   "scale": [
+    0.55,
+    0.55
+   ],
+   "area": "on the fridge",
+   "relations": [
+    {
+     "type": "on",
+     "anchor": "fridge"
+    }
+   ],
+   "poly": [
+    [
+     0.3807,
+     0.1836
+    ],
+    [
+     0.388,
+     0.1836
+    ],
+    [
+     0.388,
+     0.1855
+    ],
+    [
+     0.3807,
+     0.1855
+    ]
+   ]
+  },
+  {
+   "id": "shelf0",
+   "surface": "shelf",
+   "depth": 1,
+   "scale": [
+    0.52,
+    0.52
+   ],
+   "area": "on the bookshelf",
+   "relations": [
+    {
+     "type": "on",
+     "anchor": "bookshelf"
+    }
+   ],
+   "poly": [
+    [
+     0.8382,
+     0.2725
+    ],
+    [
+     0.9553,
+     0.2725
+    ],
+    [
+     0.9553,
+     0.2744
+    ],
+    [
+     0.8382,
+     0.2744
+    ]
+   ]
+  },
+  {
+   "id": "shelf1",
+   "surface": "shelf",
+   "depth": 1,
+   "scale": [
+    0.52,
+    0.52
+   ],
+   "area": "on the bookshelf",
+   "relations": [
+    {
+     "type": "on",
+     "anchor": "bookshelf"
+    }
+   ],
+   "poly": [
+    [
+     0.8382,
+     0.3994
+    ],
+    [
+     0.9553,
+     0.3994
+    ],
+    [
+     0.9553,
+     0.4014
+    ],
+    [
+     0.8382,
+     0.4014
+    ]
+   ]
+  },
+  {
+   "id": "shelf2",
+   "surface": "shelf",
+   "depth": 1,
+   "scale": [
+    0.52,
+    0.52
+   ],
+   "area": "on the bookshelf",
+   "relations": [
+    {
+     "type": "on",
+     "anchor": "bookshelf"
+    }
+   ],
+   "poly": [
+    [
+     0.8382,
+     0.5264
+    ],
+    [
+     0.9553,
+     0.5264
+    ],
+    [
+     0.9553,
+     0.5283
+    ],
+    [
+     0.8382,
+     0.5283
+    ]
+   ]
+  },
+  {
+   "id": "sofa",
+   "surface": "bench",
+   "depth": 2,
+   "scale": [
+    0.7,
+    0.7
+   ],
+   "area": "on the sofa",
+   "relations": [
+    {
+     "type": "on",
+     "anchor": "sofa"
+    }
+   ],
+   "poly": [
+    [
+     0.4832,
+     0.5332
+    ],
+    [
+     0.7247,
+     0.5332
+    ],
+    [
+     0.7247,
+     0.5371
+    ],
+    [
+     0.4832,
+     0.5371
+    ]
+   ]
+  },
+  {
+   "id": "between",
+   "surface": "ground",
+   "depth": 2,
+   "scale": [
+    0.7,
+    0.7
+   ],
+   "area": "between the sofa and the bookshelf",
+   "relations": [
+    {
+     "type": "between",
+     "anchor": "sofa",
+     "anchor2": "bookshelf"
+    }
+   ],
+   "poly": [
+    [
+     0.776,
+     0.625
+    ],
+    [
+     0.8089,
+     0.625
+    ],
+    [
+     0.8089,
+     0.6348
+    ],
+    [
+     0.776,
+     0.6348
+    ]
+   ]
+  },
+  {
+   "id": "kitchen-floor",
+   "surface": "ground",
+   "depth": 2,
+   "scale": [
+    0.72,
+    0.74
+   ],
+   "area": "in the kitchen",
+   "relations": [
+    {
+     "type": "in",
+     "anchor": "kitchen"
+    }
+   ],
+   "poly": [
+    [
+     0.0293,
+     0.6299
+    ],
+    [
+     0.3294,
+     0.6299
+    ],
+    [
+     0.3294,
+     0.6641
+    ],
+    [
+     0.0293,
+     0.6641
+    ]
+   ]
+  },
+  {
+   "id": "table",
+   "surface": "table",
+   "depth": 2,
+   "scale": [
+    0.76,
+    0.78
+   ],
+   "area": "on the dining table",
+   "relations": [
+    {
+     "type": "on",
+     "anchor": "table"
+    }
+   ],
+   "poly": [
+    [
+     0.1245,
+     0.6934
+    ],
+    [
+     0.3514,
+     0.6934
+    ],
+    [
+     0.3514,
+     0.7178
+    ],
+    [
+     0.1245,
+     0.7178
+    ]
+   ]
+  },
+  {
+   "id": "under-table",
+   "surface": "ground",
+   "depth": 3,
+   "scale": [
+    0.8,
+    0.8
+   ],
+   "area": "under the dining table",
+   "relations": [
+    {
+     "type": "under",
+     "anchor": "table"
+    }
+   ],
+   "poly": [
+    [
+     0.1537,
+     0.8496
+    ],
+    [
+     0.3221,
+     0.8496
+    ],
+    [
+     0.3221,
+     0.874
+    ],
+    [
+     0.1537,
+     0.874
+    ]
+   ]
+  },
+  {
+   "id": "coffee",
+   "surface": "table",
+   "depth": 3,
+   "scale": [
+    0.76,
+    0.76
+   ],
+   "area": "on the little table",
+   "relations": [
+    {
+     "type": "on",
+     "anchor": "coffeetable"
+    }
+   ],
+   "poly": [
+    [
+     0.5307,
+     0.7275
+    ],
+    [
+     0.6772,
+     0.7275
+    ],
+    [
+     0.6772,
+     0.7305
+    ],
+    [
+     0.5307,
+     0.7305
+    ]
+   ]
+  },
+  {
+   "id": "rug",
+   "surface": "ground",
+   "depth": 3,
+   "scale": [
+    0.84,
+    0.88
+   ],
+   "area": "on the rug",
+   "relations": [
+    {
+     "type": "on",
+     "anchor": "rug"
+    }
+   ],
+   "tone": "pink",
+   "poly": [
+    [
+     0.7577,
+     0.835
+    ],
+    [
+     0.7502,
+     0.85
+    ],
+    [
+     0.7283,
+     0.8637
+    ],
+    [
+     0.6943,
+     0.8745
+    ],
+    [
+     0.6515,
+     0.8814
+    ],
+    [
+     0.604,
+     0.8838
+    ],
+    [
+     0.5564,
+     0.8814
+    ],
+    [
+     0.5136,
+     0.8745
+    ],
+    [
+     0.4796,
+     0.8637
+    ],
+    [
+     0.4577,
+     0.85
+    ],
+    [
+     0.4502,
+     0.835
+    ],
+    [
+     0.4577,
+     0.8199
+    ],
+    [
+     0.4796,
+     0.8063
+    ],
+    [
+     0.5136,
+     0.7955
+    ],
+    [
+     0.5564,
+     0.7885
+    ],
+    [
+     0.604,
+     0.7861
+    ],
+    [
+     0.6515,
+     0.7885
+    ],
+    [
+     0.6943,
+     0.7955
+    ],
+    [
+     0.7283,
+     0.8063
+    ],
+    [
+     0.7502,
+     0.8199
+    ]
+   ]
+  },
+  {
+   "id": "front",
+   "surface": "ground",
+   "depth": 4,
+   "scale": [
+    1,
+    1.05
+   ],
+   "area": "at the front",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "rug"
+    }
+   ],
+   "poly": [
+    [
+     0.1537,
+     0.9229
+    ],
+    [
+     0.7613,
+     0.9229
+    ],
+    [
+     0.7613,
+     0.9814
+    ],
+    [
+     0.1537,
+     0.9814
+    ]
+   ]
+  }
+ ],
+ "anchors": [
+  {
+   "id": "kitchen",
+   "x": 0.183,
+   "y": 0.5371,
+   "names": {
+    "en": "the kitchen",
+    "zh": "廚房",
+    "ja": "だいどころ"
+   }
+  },
+  {
+   "id": "counter",
+   "x": 0.1757,
+   "y": 0.4688,
+   "names": {
+    "en": "the kitchen counter",
+    "zh": "流理台",
+    "ja": "ながしだい"
+   }
+  },
+  {
+   "id": "window",
+   "x": 0.216,
+   "y": 0.2979,
+   "names": {
+    "en": "the window",
+    "zh": "窗戶",
+    "ja": "まど"
+   }
+  },
+  {
+   "id": "fridge",
+   "x": 0.3843,
+   "y": 0.3906,
+   "names": {
+    "en": "the fridge",
+    "zh": "冰箱",
+    "ja": "れいぞうこ"
+   }
+  },
+  {
+   "id": "bookshelf",
+   "x": 0.8968,
+   "y": 0.3711,
+   "names": {
+    "en": "the bookshelf",
+    "zh": "書架",
+    "ja": "ほんだな"
+   }
+  },
+  {
+   "id": "sofa",
+   "x": 0.604,
+   "y": 0.4883,
+   "names": {
+    "en": "the sofa",
+    "zh": "沙發",
+    "ja": "ソファ"
+   }
+  },
+  {
+   "id": "table",
+   "x": 0.2379,
+   "y": 0.708,
+   "names": {
+    "en": "the dining table",
+    "zh": "餐桌",
+    "ja": "テーブル"
+   }
+  },
+  {
+   "id": "coffeetable",
+   "x": 0.604,
+   "y": 0.7324,
+   "names": {
+    "en": "the little table",
+    "zh": "小茶几",
+    "ja": "ちいさな テーブル"
+   }
+  },
+  {
+   "id": "rug",
+   "x": 0.604,
+   "y": 0.8252,
+   "names": {
+    "en": "the rug",
+    "zh": "地毯",
+    "ja": "じゅうたん"
+   }
+  },
+  {
+   "id": "toybox",
+   "x": 0.862,
+   "y": 0.9033,
+   "names": {
+    "en": "the toy box",
+    "zh": "玩具箱",
+    "ja": "おもちゃばこ"
+   }
+  },
+  {
+   "id": "plant",
+   "x": 0.0732,
+   "y": 0.8594,
+   "names": {
+    "en": "the big plant",
+    "zh": "大盆栽",
+    "ja": "おおきな うえき"
+   }
+  }
+ ]
+}

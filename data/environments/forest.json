@@ -1,0 +1,1901 @@
+{
+ "id": "forest",
+ "names": {
+  "en": "Forest",
+  "zh": "森林",
+  "ja": "もり"
+ },
+ "variants": [
+  "day",
+  "autumn",
+  "night"
+ ],
+ "size": [
+  2732,
+  2048
+ ],
+ "mood": "#BFDDB0",
+ "front": {
+  "depth": 3,
+  "shapes": [
+   [
+    [
+     0.1098,
+     0.8105
+    ],
+    [
+     0.2635,
+     0.8105
+    ],
+    [
+     0.2709,
+     0.9521
+    ],
+    [
+     0.1025,
+     0.9521
+    ]
+   ]
+  ]
+ },
+ "slots": [
+  {
+   "id": "s1",
+   "x": 0.3796,
+   "y": 0.1964,
+   "scale": 0.7,
+   "depth": 1,
+   "surface": "sky",
+   "region": "sky",
+   "area": "in the sky",
+   "relations": [
+    {
+     "type": "in",
+     "anchor": "sky"
+    }
+   ],
+   "accepts": [
+    "sky"
+   ]
+  },
+  {
+   "id": "s2",
+   "x": 0.6532,
+   "y": 0.1605,
+   "scale": 0.7,
+   "depth": 1,
+   "surface": "sky",
+   "region": "sky",
+   "area": "in the sky",
+   "relations": [
+    {
+     "type": "in",
+     "anchor": "sky"
+    }
+   ],
+   "accepts": [
+    "sky"
+   ]
+  },
+  {
+   "id": "s3",
+   "x": 0.5438,
+   "y": 0.1667,
+   "scale": 0.7,
+   "depth": 1,
+   "surface": "sky",
+   "region": "sky",
+   "area": "in the sky",
+   "relations": [
+    {
+     "type": "in",
+     "anchor": "sky"
+    }
+   ],
+   "accepts": [
+    "sky"
+   ]
+  },
+  {
+   "id": "s4",
+   "x": 0.4623,
+   "y": 0.1628,
+   "scale": 0.7,
+   "depth": 1,
+   "surface": "sky",
+   "region": "sky",
+   "area": "in the sky",
+   "relations": [
+    {
+     "type": "in",
+     "anchor": "sky"
+    }
+   ],
+   "accepts": [
+    "sky"
+   ]
+  },
+  {
+   "id": "s5",
+   "x": 0.2062,
+   "y": 0.2447,
+   "scale": 0.62,
+   "depth": 1,
+   "surface": "tree",
+   "region": "branch",
+   "area": "on the big branch",
+   "relations": [
+    {
+     "type": "on",
+     "anchor": "bigtree"
+    }
+   ],
+   "accepts": [
+    "tree"
+   ]
+  },
+  {
+   "id": "s6",
+   "x": 0.2473,
+   "y": 0.2452,
+   "scale": 0.62,
+   "depth": 1,
+   "surface": "tree",
+   "region": "branch",
+   "area": "on the big branch",
+   "relations": [
+    {
+     "type": "on",
+     "anchor": "bigtree"
+    }
+   ],
+   "accepts": [
+    "tree"
+   ]
+  },
+  {
+   "id": "s7",
+   "x": 0.1709,
+   "y": 0.2465,
+   "scale": 0.62,
+   "depth": 1,
+   "surface": "tree",
+   "region": "branch",
+   "area": "on the big branch",
+   "relations": [
+    {
+     "type": "on",
+     "anchor": "bigtree"
+    }
+   ],
+   "accepts": [
+    "tree"
+   ]
+  },
+  {
+   "id": "s8",
+   "x": 0.6313,
+   "y": 0.259,
+   "scale": 0.59,
+   "depth": 1,
+   "surface": "tree",
+   "region": "midtree",
+   "area": "in the tree",
+   "relations": [
+    {
+     "type": "in",
+     "anchor": "midtree"
+    }
+   ],
+   "accepts": [
+    "tree"
+   ],
+   "tone": "green"
+  },
+  {
+   "id": "s9",
+   "x": 0.5746,
+   "y": 0.2594,
+   "scale": 0.59,
+   "depth": 1,
+   "surface": "tree",
+   "region": "midtree",
+   "area": "in the tree",
+   "relations": [
+    {
+     "type": "in",
+     "anchor": "midtree"
+    }
+   ],
+   "accepts": [
+    "tree"
+   ],
+   "tone": "green"
+  },
+  {
+   "id": "s10",
+   "x": 0.5993,
+   "y": 0.235,
+   "scale": 0.58,
+   "depth": 1,
+   "surface": "tree",
+   "region": "midtree",
+   "area": "in the tree",
+   "relations": [
+    {
+     "type": "in",
+     "anchor": "midtree"
+    }
+   ],
+   "accepts": [
+    "tree"
+   ],
+   "tone": "green"
+  },
+  {
+   "id": "s11",
+   "x": 0.5943,
+   "y": 0.2949,
+   "scale": 0.6,
+   "depth": 1,
+   "surface": "tree",
+   "region": "midtree",
+   "area": "in the tree",
+   "relations": [
+    {
+     "type": "in",
+     "anchor": "midtree"
+    }
+   ],
+   "accepts": [
+    "tree"
+   ],
+   "tone": "green"
+  },
+  {
+   "id": "s12",
+   "x": 0.8579,
+   "y": 0.3118,
+   "scale": 0.58,
+   "depth": 1,
+   "surface": "shelf",
+   "region": "treehouse",
+   "area": "at the tree house",
+   "relations": [
+    {
+     "type": "in",
+     "anchor": "treehouse"
+    }
+   ],
+   "accepts": [
+    "shelf"
+   ]
+  },
+  {
+   "id": "s13",
+   "x": 0.8012,
+   "y": 0.3113,
+   "scale": 0.58,
+   "depth": 1,
+   "surface": "shelf",
+   "region": "treehouse",
+   "area": "at the tree house",
+   "relations": [
+    {
+     "type": "in",
+     "anchor": "treehouse"
+    }
+   ],
+   "accepts": [
+    "shelf"
+   ]
+  },
+  {
+   "id": "s14",
+   "x": 0.9058,
+   "y": 0.3116,
+   "scale": 0.58,
+   "depth": 1,
+   "surface": "shelf",
+   "region": "treehouse",
+   "area": "at the tree house",
+   "relations": [
+    {
+     "type": "in",
+     "anchor": "treehouse"
+    }
+   ],
+   "accepts": [
+    "shelf"
+   ]
+  },
+  {
+   "id": "s15",
+   "x": 0.5243,
+   "y": 0.5569,
+   "scale": 0.67,
+   "depth": 2,
+   "surface": "water",
+   "region": "stream",
+   "area": "in the stream",
+   "relations": [
+    {
+     "type": "in",
+     "anchor": "stream"
+    }
+   ],
+   "accepts": [
+    "water"
+   ],
+   "tone": "blue"
+  },
+  {
+   "id": "s16",
+   "x": 0.6569,
+   "y": 0.6157,
+   "scale": 0.69,
+   "depth": 2,
+   "surface": "water",
+   "region": "stream",
+   "area": "in the stream",
+   "relations": [
+    {
+     "type": "in",
+     "anchor": "stream"
+    }
+   ],
+   "accepts": [
+    "water"
+   ],
+   "tone": "blue"
+  },
+  {
+   "id": "s17",
+   "x": 0.8328,
+   "y": 0.6821,
+   "scale": 0.72,
+   "depth": 2,
+   "surface": "water",
+   "region": "stream",
+   "area": "in the stream",
+   "relations": [
+    {
+     "type": "in",
+     "anchor": "stream"
+    }
+   ],
+   "accepts": [
+    "water"
+   ],
+   "tone": "blue"
+  },
+  {
+   "id": "s18",
+   "x": 0.5871,
+   "y": 0.5781,
+   "scale": 0.68,
+   "depth": 2,
+   "surface": "water",
+   "region": "stream",
+   "area": "in the stream",
+   "relations": [
+    {
+     "type": "in",
+     "anchor": "stream"
+    }
+   ],
+   "accepts": [
+    "water"
+   ],
+   "tone": "blue"
+  },
+  {
+   "id": "s19",
+   "x": 0.9278,
+   "y": 0.7152,
+   "scale": 0.74,
+   "depth": 2,
+   "surface": "water",
+   "region": "stream",
+   "area": "in the stream",
+   "relations": [
+    {
+     "type": "in",
+     "anchor": "stream"
+    }
+   ],
+   "accepts": [
+    "water"
+   ],
+   "tone": "blue"
+  },
+  {
+   "id": "s20",
+   "x": 0.7134,
+   "y": 0.6282,
+   "scale": 0.7,
+   "depth": 2,
+   "surface": "water",
+   "region": "stream",
+   "area": "in the stream",
+   "relations": [
+    {
+     "type": "in",
+     "anchor": "stream"
+    }
+   ],
+   "accepts": [
+    "water"
+   ],
+   "tone": "blue"
+  },
+  {
+   "id": "s21",
+   "x": 0.6701,
+   "y": 0.6173,
+   "scale": 0.66,
+   "depth": 2,
+   "surface": "ground",
+   "region": "log",
+   "area": "on the log bridge",
+   "relations": [
+    {
+     "type": "on",
+     "anchor": "log"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s22",
+   "x": 0.6978,
+   "y": 0.6046,
+   "scale": 0.66,
+   "depth": 2,
+   "surface": "ground",
+   "region": "log",
+   "area": "on the log bridge",
+   "relations": [
+    {
+     "type": "on",
+     "anchor": "log"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s23",
+   "x": 0.2964,
+   "y": 0.5551,
+   "scale": 0.71,
+   "depth": 2,
+   "surface": "ground",
+   "region": "floor-back-left",
+   "area": "by the big tree",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "bigtree"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ],
+   "tone": "green"
+  },
+  {
+   "id": "s24",
+   "x": 0.2927,
+   "y": 0.5067,
+   "scale": 0.67,
+   "depth": 2,
+   "surface": "ground",
+   "region": "floor-back-left",
+   "area": "by the big tree",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "bigtree"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ],
+   "tone": "green"
+  },
+  {
+   "id": "s25",
+   "x": 0.3707,
+   "y": 0.5663,
+   "scale": 0.72,
+   "depth": 2,
+   "surface": "ground",
+   "region": "floor-back-left",
+   "area": "by the big tree",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "bigtree"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ],
+   "tone": "green"
+  },
+  {
+   "id": "s26",
+   "x": 0.2396,
+   "y": 0.5164,
+   "scale": 0.68,
+   "depth": 2,
+   "surface": "ground",
+   "region": "floor-back-left",
+   "area": "by the big tree",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "bigtree"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ],
+   "tone": "green"
+  },
+  {
+   "id": "s27",
+   "x": 0.2099,
+   "y": 0.5495,
+   "scale": 0.71,
+   "depth": 2,
+   "surface": "ground",
+   "region": "floor-back-left",
+   "area": "by the big tree",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "bigtree"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ],
+   "tone": "green"
+  },
+  {
+   "id": "s28",
+   "x": 0.3632,
+   "y": 0.493,
+   "scale": 0.66,
+   "depth": 2,
+   "surface": "ground",
+   "region": "floor-back-left",
+   "area": "by the big tree",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "bigtree"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ],
+   "tone": "green"
+  },
+  {
+   "id": "s29",
+   "x": 0.6599,
+   "y": 0.5252,
+   "scale": 0.66,
+   "depth": 2,
+   "surface": "ground",
+   "region": "floor-back-right",
+   "area": "under the tree house",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "treehouse"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ],
+   "tone": "green"
+  },
+  {
+   "id": "s30",
+   "x": 0.6474,
+   "y": 0.4925,
+   "scale": 0.64,
+   "depth": 2,
+   "surface": "ground",
+   "region": "floor-back-right",
+   "area": "under the tree house",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "treehouse"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ],
+   "tone": "green"
+  },
+  {
+   "id": "s31",
+   "x": 0.7355,
+   "y": 0.5049,
+   "scale": 0.65,
+   "depth": 2,
+   "surface": "ground",
+   "region": "floor-back-right",
+   "area": "under the tree house",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "treehouse"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ],
+   "tone": "green"
+  },
+  {
+   "id": "s32",
+   "x": 0.4331,
+   "y": 0.6383,
+   "scale": 0.77,
+   "depth": 3,
+   "surface": "ground",
+   "region": "floor-mid",
+   "area": "by the stream",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "stream"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ],
+   "tone": "green"
+  },
+  {
+   "id": "s33",
+   "x": 0.4814,
+   "y": 0.7099,
+   "scale": 0.81,
+   "depth": 3,
+   "surface": "ground",
+   "region": "floor-mid",
+   "area": "by the stream",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "stream"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ],
+   "tone": "green"
+  },
+  {
+   "id": "s34",
+   "x": 0.3045,
+   "y": 0.6842,
+   "scale": 0.8,
+   "depth": 3,
+   "surface": "ground",
+   "region": "floor-mid",
+   "area": "by the stream",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "stream"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ],
+   "tone": "green"
+  },
+  {
+   "id": "s35",
+   "x": 0.3523,
+   "y": 0.7347,
+   "scale": 0.82,
+   "depth": 3,
+   "surface": "ground",
+   "region": "floor-mid",
+   "area": "by the stream",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "stream"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ],
+   "tone": "green"
+  },
+  {
+   "id": "s36",
+   "x": 0.5001,
+   "y": 0.6291,
+   "scale": 0.77,
+   "depth": 3,
+   "surface": "ground",
+   "region": "floor-mid",
+   "area": "by the stream",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "stream"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ],
+   "tone": "green"
+  },
+  {
+   "id": "s37",
+   "x": 0.6153,
+   "y": 0.7193,
+   "scale": 0.81,
+   "depth": 3,
+   "surface": "ground",
+   "region": "floor-mid",
+   "area": "by the stream",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "stream"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ],
+   "tone": "green"
+  },
+  {
+   "id": "s38",
+   "x": 0.3402,
+   "y": 0.6161,
+   "scale": 0.76,
+   "depth": 3,
+   "surface": "ground",
+   "region": "floor-mid",
+   "area": "by the stream",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "stream"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ],
+   "tone": "green"
+  },
+  {
+   "id": "s39",
+   "x": 0.388,
+   "y": 0.674,
+   "scale": 0.79,
+   "depth": 3,
+   "surface": "ground",
+   "region": "floor-mid",
+   "area": "by the stream",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "stream"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ],
+   "tone": "green"
+  },
+  {
+   "id": "s40",
+   "x": 0.2864,
+   "y": 0.735,
+   "scale": 0.82,
+   "depth": 3,
+   "surface": "ground",
+   "region": "floor-mid",
+   "area": "by the stream",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "stream"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ],
+   "tone": "green"
+  },
+  {
+   "id": "s41",
+   "x": 0.9454,
+   "y": 0.8109,
+   "scale": 0.87,
+   "depth": 3,
+   "surface": "ground",
+   "region": "floor-right",
+   "area": "by the stream",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "stream"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ],
+   "tone": "green"
+  },
+  {
+   "id": "s42",
+   "x": 0.7429,
+   "y": 0.837,
+   "scale": 0.88,
+   "depth": 3,
+   "surface": "ground",
+   "region": "floor-right",
+   "area": "by the stream",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "stream"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ],
+   "tone": "green"
+  },
+  {
+   "id": "s43",
+   "x": 0.8284,
+   "y": 0.8359,
+   "scale": 0.88,
+   "depth": 3,
+   "surface": "ground",
+   "region": "floor-right",
+   "area": "by the stream",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "stream"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ],
+   "tone": "green"
+  },
+  {
+   "id": "s44",
+   "x": 0.88,
+   "y": 0.8193,
+   "scale": 0.87,
+   "depth": 3,
+   "surface": "ground",
+   "region": "floor-right",
+   "area": "by the stream",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "stream"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ],
+   "tone": "green"
+  },
+  {
+   "id": "s45",
+   "x": 0.3058,
+   "y": 0.8528,
+   "scale": 0.89,
+   "depth": 3,
+   "surface": "ground",
+   "region": "between",
+   "area": "between the stump and the rock",
+   "relations": [
+    {
+     "type": "between",
+     "anchor": "stump",
+     "anchor2": "rock"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s46",
+   "x": 0.4775,
+   "y": 0.8312,
+   "scale": 0.88,
+   "depth": 3,
+   "surface": "ground",
+   "region": "between",
+   "area": "between the stump and the rock",
+   "relations": [
+    {
+     "type": "between",
+     "anchor": "stump",
+     "anchor2": "rock"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s47",
+   "x": 0.4182,
+   "y": 0.8509,
+   "scale": 0.89,
+   "depth": 3,
+   "surface": "ground",
+   "region": "between",
+   "area": "between the stump and the rock",
+   "relations": [
+    {
+     "type": "between",
+     "anchor": "stump",
+     "anchor2": "rock"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s48",
+   "x": 0.6818,
+   "y": 0.9804,
+   "scale": 1.05,
+   "depth": 4,
+   "surface": "ground",
+   "region": "front",
+   "area": "at the front",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "rock"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ],
+   "tone": "green"
+  },
+  {
+   "id": "s49",
+   "x": 0.7392,
+   "y": 0.9499,
+   "scale": 1.03,
+   "depth": 4,
+   "surface": "ground",
+   "region": "front",
+   "area": "at the front",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "rock"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ],
+   "tone": "green"
+  },
+  {
+   "id": "s50",
+   "x": 0.3664,
+   "y": 0.9628,
+   "scale": 1.04,
+   "depth": 4,
+   "surface": "ground",
+   "region": "front",
+   "area": "at the front",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "rock"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ],
+   "tone": "green"
+  },
+  {
+   "id": "s51",
+   "x": 0.8104,
+   "y": 0.9472,
+   "scale": 1.03,
+   "depth": 4,
+   "surface": "ground",
+   "region": "front",
+   "area": "at the front",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "rock"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ],
+   "tone": "green"
+  },
+  {
+   "id": "s52",
+   "x": 0.8764,
+   "y": 0.9207,
+   "scale": 1.01,
+   "depth": 4,
+   "surface": "ground",
+   "region": "front",
+   "area": "at the front",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "rock"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ],
+   "tone": "green"
+  },
+  {
+   "id": "s53",
+   "x": 0.9518,
+   "y": 0.9257,
+   "scale": 1.02,
+   "depth": 4,
+   "surface": "ground",
+   "region": "front",
+   "area": "at the front",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "rock"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ],
+   "tone": "green"
+  },
+  {
+   "id": "s54",
+   "x": 0.5304,
+   "y": 0.9136,
+   "scale": 1.01,
+   "depth": 4,
+   "surface": "ground",
+   "region": "front",
+   "area": "at the front",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "rock"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ],
+   "tone": "green"
+  },
+  {
+   "id": "s55",
+   "x": 0.4403,
+   "y": 0.9287,
+   "scale": 1.02,
+   "depth": 4,
+   "surface": "ground",
+   "region": "front",
+   "area": "at the front",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "rock"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ],
+   "tone": "green"
+  },
+  {
+   "id": "s56",
+   "x": 0.1246,
+   "y": 0.8162,
+   "scale": 0.86,
+   "depth": 3,
+   "surface": "ground",
+   "region": "behind-stump",
+   "area": "behind the tree stump",
+   "relations": [
+    {
+     "type": "behind",
+     "anchor": "stump"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s57",
+   "x": 0.1691,
+   "y": 0.7976,
+   "scale": 0.86,
+   "depth": 3,
+   "surface": "ground",
+   "region": "behind-stump",
+   "area": "behind the tree stump",
+   "relations": [
+    {
+     "type": "behind",
+     "anchor": "stump"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s58",
+   "x": 0.1422,
+   "y": 0.8017,
+   "scale": 0.86,
+   "depth": 3,
+   "surface": "ground",
+   "region": "behind-stump",
+   "area": "behind the tree stump",
+   "relations": [
+    {
+     "type": "behind",
+     "anchor": "stump"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s59",
+   "x": 0.1689,
+   "y": 0.812,
+   "scale": 0.86,
+   "depth": 3,
+   "surface": "ground",
+   "region": "behind-stump",
+   "area": "behind the tree stump",
+   "relations": [
+    {
+     "type": "behind",
+     "anchor": "stump"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s60",
+   "x": 0.1877,
+   "y": 0.7654,
+   "scale": 0.86,
+   "depth": 3,
+   "surface": "ground",
+   "region": "behind-stump",
+   "area": "behind the tree stump",
+   "relations": [
+    {
+     "type": "behind",
+     "anchor": "stump"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s61",
+   "x": 0.227,
+   "y": 0.7673,
+   "scale": 0.86,
+   "depth": 3,
+   "surface": "ground",
+   "region": "behind-stump",
+   "area": "behind the tree stump",
+   "relations": [
+    {
+     "type": "behind",
+     "anchor": "stump"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s62",
+   "x": 0.139,
+   "y": 0.825,
+   "scale": 0.86,
+   "depth": 3,
+   "surface": "ground",
+   "region": "behind-stump",
+   "area": "behind the tree stump",
+   "relations": [
+    {
+     "type": "behind",
+     "anchor": "stump"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s63",
+   "x": 0.2229,
+   "y": 0.8224,
+   "scale": 0.86,
+   "depth": 3,
+   "surface": "ground",
+   "region": "behind-stump",
+   "area": "behind the tree stump",
+   "relations": [
+    {
+     "type": "behind",
+     "anchor": "stump"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s64",
+   "x": 0.1948,
+   "y": 0.7889,
+   "scale": 0.86,
+   "depth": 3,
+   "surface": "ground",
+   "region": "behind-stump",
+   "area": "behind the tree stump",
+   "relations": [
+    {
+     "type": "behind",
+     "anchor": "stump"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s65",
+   "x": 0.2437,
+   "y": 0.7773,
+   "scale": 0.86,
+   "depth": 3,
+   "surface": "ground",
+   "region": "behind-stump",
+   "area": "behind the tree stump",
+   "relations": [
+    {
+     "type": "behind",
+     "anchor": "stump"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  }
+ ],
+ "zones": [
+  {
+   "id": "sky",
+   "surface": "sky",
+   "depth": 1,
+   "scale": [
+    0.7,
+    0.7
+   ],
+   "area": "in the sky",
+   "relations": [
+    {
+     "type": "in",
+     "anchor": "sky"
+    }
+   ],
+   "poly": [
+    [
+     0.2928,
+     0.1465
+    ],
+    [
+     0.6955,
+     0.1465
+    ],
+    [
+     0.6955,
+     0.2051
+    ],
+    [
+     0.2928,
+     0.2051
+    ]
+   ]
+  },
+  {
+   "id": "branch",
+   "surface": "tree",
+   "depth": 1,
+   "scale": [
+    0.62,
+    0.62
+   ],
+   "area": "on the big branch",
+   "relations": [
+    {
+     "type": "on",
+     "anchor": "bigtree"
+    }
+   ],
+   "poly": [
+    [
+     0.1574,
+     0.2441
+    ],
+    [
+     0.2562,
+     0.2441
+    ],
+    [
+     0.2562,
+     0.2471
+    ],
+    [
+     0.1574,
+     0.2471
+    ]
+   ]
+  },
+  {
+   "id": "midtree",
+   "surface": "tree",
+   "depth": 1,
+   "scale": [
+    0.58,
+    0.6
+   ],
+   "area": "in the tree",
+   "relations": [
+    {
+     "type": "in",
+     "anchor": "midtree"
+    }
+   ],
+   "tone": "green",
+   "poly": [
+    [
+     0.6625,
+     0.2637
+    ],
+    [
+     0.6598,
+     0.2773
+    ],
+    [
+     0.652,
+     0.2895
+    ],
+    [
+     0.6399,
+     0.2992
+    ],
+    [
+     0.6246,
+     0.3055
+    ],
+    [
+     0.6076,
+     0.3076
+    ],
+    [
+     0.5906,
+     0.3055
+    ],
+    [
+     0.5753,
+     0.2992
+    ],
+    [
+     0.5632,
+     0.2895
+    ],
+    [
+     0.5554,
+     0.2773
+    ],
+    [
+     0.5527,
+     0.2637
+    ],
+    [
+     0.5554,
+     0.2501
+    ],
+    [
+     0.5632,
+     0.2378
+    ],
+    [
+     0.5753,
+     0.2281
+    ],
+    [
+     0.5906,
+     0.2219
+    ],
+    [
+     0.6076,
+     0.2197
+    ],
+    [
+     0.6246,
+     0.2219
+    ],
+    [
+     0.6399,
+     0.2281
+    ],
+    [
+     0.652,
+     0.2378
+    ],
+    [
+     0.6598,
+     0.2501
+    ]
+   ]
+  },
+  {
+   "id": "treehouse",
+   "surface": "shelf",
+   "depth": 1,
+   "scale": [
+    0.58,
+    0.58
+   ],
+   "area": "at the tree house",
+   "relations": [
+    {
+     "type": "in",
+     "anchor": "treehouse"
+    }
+   ],
+   "poly": [
+    [
+     0.765,
+     0.3105
+    ],
+    [
+     0.9078,
+     0.3105
+    ],
+    [
+     0.9078,
+     0.3125
+    ],
+    [
+     0.765,
+     0.3125
+    ]
+   ]
+  },
+  {
+   "id": "stream",
+   "surface": "water",
+   "depth": 2,
+   "scale": [
+    0.66,
+    0.74
+   ],
+   "area": "in the stream",
+   "relations": [
+    {
+     "type": "in",
+     "anchor": "stream"
+    }
+   ],
+   "tone": "blue",
+   "poly": [
+    [
+     0.5051,
+     0.542
+    ],
+    [
+     0.6955,
+     0.6152
+    ],
+    [
+     0.8968,
+     0.7031
+    ],
+    [
+     0.9517,
+     0.7227
+    ],
+    [
+     0.8602,
+     0.7031
+    ],
+    [
+     0.6772,
+     0.6299
+    ],
+    [
+     0.5124,
+     0.5566
+    ]
+   ]
+  },
+  {
+   "id": "log",
+   "surface": "ground",
+   "depth": 2,
+   "scale": [
+    0.66,
+    0.66
+   ],
+   "area": "on the log bridge",
+   "relations": [
+    {
+     "type": "on",
+     "anchor": "log"
+    }
+   ],
+   "poly": [
+    [
+     0.6662,
+     0.6191
+    ],
+    [
+     0.7284,
+     0.5889
+    ],
+    [
+     0.7291,
+     0.5908
+    ],
+    [
+     0.6669,
+     0.6211
+    ]
+   ]
+  },
+  {
+   "id": "floor-back-left",
+   "surface": "ground",
+   "depth": 2,
+   "scale": [
+    0.66,
+    0.72
+   ],
+   "area": "by the big tree",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "bigtree"
+    }
+   ],
+   "tone": "green",
+   "poly": [
+    [
+     0.1757,
+     0.4883
+    ],
+    [
+     0.3953,
+     0.4883
+    ],
+    [
+     0.3953,
+     0.5664
+    ],
+    [
+     0.1757,
+     0.5664
+    ]
+   ]
+  },
+  {
+   "id": "floor-back-right",
+   "surface": "ground",
+   "depth": 2,
+   "scale": [
+    0.64,
+    0.66
+   ],
+   "area": "under the tree house",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "treehouse"
+    }
+   ],
+   "tone": "green",
+   "poly": [
+    [
+     0.6442,
+     0.4834
+    ],
+    [
+     0.754,
+     0.4834
+    ],
+    [
+     0.754,
+     0.5273
+    ],
+    [
+     0.6442,
+     0.5273
+    ]
+   ]
+  },
+  {
+   "id": "floor-mid",
+   "surface": "ground",
+   "depth": 3,
+   "scale": [
+    0.76,
+    0.84
+   ],
+   "area": "by the stream",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "stream"
+    }
+   ],
+   "tone": "green",
+   "poly": [
+    [
+     0.2855,
+     0.6055
+    ],
+    [
+     0.4941,
+     0.6055
+    ],
+    [
+     0.6515,
+     0.6934
+    ],
+    [
+     0.6515,
+     0.7813
+    ],
+    [
+     0.2855,
+     0.7813
+    ]
+   ]
+  },
+  {
+   "id": "floor-right",
+   "surface": "ground",
+   "depth": 3,
+   "scale": [
+    0.86,
+    0.9
+   ],
+   "area": "by the stream",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "stream"
+    }
+   ],
+   "tone": "green",
+   "poly": [
+    [
+     0.7138,
+     0.8008
+    ],
+    [
+     0.97,
+     0.8008
+    ],
+    [
+     0.97,
+     0.8691
+    ],
+    [
+     0.7138,
+     0.8691
+    ]
+   ]
+  },
+  {
+   "id": "between",
+   "surface": "ground",
+   "depth": 3,
+   "scale": [
+    0.88,
+    0.9
+   ],
+   "area": "between the stump and the rock",
+   "relations": [
+    {
+     "type": "between",
+     "anchor": "stump",
+     "anchor2": "rock"
+    }
+   ],
+   "poly": [
+    [
+     0.3001,
+     0.8252
+    ],
+    [
+     0.5234,
+     0.8252
+    ],
+    [
+     0.5234,
+     0.8691
+    ],
+    [
+     0.3001,
+     0.8691
+    ]
+   ]
+  },
+  {
+   "id": "front",
+   "surface": "ground",
+   "depth": 4,
+   "scale": [
+    1,
+    1.05
+   ],
+   "area": "at the front",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "rock"
+    }
+   ],
+   "tone": "green",
+   "poly": [
+    [
+     0.3001,
+     0.8984
+    ],
+    [
+     0.97,
+     0.8984
+    ],
+    [
+     0.97,
+     0.9814
+    ],
+    [
+     0.3001,
+     0.9814
+    ]
+   ]
+  }
+ ],
+ "anchors": [
+  {
+   "id": "bigtree",
+   "x": 0.0915,
+   "y": 0.3418,
+   "names": {
+    "en": "the big tree",
+    "zh": "大樹",
+    "ja": "おおきな き"
+   }
+  },
+  {
+   "id": "midtree",
+   "x": 0.6076,
+   "y": 0.2734,
+   "names": {
+    "en": "the little tree",
+    "zh": "小樹",
+    "ja": "ちいさな き"
+   }
+  },
+  {
+   "id": "treehouse",
+   "x": 0.8382,
+   "y": 0.2539,
+   "names": {
+    "en": "the tree house",
+    "zh": "樹屋",
+    "ja": "ツリーハウス"
+   }
+  },
+  {
+   "id": "stream",
+   "x": 0.6955,
+   "y": 0.6299,
+   "names": {
+    "en": "the stream",
+    "zh": "小溪",
+    "ja": "おがわ"
+   }
+  },
+  {
+   "id": "log",
+   "x": 0.6991,
+   "y": 0.6152,
+   "names": {
+    "en": "the log bridge",
+    "zh": "獨木橋",
+    "ja": "まるきばし"
+   }
+  },
+  {
+   "id": "stump",
+   "x": 0.1867,
+   "y": 0.8594,
+   "names": {
+    "en": "the tree stump",
+    "zh": "樹樁",
+    "ja": "きりかぶ"
+   }
+  },
+  {
+   "id": "rock",
+   "x": 0.604,
+   "y": 0.8447,
+   "names": {
+    "en": "the mossy rock",
+    "zh": "大石頭",
+    "ja": "こけの いわ"
+   }
+  },
+  {
+   "id": "sky",
+   "x": 0.4941,
+   "y": 0.1758,
+   "names": {
+    "en": "the sky",
+    "zh": "天空",
+    "ja": "そら"
+   }
+  }
+ ]
+}

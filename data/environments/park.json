@@ -1,0 +1,2160 @@
+{
+ "id": "park",
+ "names": {
+  "en": "Park",
+  "zh": "公園",
+  "ja": "こうえん"
+ },
+ "variants": [
+  "day",
+  "sunset",
+  "snow"
+ ],
+ "size": [
+  2732,
+  2048
+ ],
+ "mood": "#CFE8B8",
+ "front": {
+  "depth": 3,
+  "shapes": [
+   [
+    [
+     0.7906,
+     0.8301
+    ],
+    [
+     0.9663,
+     0.8301
+    ],
+    [
+     0.9736,
+     0.957
+    ],
+    [
+     0.7833,
+     0.957
+    ]
+   ]
+  ]
+ },
+ "slots": [
+  {
+   "id": "s1",
+   "x": 0.6925,
+   "y": 0.2325,
+   "scale": 0.78,
+   "depth": 1,
+   "surface": "sky",
+   "region": "sky",
+   "area": "in the sky",
+   "relations": [
+    {
+     "type": "in",
+     "anchor": "sky"
+    }
+   ],
+   "accepts": [
+    "sky"
+   ]
+  },
+  {
+   "id": "s2",
+   "x": 0.7847,
+   "y": 0.1171,
+   "scale": 0.77,
+   "depth": 1,
+   "surface": "sky",
+   "region": "sky",
+   "area": "in the sky",
+   "relations": [
+    {
+     "type": "in",
+     "anchor": "sky"
+    }
+   ],
+   "accepts": [
+    "sky"
+   ]
+  },
+  {
+   "id": "s3",
+   "x": 0.1203,
+   "y": 0.1094,
+   "scale": 0.77,
+   "depth": 1,
+   "surface": "sky",
+   "region": "sky",
+   "area": "in the sky",
+   "relations": [
+    {
+     "type": "in",
+     "anchor": "sky"
+    }
+   ],
+   "accepts": [
+    "sky"
+   ]
+  },
+  {
+   "id": "s4",
+   "x": 0.284,
+   "y": 0.1215,
+   "scale": 0.77,
+   "depth": 1,
+   "surface": "sky",
+   "region": "sky",
+   "area": "in the sky",
+   "relations": [
+    {
+     "type": "in",
+     "anchor": "sky"
+    }
+   ],
+   "accepts": [
+    "sky"
+   ]
+  },
+  {
+   "id": "s5",
+   "x": 0.3931,
+   "y": 0.2198,
+   "scale": 0.78,
+   "depth": 1,
+   "surface": "sky",
+   "region": "sky",
+   "area": "in the sky",
+   "relations": [
+    {
+     "type": "in",
+     "anchor": "sky"
+    }
+   ],
+   "accepts": [
+    "sky"
+   ]
+  },
+  {
+   "id": "s6",
+   "x": 0.5421,
+   "y": 0.1467,
+   "scale": 0.77,
+   "depth": 1,
+   "surface": "sky",
+   "region": "sky",
+   "area": "in the sky",
+   "relations": [
+    {
+     "type": "in",
+     "anchor": "sky"
+    }
+   ],
+   "accepts": [
+    "sky"
+   ]
+  },
+  {
+   "id": "s7",
+   "x": 0.63,
+   "y": 0.1806,
+   "scale": 0.77,
+   "depth": 1,
+   "surface": "sky",
+   "region": "sky",
+   "area": "in the sky",
+   "relations": [
+    {
+     "type": "in",
+     "anchor": "sky"
+    }
+   ],
+   "accepts": [
+    "sky"
+   ]
+  },
+  {
+   "id": "s8",
+   "x": 0.5979,
+   "y": 0.3383,
+   "scale": 0.61,
+   "depth": 1,
+   "surface": "tree",
+   "region": "tree",
+   "area": "in the big tree",
+   "relations": [
+    {
+     "type": "in",
+     "anchor": "tree"
+    }
+   ],
+   "accepts": [
+    "tree"
+   ],
+   "tone": "green"
+  },
+  {
+   "id": "s9",
+   "x": 0.6642,
+   "y": 0.3688,
+   "scale": 0.61,
+   "depth": 1,
+   "surface": "tree",
+   "region": "tree",
+   "area": "in the big tree",
+   "relations": [
+    {
+     "type": "in",
+     "anchor": "tree"
+    }
+   ],
+   "accepts": [
+    "tree"
+   ],
+   "tone": "green"
+  },
+  {
+   "id": "s10",
+   "x": 0.6382,
+   "y": 0.3962,
+   "scale": 0.62,
+   "depth": 1,
+   "surface": "tree",
+   "region": "tree",
+   "area": "in the big tree",
+   "relations": [
+    {
+     "type": "in",
+     "anchor": "tree"
+    }
+   ],
+   "accepts": [
+    "tree"
+   ],
+   "tone": "green"
+  },
+  {
+   "id": "s11",
+   "x": 0.6185,
+   "y": 0.3019,
+   "scale": 0.6,
+   "depth": 1,
+   "surface": "tree",
+   "region": "tree",
+   "area": "in the big tree",
+   "relations": [
+    {
+     "type": "in",
+     "anchor": "tree"
+    }
+   ],
+   "accepts": [
+    "tree"
+   ],
+   "tone": "green"
+  },
+  {
+   "id": "s12",
+   "x": 0.234,
+   "y": 0.584,
+   "scale": 0.72,
+   "depth": 2,
+   "surface": "ground",
+   "region": "slide",
+   "area": "by the slide",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "slide"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ],
+   "tone": "green"
+  },
+  {
+   "id": "s13",
+   "x": 0.0918,
+   "y": 0.5942,
+   "scale": 0.73,
+   "depth": 2,
+   "surface": "ground",
+   "region": "slide",
+   "area": "by the slide",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "slide"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ],
+   "tone": "green"
+  },
+  {
+   "id": "s14",
+   "x": 0.2994,
+   "y": 0.5908,
+   "scale": 0.73,
+   "depth": 2,
+   "surface": "ground",
+   "region": "slide",
+   "area": "by the slide",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "slide"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ],
+   "tone": "green"
+  },
+  {
+   "id": "s15",
+   "x": 0.1646,
+   "y": 0.5971,
+   "scale": 0.73,
+   "depth": 2,
+   "surface": "ground",
+   "region": "slide",
+   "area": "by the slide",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "slide"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ],
+   "tone": "green"
+  },
+  {
+   "id": "s16",
+   "x": 0.3425,
+   "y": 0.6103,
+   "scale": 0.74,
+   "depth": 2,
+   "surface": "ground",
+   "region": "slide",
+   "area": "by the slide",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "slide"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ],
+   "tone": "green"
+  },
+  {
+   "id": "s17",
+   "x": 0.4043,
+   "y": 0.4831,
+   "scale": 0.62,
+   "depth": 2,
+   "surface": "bench",
+   "region": "swing1",
+   "area": "on a swing",
+   "relations": [
+    {
+     "type": "on",
+     "anchor": "swings"
+    }
+   ],
+   "accepts": [
+    "bench"
+   ]
+  },
+  {
+   "id": "s18",
+   "x": 0.4717,
+   "y": 0.4839,
+   "scale": 0.62,
+   "depth": 2,
+   "surface": "bench",
+   "region": "swing2",
+   "area": "on a swing",
+   "relations": [
+    {
+     "type": "on",
+     "anchor": "swings"
+    }
+   ],
+   "accepts": [
+    "bench"
+   ]
+  },
+  {
+   "id": "s19",
+   "x": 0.4602,
+   "y": 0.5757,
+   "scale": 0.72,
+   "depth": 2,
+   "surface": "ground",
+   "region": "under-swings",
+   "area": "under the swings",
+   "relations": [
+    {
+     "type": "under",
+     "anchor": "swings"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ],
+   "tone": "green"
+  },
+  {
+   "id": "s20",
+   "x": 0.3792,
+   "y": 0.5917,
+   "scale": 0.73,
+   "depth": 2,
+   "surface": "ground",
+   "region": "under-swings",
+   "area": "under the swings",
+   "relations": [
+    {
+     "type": "under",
+     "anchor": "swings"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ],
+   "tone": "green"
+  },
+  {
+   "id": "s21",
+   "x": 0.4999,
+   "y": 0.5976,
+   "scale": 0.74,
+   "depth": 2,
+   "surface": "ground",
+   "region": "under-swings",
+   "area": "under the swings",
+   "relations": [
+    {
+     "type": "under",
+     "anchor": "swings"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ],
+   "tone": "green"
+  },
+  {
+   "id": "s22",
+   "x": 0.8435,
+   "y": 0.5936,
+   "scale": 0.7,
+   "depth": 2,
+   "surface": "water",
+   "region": "pond",
+   "area": "in the fountain pond",
+   "relations": [
+    {
+     "type": "in",
+     "anchor": "pond"
+    }
+   ],
+   "accepts": [
+    "water"
+   ],
+   "tone": "blue"
+  },
+  {
+   "id": "s23",
+   "x": 0.7856,
+   "y": 0.5716,
+   "scale": 0.69,
+   "depth": 2,
+   "surface": "water",
+   "region": "pond",
+   "area": "in the fountain pond",
+   "relations": [
+    {
+     "type": "in",
+     "anchor": "pond"
+    }
+   ],
+   "accepts": [
+    "water"
+   ],
+   "tone": "blue"
+  },
+  {
+   "id": "s24",
+   "x": 0.8773,
+   "y": 0.5733,
+   "scale": 0.69,
+   "depth": 2,
+   "surface": "water",
+   "region": "pond",
+   "area": "in the fountain pond",
+   "relations": [
+    {
+     "type": "in",
+     "anchor": "pond"
+    }
+   ],
+   "accepts": [
+    "water"
+   ],
+   "tone": "blue"
+  },
+  {
+   "id": "s25",
+   "x": 0.8409,
+   "y": 0.5525,
+   "scale": 0.68,
+   "depth": 2,
+   "surface": "water",
+   "region": "pond",
+   "area": "in the fountain pond",
+   "relations": [
+    {
+     "type": "in",
+     "anchor": "pond"
+    }
+   ],
+   "accepts": [
+    "water"
+   ],
+   "tone": "blue"
+  },
+  {
+   "id": "s26",
+   "x": 0.728,
+   "y": 0.632,
+   "scale": 0.76,
+   "depth": 2,
+   "surface": "ground",
+   "region": "lawn-back",
+   "area": "by the fountain",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "pond"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ],
+   "tone": "green"
+  },
+  {
+   "id": "s27",
+   "x": 0.9131,
+   "y": 0.6388,
+   "scale": 0.77,
+   "depth": 2,
+   "surface": "ground",
+   "region": "lawn-back",
+   "area": "by the fountain",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "pond"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ],
+   "tone": "green"
+  },
+  {
+   "id": "s28",
+   "x": 0.8354,
+   "y": 0.6382,
+   "scale": 0.76,
+   "depth": 2,
+   "surface": "ground",
+   "region": "lawn-back",
+   "area": "by the fountain",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "pond"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ],
+   "tone": "green"
+  },
+  {
+   "id": "s29",
+   "x": 0.6758,
+   "y": 0.6577,
+   "scale": 0.78,
+   "depth": 2,
+   "surface": "ground",
+   "region": "lawn-back",
+   "area": "by the fountain",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "pond"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ],
+   "tone": "green"
+  },
+  {
+   "id": "s30",
+   "x": 0.5941,
+   "y": 0.6513,
+   "scale": 0.77,
+   "depth": 2,
+   "surface": "ground",
+   "region": "lawn-back",
+   "area": "by the fountain",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "pond"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ],
+   "tone": "green"
+  },
+  {
+   "id": "s31",
+   "x": 0.2028,
+   "y": 0.6687,
+   "scale": 0.81,
+   "depth": 3,
+   "surface": "ground",
+   "region": "lawn-mid",
+   "area": "on the grass",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "swings"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ],
+   "tone": "green"
+  },
+  {
+   "id": "s32",
+   "x": 0.3483,
+   "y": 0.6902,
+   "scale": 0.83,
+   "depth": 3,
+   "surface": "ground",
+   "region": "lawn-mid",
+   "area": "on the grass",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "swings"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ],
+   "tone": "green"
+  },
+  {
+   "id": "s33",
+   "x": 0.2699,
+   "y": 0.6643,
+   "scale": 0.81,
+   "depth": 3,
+   "surface": "ground",
+   "region": "lawn-mid",
+   "area": "on the grass",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "swings"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ],
+   "tone": "green"
+  },
+  {
+   "id": "s34",
+   "x": 0.1156,
+   "y": 0.695,
+   "scale": 0.83,
+   "depth": 3,
+   "surface": "ground",
+   "region": "lawn-mid",
+   "area": "on the grass",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "swings"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ],
+   "tone": "green"
+  },
+  {
+   "id": "s35",
+   "x": 0.4097,
+   "y": 0.6847,
+   "scale": 0.82,
+   "depth": 3,
+   "surface": "ground",
+   "region": "lawn-mid",
+   "area": "on the grass",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "swings"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ],
+   "tone": "green"
+  },
+  {
+   "id": "s36",
+   "x": 0.4653,
+   "y": 0.7119,
+   "scale": 0.84,
+   "depth": 3,
+   "surface": "ground",
+   "region": "lawn-mid",
+   "area": "on the grass",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "swings"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ],
+   "tone": "green"
+  },
+  {
+   "id": "s37",
+   "x": 0.3607,
+   "y": 0.7629,
+   "scale": 0.84,
+   "depth": 3,
+   "surface": "bench",
+   "region": "bench",
+   "area": "on the bench",
+   "relations": [
+    {
+     "type": "on",
+     "anchor": "bench"
+    }
+   ],
+   "accepts": [
+    "bench"
+   ]
+  },
+  {
+   "id": "s38",
+   "x": 0.3102,
+   "y": 0.7631,
+   "scale": 0.84,
+   "depth": 3,
+   "surface": "bench",
+   "region": "bench",
+   "area": "on the bench",
+   "relations": [
+    {
+     "type": "on",
+     "anchor": "bench"
+    }
+   ],
+   "accepts": [
+    "bench"
+   ]
+  },
+  {
+   "id": "s39",
+   "x": 0.2684,
+   "y": 0.7641,
+   "scale": 0.84,
+   "depth": 3,
+   "surface": "bench",
+   "region": "bench",
+   "area": "on the bench",
+   "relations": [
+    {
+     "type": "on",
+     "anchor": "bench"
+    }
+   ],
+   "accepts": [
+    "bench"
+   ]
+  },
+  {
+   "id": "s40",
+   "x": 0.5497,
+   "y": 0.7887,
+   "scale": 0.9,
+   "depth": 3,
+   "surface": "ground",
+   "region": "sandbox",
+   "area": "in the sandbox",
+   "relations": [
+    {
+     "type": "in",
+     "anchor": "sandbox"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ],
+   "tone": "yellow"
+  },
+  {
+   "id": "s41",
+   "x": 0.6854,
+   "y": 0.7593,
+   "scale": 0.88,
+   "depth": 3,
+   "surface": "ground",
+   "region": "sandbox",
+   "area": "in the sandbox",
+   "relations": [
+    {
+     "type": "in",
+     "anchor": "sandbox"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ],
+   "tone": "yellow"
+  },
+  {
+   "id": "s42",
+   "x": 0.6287,
+   "y": 0.7665,
+   "scale": 0.88,
+   "depth": 3,
+   "surface": "ground",
+   "region": "sandbox",
+   "area": "in the sandbox",
+   "relations": [
+    {
+     "type": "in",
+     "anchor": "sandbox"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ],
+   "tone": "yellow"
+  },
+  {
+   "id": "s43",
+   "x": 0.576,
+   "y": 0.7484,
+   "scale": 0.87,
+   "depth": 3,
+   "surface": "ground",
+   "region": "sandbox",
+   "area": "in the sandbox",
+   "relations": [
+    {
+     "type": "in",
+     "anchor": "sandbox"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ],
+   "tone": "yellow"
+  },
+  {
+   "id": "s44",
+   "x": 0.6508,
+   "y": 0.7276,
+   "scale": 0.86,
+   "depth": 3,
+   "surface": "ground",
+   "region": "sandbox",
+   "area": "in the sandbox",
+   "relations": [
+    {
+     "type": "in",
+     "anchor": "sandbox"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ],
+   "tone": "yellow"
+  },
+  {
+   "id": "s45",
+   "x": 0.4453,
+   "y": 0.7927,
+   "scale": 0.91,
+   "depth": 3,
+   "surface": "ground",
+   "region": "between",
+   "area": "between the bench and the sandbox",
+   "relations": [
+    {
+     "type": "between",
+     "anchor": "bench",
+     "anchor2": "sandbox"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ],
+   "tone": "green"
+  },
+  {
+   "id": "s46",
+   "x": 0.5066,
+   "y": 0.8036,
+   "scale": 0.91,
+   "depth": 3,
+   "surface": "ground",
+   "region": "between",
+   "area": "between the bench and the sandbox",
+   "relations": [
+    {
+     "type": "between",
+     "anchor": "bench",
+     "anchor2": "sandbox"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ],
+   "tone": "green"
+  },
+  {
+   "id": "s47",
+   "x": 0.4016,
+   "y": 0.8244,
+   "scale": 0.92,
+   "depth": 3,
+   "surface": "ground",
+   "region": "between",
+   "area": "between the bench and the sandbox",
+   "relations": [
+    {
+     "type": "between",
+     "anchor": "bench",
+     "anchor2": "sandbox"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ],
+   "tone": "green"
+  },
+  {
+   "id": "s48",
+   "x": 0.4948,
+   "y": 0.899,
+   "scale": 0.93,
+   "depth": 4,
+   "surface": "table",
+   "region": "blanket",
+   "area": "on the picnic blanket",
+   "relations": [
+    {
+     "type": "on",
+     "anchor": "blanket"
+    }
+   ],
+   "accepts": [
+    "table"
+   ],
+   "tone": "red"
+  },
+  {
+   "id": "s49",
+   "x": 0.3894,
+   "y": 0.8659,
+   "scale": 0.91,
+   "depth": 4,
+   "surface": "table",
+   "region": "blanket",
+   "area": "on the picnic blanket",
+   "relations": [
+    {
+     "type": "on",
+     "anchor": "blanket"
+    }
+   ],
+   "accepts": [
+    "table"
+   ],
+   "tone": "red"
+  },
+  {
+   "id": "s50",
+   "x": 0.4395,
+   "y": 0.8969,
+   "scale": 0.93,
+   "depth": 4,
+   "surface": "table",
+   "region": "blanket",
+   "area": "on the picnic blanket",
+   "relations": [
+    {
+     "type": "on",
+     "anchor": "blanket"
+    }
+   ],
+   "accepts": [
+    "table"
+   ],
+   "tone": "red"
+  },
+  {
+   "id": "s51",
+   "x": 0.5485,
+   "y": 0.8661,
+   "scale": 0.91,
+   "depth": 4,
+   "surface": "table",
+   "region": "blanket",
+   "area": "on the picnic blanket",
+   "relations": [
+    {
+     "type": "on",
+     "anchor": "blanket"
+    }
+   ],
+   "accepts": [
+    "table"
+   ],
+   "tone": "red"
+  },
+  {
+   "id": "s52",
+   "x": 0.4699,
+   "y": 0.8606,
+   "scale": 0.9,
+   "depth": 4,
+   "surface": "table",
+   "region": "blanket",
+   "area": "on the picnic blanket",
+   "relations": [
+    {
+     "type": "on",
+     "anchor": "blanket"
+    }
+   ],
+   "accepts": [
+    "table"
+   ],
+   "tone": "red"
+  },
+  {
+   "id": "s53",
+   "x": 0.0498,
+   "y": 0.9244,
+   "scale": 1.01,
+   "depth": 4,
+   "surface": "ground",
+   "region": "front-left",
+   "area": "at the front",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "blanket"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ],
+   "tone": "green"
+  },
+  {
+   "id": "s54",
+   "x": 0.166,
+   "y": 0.9314,
+   "scale": 1.01,
+   "depth": 4,
+   "surface": "ground",
+   "region": "front-left",
+   "area": "at the front",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "blanket"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ],
+   "tone": "green"
+  },
+  {
+   "id": "s55",
+   "x": 0.2316,
+   "y": 0.9526,
+   "scale": 1.03,
+   "depth": 4,
+   "surface": "ground",
+   "region": "front-left",
+   "area": "at the front",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "blanket"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ],
+   "tone": "green"
+  },
+  {
+   "id": "s56",
+   "x": 0.3225,
+   "y": 0.9264,
+   "scale": 1.01,
+   "depth": 4,
+   "surface": "ground",
+   "region": "front-left",
+   "area": "at the front",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "blanket"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ],
+   "tone": "green"
+  },
+  {
+   "id": "s57",
+   "x": 0.0387,
+   "y": 0.9813,
+   "scale": 1.05,
+   "depth": 4,
+   "surface": "ground",
+   "region": "front-left",
+   "area": "at the front",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "blanket"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ],
+   "tone": "green"
+  },
+  {
+   "id": "s58",
+   "x": 0.7026,
+   "y": 0.9491,
+   "scale": 1.02,
+   "depth": 4,
+   "surface": "ground",
+   "region": "front-right",
+   "area": "at the front",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "bush"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ],
+   "tone": "green"
+  },
+  {
+   "id": "s59",
+   "x": 0.5959,
+   "y": 0.9512,
+   "scale": 1.03,
+   "depth": 4,
+   "surface": "ground",
+   "region": "front-right",
+   "area": "at the front",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "bush"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ],
+   "tone": "green"
+  },
+  {
+   "id": "s60",
+   "x": 0.648,
+   "y": 0.9184,
+   "scale": 1,
+   "depth": 4,
+   "surface": "ground",
+   "region": "front-right",
+   "area": "at the front",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "bush"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ],
+   "tone": "green"
+  },
+  {
+   "id": "s61",
+   "x": 0.8793,
+   "y": 0.8251,
+   "scale": 0.88,
+   "depth": 3,
+   "surface": "ground",
+   "region": "behind-bush",
+   "area": "behind the bush",
+   "relations": [
+    {
+     "type": "behind",
+     "anchor": "bush"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s62",
+   "x": 0.8244,
+   "y": 0.8603,
+   "scale": 0.88,
+   "depth": 3,
+   "surface": "ground",
+   "region": "behind-bush",
+   "area": "behind the bush",
+   "relations": [
+    {
+     "type": "behind",
+     "anchor": "bush"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s63",
+   "x": 0.8664,
+   "y": 0.8472,
+   "scale": 0.88,
+   "depth": 3,
+   "surface": "ground",
+   "region": "behind-bush",
+   "area": "behind the bush",
+   "relations": [
+    {
+     "type": "behind",
+     "anchor": "bush"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s64",
+   "x": 0.8955,
+   "y": 0.8184,
+   "scale": 0.88,
+   "depth": 3,
+   "surface": "ground",
+   "region": "behind-bush",
+   "area": "behind the bush",
+   "relations": [
+    {
+     "type": "behind",
+     "anchor": "bush"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s65",
+   "x": 0.9412,
+   "y": 0.8049,
+   "scale": 0.88,
+   "depth": 3,
+   "surface": "ground",
+   "region": "behind-bush",
+   "area": "behind the bush",
+   "relations": [
+    {
+     "type": "behind",
+     "anchor": "bush"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s66",
+   "x": 0.931,
+   "y": 0.8477,
+   "scale": 0.88,
+   "depth": 3,
+   "surface": "ground",
+   "region": "behind-bush",
+   "area": "behind the bush",
+   "relations": [
+    {
+     "type": "behind",
+     "anchor": "bush"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s67",
+   "x": 0.9212,
+   "y": 0.8124,
+   "scale": 0.88,
+   "depth": 3,
+   "surface": "ground",
+   "region": "behind-bush",
+   "area": "behind the bush",
+   "relations": [
+    {
+     "type": "behind",
+     "anchor": "bush"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s68",
+   "x": 0.9015,
+   "y": 0.8386,
+   "scale": 0.88,
+   "depth": 3,
+   "surface": "ground",
+   "region": "behind-bush",
+   "area": "behind the bush",
+   "relations": [
+    {
+     "type": "behind",
+     "anchor": "bush"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s69",
+   "x": 0.8326,
+   "y": 0.8317,
+   "scale": 0.88,
+   "depth": 3,
+   "surface": "ground",
+   "region": "behind-bush",
+   "area": "behind the bush",
+   "relations": [
+    {
+     "type": "behind",
+     "anchor": "bush"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s70",
+   "x": 0.9316,
+   "y": 0.83,
+   "scale": 0.88,
+   "depth": 3,
+   "surface": "ground",
+   "region": "behind-bush",
+   "area": "behind the bush",
+   "relations": [
+    {
+     "type": "behind",
+     "anchor": "bush"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  }
+ ],
+ "zones": [
+  {
+   "id": "sky",
+   "surface": "sky",
+   "depth": 1,
+   "scale": [
+    0.76,
+    0.78
+   ],
+   "area": "in the sky",
+   "relations": [
+    {
+     "type": "in",
+     "anchor": "sky"
+    }
+   ],
+   "poly": [
+    [
+     0.0549,
+     0.0488
+    ],
+    [
+     0.9334,
+     0.0488
+    ],
+    [
+     0.9334,
+     0.2539
+    ],
+    [
+     0.0549,
+     0.2539
+    ]
+   ]
+  },
+  {
+   "id": "tree",
+   "surface": "tree",
+   "depth": 1,
+   "scale": [
+    0.6,
+    0.62
+   ],
+   "area": "in the big tree",
+   "relations": [
+    {
+     "type": "in",
+     "anchor": "tree"
+    }
+   ],
+   "tone": "green",
+   "poly": [
+    [
+     0.6845,
+     0.3516
+    ],
+    [
+     0.6814,
+     0.3682
+    ],
+    [
+     0.6726,
+     0.3831
+    ],
+    [
+     0.6588,
+     0.395
+    ],
+    [
+     0.6415,
+     0.4026
+    ],
+    [
+     0.6223,
+     0.4053
+    ],
+    [
+     0.603,
+     0.4026
+    ],
+    [
+     0.5857,
+     0.395
+    ],
+    [
+     0.5719,
+     0.3831
+    ],
+    [
+     0.5631,
+     0.3682
+    ],
+    [
+     0.56,
+     0.3516
+    ],
+    [
+     0.5631,
+     0.335
+    ],
+    [
+     0.5719,
+     0.32
+    ],
+    [
+     0.5857,
+     0.3081
+    ],
+    [
+     0.603,
+     0.3005
+    ],
+    [
+     0.6223,
+     0.2979
+    ],
+    [
+     0.6415,
+     0.3005
+    ],
+    [
+     0.6588,
+     0.3081
+    ],
+    [
+     0.6726,
+     0.32
+    ],
+    [
+     0.6814,
+     0.335
+    ]
+   ]
+  },
+  {
+   "id": "slide",
+   "surface": "ground",
+   "depth": 2,
+   "scale": [
+    0.72,
+    0.74
+   ],
+   "area": "by the slide",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "slide"
+    }
+   ],
+   "tone": "green",
+   "poly": [
+    [
+     0.0586,
+     0.5762
+    ],
+    [
+     0.3441,
+     0.5762
+    ],
+    [
+     0.3441,
+     0.6104
+    ],
+    [
+     0.0586,
+     0.6104
+    ]
+   ]
+  },
+  {
+   "id": "swing1",
+   "surface": "bench",
+   "depth": 2,
+   "scale": [
+    0.62,
+    0.62
+   ],
+   "area": "on a swing",
+   "relations": [
+    {
+     "type": "on",
+     "anchor": "swings"
+    }
+   ],
+   "poly": [
+    [
+     0.399,
+     0.4824
+    ],
+    [
+     0.4063,
+     0.4824
+    ],
+    [
+     0.4063,
+     0.4844
+    ],
+    [
+     0.399,
+     0.4844
+    ]
+   ]
+  },
+  {
+   "id": "swing2",
+   "surface": "bench",
+   "depth": 2,
+   "scale": [
+    0.62,
+    0.62
+   ],
+   "area": "on a swing",
+   "relations": [
+    {
+     "type": "on",
+     "anchor": "swings"
+    }
+   ],
+   "poly": [
+    [
+     0.4685,
+     0.4824
+    ],
+    [
+     0.4758,
+     0.4824
+    ],
+    [
+     0.4758,
+     0.4844
+    ],
+    [
+     0.4685,
+     0.4844
+    ]
+   ]
+  },
+  {
+   "id": "under-swings",
+   "surface": "ground",
+   "depth": 2,
+   "scale": [
+    0.72,
+    0.74
+   ],
+   "area": "under the swings",
+   "relations": [
+    {
+     "type": "under",
+     "anchor": "swings"
+    }
+   ],
+   "tone": "green",
+   "poly": [
+    [
+     0.3697,
+     0.5713
+    ],
+    [
+     0.5051,
+     0.5713
+    ],
+    [
+     0.5051,
+     0.6006
+    ],
+    [
+     0.3697,
+     0.6006
+    ]
+   ]
+  },
+  {
+   "id": "pond",
+   "surface": "water",
+   "depth": 2,
+   "scale": [
+    0.68,
+    0.7
+   ],
+   "area": "in the fountain pond",
+   "relations": [
+    {
+     "type": "in",
+     "anchor": "pond"
+    }
+   ],
+   "tone": "blue",
+   "poly": [
+    [
+     0.937,
+     0.5713
+    ],
+    [
+     0.9324,
+     0.5803
+    ],
+    [
+     0.9189,
+     0.5885
+    ],
+    [
+     0.8978,
+     0.595
+    ],
+    [
+     0.8713,
+     0.5992
+    ],
+    [
+     0.8125,
+     0.5992
+    ],
+    [
+     0.7859,
+     0.595
+    ],
+    [
+     0.7649,
+     0.5885
+    ],
+    [
+     0.7514,
+     0.5803
+    ],
+    [
+     0.7467,
+     0.5713
+    ],
+    [
+     0.7514,
+     0.5622
+    ],
+    [
+     0.7649,
+     0.5541
+    ],
+    [
+     0.7859,
+     0.5476
+    ],
+    [
+     0.8125,
+     0.5434
+    ],
+    [
+     0.8713,
+     0.5434
+    ],
+    [
+     0.8978,
+     0.5476
+    ],
+    [
+     0.9189,
+     0.5541
+    ],
+    [
+     0.9324,
+     0.5622
+    ]
+   ]
+  },
+  {
+   "id": "lawn-back",
+   "surface": "ground",
+   "depth": 2,
+   "scale": [
+    0.76,
+    0.78
+   ],
+   "area": "by the fountain",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "pond"
+    }
+   ],
+   "tone": "green",
+   "poly": [
+    [
+     0.5344,
+     0.6299
+    ],
+    [
+     0.959,
+     0.6299
+    ],
+    [
+     0.959,
+     0.6641
+    ],
+    [
+     0.5344,
+     0.6641
+    ]
+   ]
+  },
+  {
+   "id": "lawn-mid",
+   "surface": "ground",
+   "depth": 3,
+   "scale": [
+    0.8,
+    0.84
+   ],
+   "area": "on the grass",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "swings"
+    }
+   ],
+   "tone": "green",
+   "poly": [
+    [
+     0.0366,
+     0.6494
+    ],
+    [
+     0.5051,
+     0.6494
+    ],
+    [
+     0.5051,
+     0.7129
+    ],
+    [
+     0.0366,
+     0.7129
+    ]
+   ]
+  },
+  {
+   "id": "bench",
+   "surface": "bench",
+   "depth": 3,
+   "scale": [
+    0.84,
+    0.84
+   ],
+   "area": "on the bench",
+   "relations": [
+    {
+     "type": "on",
+     "anchor": "bench"
+    }
+   ],
+   "poly": [
+    [
+     0.2672,
+     0.7627
+    ],
+    [
+     0.377,
+     0.7627
+    ],
+    [
+     0.377,
+     0.7646
+    ],
+    [
+     0.2672,
+     0.7646
+    ]
+   ]
+  },
+  {
+   "id": "sandbox",
+   "surface": "ground",
+   "depth": 3,
+   "scale": [
+    0.86,
+    0.9
+   ],
+   "area": "in the sandbox",
+   "relations": [
+    {
+     "type": "in",
+     "anchor": "sandbox"
+    }
+   ],
+   "tone": "yellow",
+   "poly": [
+    [
+     0.5454,
+     0.7275
+    ],
+    [
+     0.7174,
+     0.7275
+    ],
+    [
+     0.7174,
+     0.791
+    ],
+    [
+     0.5454,
+     0.791
+    ]
+   ]
+  },
+  {
+   "id": "between",
+   "surface": "ground",
+   "depth": 3,
+   "scale": [
+    0.9,
+    0.92
+   ],
+   "area": "between the bench and the sandbox",
+   "relations": [
+    {
+     "type": "between",
+     "anchor": "bench",
+     "anchor2": "sandbox"
+    }
+   ],
+   "tone": "green",
+   "poly": [
+    [
+     0.399,
+     0.7764
+    ],
+    [
+     0.5124,
+     0.7764
+    ],
+    [
+     0.5124,
+     0.8252
+    ],
+    [
+     0.399,
+     0.8252
+    ]
+   ]
+  },
+  {
+   "id": "blanket",
+   "surface": "table",
+   "depth": 4,
+   "scale": [
+    0.9,
+    0.94
+   ],
+   "area": "on the picnic blanket",
+   "relations": [
+    {
+     "type": "on",
+     "anchor": "blanket"
+    }
+   ],
+   "tone": "red",
+   "poly": [
+    [
+     0.366,
+     0.8594
+    ],
+    [
+     0.549,
+     0.8594
+    ],
+    [
+     0.549,
+     0.9082
+    ],
+    [
+     0.366,
+     0.9082
+    ]
+   ]
+  },
+  {
+   "id": "front-left",
+   "surface": "ground",
+   "depth": 4,
+   "scale": [
+    1,
+    1.05
+   ],
+   "area": "at the front",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "blanket"
+    }
+   ],
+   "tone": "green",
+   "poly": [
+    [
+     0.0366,
+     0.918
+    ],
+    [
+     0.3294,
+     0.918
+    ],
+    [
+     0.3294,
+     0.9814
+    ],
+    [
+     0.0366,
+     0.9814
+    ]
+   ]
+  },
+  {
+   "id": "front-right",
+   "surface": "ground",
+   "depth": 4,
+   "scale": [
+    1,
+    1.05
+   ],
+   "area": "at the front",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "bush"
+    }
+   ],
+   "tone": "green",
+   "poly": [
+    [
+     0.593,
+     0.918
+    ],
+    [
+     0.7613,
+     0.918
+    ],
+    [
+     0.7613,
+     0.9814
+    ],
+    [
+     0.593,
+     0.9814
+    ]
+   ]
+  }
+ ],
+ "anchors": [
+  {
+   "id": "slide",
+   "x": 0.205,
+   "y": 0.4395,
+   "names": {
+    "en": "the slide",
+    "zh": "溜滑梯",
+    "ja": "すべりだい"
+   }
+  },
+  {
+   "id": "swings",
+   "x": 0.4374,
+   "y": 0.4395,
+   "names": {
+    "en": "the swings",
+    "zh": "盪鞦韆",
+    "ja": "ブランコ"
+   }
+  },
+  {
+   "id": "tree",
+   "x": 0.6223,
+   "y": 0.3613,
+   "names": {
+    "en": "the big tree",
+    "zh": "大樹",
+    "ja": "おおきな き"
+   }
+  },
+  {
+   "id": "pond",
+   "x": 0.8419,
+   "y": 0.5664,
+   "names": {
+    "en": "the fountain",
+    "zh": "噴水池",
+    "ja": "ふんすい"
+   }
+  },
+  {
+   "id": "bench",
+   "x": 0.3221,
+   "y": 0.7617,
+   "names": {
+    "en": "the bench",
+    "zh": "長椅子",
+    "ja": "ベンチ"
+   }
+  },
+  {
+   "id": "sandbox",
+   "x": 0.6314,
+   "y": 0.7568,
+   "names": {
+    "en": "the sandbox",
+    "zh": "沙坑",
+    "ja": "すなば"
+   }
+  },
+  {
+   "id": "blanket",
+   "x": 0.4575,
+   "y": 0.8789,
+   "names": {
+    "en": "the picnic blanket",
+    "zh": "野餐墊",
+    "ja": "レジャーシート"
+   }
+  },
+  {
+   "id": "bush",
+   "x": 0.8785,
+   "y": 0.8887,
+   "names": {
+    "en": "the bush",
+    "zh": "樹叢",
+    "ja": "しげみ"
+   }
+  },
+  {
+   "id": "sky",
+   "x": 0.4758,
+   "y": 0.1465,
+   "names": {
+    "en": "the sky",
+    "zh": "天空",
+    "ja": "そら"
+   }
+  }
+ ]
+}

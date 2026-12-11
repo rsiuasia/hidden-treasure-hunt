@@ -3,56 +3,7 @@
 // Run: node tools/art-src/scenes.mjs        (dev tool, never loaded by the game)
 import { write, dk, lt, rng, cloud } from './common.mjs';
 
-const W = 2732, H = 2048;
-const svgOpen = (defs) => `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}"><defs>${defs}</defs><g stroke-linejoin="round" stroke-linecap="round">`;
-const svgClose = '</g></svg>\n';
-const lg = (id, stops, x2 = 0, y2 = 1) => `<linearGradient id="${id}" x1="0" y1="0" x2="${x2}" y2="${y2}">${stops.map(([o, c, a = 1]) => `<stop offset="${o}" stop-color="${c}" stop-opacity="${a}"/>`).join('')}</linearGradient>`;
-const rg = (id, stops) => `<radialGradient id="${id}">${stops.map(([o, c, a = 1]) => `<stop offset="${o}" stop-color="${c}" stop-opacity="${a}"/>`).join('')}</radialGradient>`;
-const pp = (c, w = 6) => `fill="${c}" stroke="${dk(c, 0.22)}" stroke-width="${w}"`;
-const ell = (cx, cy, rx, ry, n = 20) => Array.from({ length: n }, (_, i) => [cx + Math.cos(i / n * 2 * Math.PI) * rx, cy + Math.sin(i / n * 2 * Math.PI) * ry]);
-const rect = (x0, y0, x1, y1) => [[x0, y0], [x1, y0], [x1, y1], [x0, y1]];
-const stars = (r, n, y1) => Array.from({ length: n }, () => `<circle cx="${(r() * W).toFixed(0)}" cy="${(r() * y1).toFixed(0)}" r="${(2 + r() * 4).toFixed(1)}" fill="#FFF6D0" opacity="${(0.5 + r() * 0.5).toFixed(2)}"/>`).join('');
-
-// ───────────────────────── slot sampling ─────────────────────────
-function inPoly(x, y, poly) {
-  let ins = false;
-  for (let i = 0, j = poly.length - 1; i < poly.length; j = i++) {
-    const [xi, yi] = poly[i], [xj, yj] = poly[j];
-    if ((yi > y) !== (yj > y) && x < ((xj - xi) * (y - yi)) / (yj - yi) + xi) ins = !ins;
-  }
-  return ins;
-}
-function buildData(env, regions, anchors, seed) {
-  const r = rng(seed);
-  const slots = [], zones = [];
-  let k = 0;
-  for (const reg of regions) {
-    const xs = reg.poly.map(p => p[0]), ys = reg.poly.map(p => p[1]);
-    const [x0, x1, y0, y1] = [Math.min(...xs), Math.max(...xs), Math.min(...ys), Math.max(...ys)];
-    const scaleAt = (y) => { const t = y1 > y0 ? (y - y0) / (y1 - y0) : 0.5; return +(reg.scale[0] + (reg.scale[1] - reg.scale[0]) * t).toFixed(2); };
-    const pts = [];
-    for (let tries = 0; tries < 4000 && pts.length < reg.n; tries++) {
-      const x = x0 + r() * (x1 - x0), y = y0 + r() * (y1 - y0);
-      if (!inPoly(x, y, reg.poly)) continue;
-      const minD = (reg.gap || 170) * scaleAt(y);
-      if (pts.some(p => Math.hypot(p[0] - x, (p[1] - y) * 1.6) < minD)) continue;
-      pts.push([x, y]);
-    }
-    for (const [x, y] of pts) {
-      k++;
-      slots.push({
-        id: `s${k}`, x: +(x / W).toFixed(4), y: +(y / H).toFixed(4), scale: scaleAt(y), depth: reg.depth,
-        surface: reg.surface, region: reg.id, area: reg.area,
-        relations: [{ type: reg.rel, anchor: reg.anchor }],
-        accepts: [reg.surface],
-      });
-    }
-    zones.push({ id: reg.id, surface: reg.surface, depth: reg.depth, scale: reg.scale, area: reg.area,
-      relations: [{ type: reg.rel, anchor: reg.anchor }],
-      poly: reg.poly.map(([x, y]) => [+(x / W).toFixed(4), +(y / H).toFixed(4)]) });
-  }
-  return { slots, zones, anchors: anchors.map(a => ({ ...a, x: +(a.x / W).toFixed(4), y: +(a.y / H).toFixed(4) })) };
-}
+import { W, H, svgOpen, svgClose, lg, rg, pp, ell, rect, stars, buildData, writeEnv } from './scene-kit.mjs';
 
 // ───────────────────────── 1. Dim sum restaurant ─────────────────────────
 const TABLES = [
@@ -322,9 +273,4 @@ const ENVS = [
   { id: 'beach', names: { en: 'Beach', zh: '海邊', ja: 'うみ' }, variants: ['morning', 'sunset', 'night'], draw: beach, data: beachData, mood: '#BFE6EA' },
   { id: 'hokkaido', names: { en: 'Snowy Village', zh: '北海道雪村', ja: 'ゆきの むら' }, variants: ['day', 'dusk', 'night'], draw: hokkaido, data: hokkaidoData, mood: '#DCE8F6' },
 ];
-for (const e of ENVS) {
-  for (const v of e.variants) write(`art/scenes/${e.id}/${v}.svg`, e.draw(v));
-  const d = e.data();
-  write(`data/environments/${e.id}.json`, JSON.stringify({ id: e.id, names: e.names, variants: e.variants, size: [W, H], mood: e.mood, ...d }, null, 1) + '\n');
-  console.log(e.id, 'slots', d.slots.length, 'zones', d.zones.length);
-}
+for (const e of ENVS) writeEnv(e);
