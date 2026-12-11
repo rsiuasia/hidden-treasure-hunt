@@ -1,0 +1,16 @@
+{
+  "name": "Hidden Treasure Hunt",
+  "short_name": "Treasure",
+  "description": "A seek-and-find picture game for little explorers.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#4A86E8",
+  "theme_color": "#4A86E8",
+  "icons": [
+    { "src": "./icons/apple-touch-icon.png", "sizes": "180x180", "type": "image/png" },
+    { "src": "./icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "./icons/icon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}

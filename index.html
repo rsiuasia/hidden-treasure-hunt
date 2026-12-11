@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Treasure">
+<meta name="theme-color" content="#4A86E8">
+<title>Hidden Treasure Hunt</title>
+<link rel="manifest" href="./manifest.json">
+<link rel="apple-touch-icon" href="./icons/apple-touch-icon.png">
+<link rel="icon" href="./icons/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="./style.css">
+</head>
+<body>
+<div id="app">
+
+  <!-- Title: tap to start (unlocks speech + audio on iOS) -->
+  <section class="screen active" id="screen-title">
+    <div class="sky-bg"><div class="cloud c1"></div><div class="cloud c2"></div><div class="cloud c3"></div></div>
+    <div class="title-wrap">
+      <h1 class="logo">Hidden Treasure Hunt</h1>
+      <p class="logo-sub">尋寶大冒險 · たからさがし</p>
+      <button class="chest-btn" id="startBtn" aria-label="Start">
+        <img src="./art/ui/chest.svg" alt="" draggable="false">
+        <span class="tap-hint">▶</span>
+      </button>
+    </div>
+    <img class="title-mascot" src="./art/ui/xiaoli.svg" alt="" draggable="false">
+  </section>
+
+  <!-- Treasure map -->
+  <section class="screen" id="screen-map">
+    <div class="sky-bg sea"></div>
+    <header class="topbar">
+      <button class="round home" data-home aria-label="Home">🏠</button>
+      <div class="avatars" id="avatars"></div>
+      <div class="pill stars-pill">⭐ <span id="starCount">0</span></div>
+      <button class="round resume" id="resumeBtn" aria-label="Keep playing" hidden>▶</button>
+      <div class="flags" id="flags"></div>
+      <button class="round gear" id="gearBtn" aria-label="Grown-up settings (hold)">⚙️</button>
+      <button class="round exit" data-exit aria-label="Exit (hold)">✖<i class="hold-ring"></i></button>
+    </header>
+    <div class="islands" id="islands"></div>
+  </section>
+
+  <!-- Level: 10 pictures -->
+  <section class="screen" id="screen-level">
+    <div class="sky-bg"></div>
+    <header class="topbar">
+      <button class="round home" data-home aria-label="Home">🏠</button>
+      <div class="level-badge" id="levelBadge"></div>
+      <div class="spacer"></div>
+      <button class="round exit" data-exit aria-label="Exit (hold)">✖<i class="hold-ring"></i></button>
+    </header>
+    <div class="pics" id="pics"></div>
+  </section>
+
+  <!-- Hunt -->
+  <section class="screen" id="screen-hunt">
+    <div class="viewport" id="viewport"></div>
+    <header class="topbar floating">
+      <button class="round home" data-home aria-label="Home">🏠</button>
+      <button class="round hint" id="hintBtn" aria-label="Hint"><img src="./art/ui/xiaoli.svg" alt="" draggable="false"></button>
+      <button class="round" id="sayBtn" aria-label="Say it again">🔊</button>
+      <button class="round" id="zoomOutBtn" aria-label="Zoom out">⤢</button>
+      <div class="spacer"></div>
+      <button class="round exit" data-exit aria-label="Exit (hold)">✖<i class="hold-ring"></i></button>
+    </header>
+    <div class="tray" id="tray"></div>
+    <button class="round big next-float" id="exploreNext" aria-label="Next">▶</button>
+    <img class="peek" id="peek" src="./art/ui/xiaoli.svg" alt="" draggable="false">
+    <div class="sheet" id="doneSheet">
+      <div class="sheet-stars" id="doneStars"></div>
+      <div class="sheet-found" id="doneFound"></div>
+      <div class="sheet-buttons">
+        <button class="pillbtn" id="doneExplore" aria-label="Explore">🔍</button>
+        <button class="pillbtn primary" id="doneNext" aria-label="Next">▶</button>
+        <button class="pillbtn" data-home aria-label="Home">🏠</button>
+      </div>
+    </div>
+    <div class="celebrate" id="celebrate"><img src="./art/ui/chest-open.svg" alt=""><div class="big-num" id="celebrateNum"></div></div>
+  </section>
+
+  <!-- Rest screen -->
+  <section class="screen" id="screen-rest">
+    <div class="sky-bg night"><div class="cloud c1"></div><div class="cloud c2"></div></div>
+    <div class="rest-wrap">
+      <div class="sleep-cloud"><img src="./art/ui/xiaoli-sleep.svg" alt="" draggable="false"><span class="zzz">z<span>z</span><span>z</span></span></div>
+      <button class="round huge" id="backBtn" aria-label="Come back">▶</button>
+    </div>
+  </section>
+
+  <!-- Grown-up settings -->
+  <div class="overlay" id="settings" hidden>
+    <div class="panel">
+      <h2 data-ui="settings"></h2>
+      <label><span data-ui="language"></span> <select id="setLang"></select></label>
+      <label><span data-ui="voiceSpeed"></span> <input type="range" id="setRate" min="0.6" max="1.1" step="0.05"></label>
+      <label><input type="checkbox" id="setSound"> <span data-ui="sound"></span></label>
+      <label><input type="checkbox" id="setLittle"> <span data-ui="little"></span></label>
+      <label><input type="checkbox" id="setUnlock"> <span data-ui="unlockAll"></span></label>
+      <div class="stats" id="stats"></div>
+      <div class="panel-buttons">
+        <button class="pillbtn danger" id="resetBtn"><span data-ui="reset"></span><i class="hold-ring"></i></button>
+        <button class="pillbtn primary" id="closeSettings" data-ui="close"></button>
+      </div>
+    </div>
+  </div>
+</div>
+<script type="module" src="./js/main.js"></script>
+</body>
+</html>
