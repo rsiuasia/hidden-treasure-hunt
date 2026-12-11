@@ -3,7 +3,9 @@
 // Shared by the game (js/hunt.js) and the validator (tools/validate.mjs).
 import { makeRng, clamp, lerp, pointInPoly } from './util.js';
 
-const PLACEMENT_TAGS = ['ground', 'table', 'shelf', 'water', 'sky', 'roof', 'ice', 'sill', 'tank'];
+const PLACEMENT_TAGS = ['ground', 'table', 'shelf', 'water', 'sky', 'roof', 'ice', 'sill', 'tank', 'underwater', 'tree', 'bench'];
+export const SIZE_FACTOR = { big: 1.45, small: 0.65 };
+const MIN_TARGET_W = 45; // scene px: even thin things stay tappable and visible at 4× zoom
 
 /** Resolve a difficulty value that may be a number or a [first, last] ramp over pictures 1–10. */
 export function ramp(v, index, count = 10) {
@@ -25,19 +27,30 @@ export function hitShape(p, obj) {
 
 const inEllipse = (x, y, e) => ((x - e.cx) / e.rx) ** 2 + ((y - e.cy) / e.ry) ** 2 <= 1;
 
-/** Fraction (0..1) of p's hit ellipse not covered by placements drawn in front of it. */
-export function visibleFraction(p, all, objects) {
+/** The environment's foreground layer (things can hide behind it) in scene pixels, or null. */
+export function frontLayer(env) {
+  if (!env.front) return null;
+  const [W, H] = env.size;
+  return { z: env.front.depth * 10000 + 9999.5, shapes: env.front.shapes.map(s => s.map(([x, y]) => [x * W, y * H])) };
+}
+
+/** Fraction (0..1) of p's hit ellipse not covered by placements (or the foreground layer) drawn in front of it. */
+export function visibleFraction(p, all, objects, front = null) {
   const e = hitShape(p, objects[p.id]);
-  const front = all.filter(q => q !== p && q.z > p.z).map(q => hitShape(q, objects[q.id]));
+  const ahead = all.filter(q => q !== p && q.z > p.z).map(q => hitShape(q, objects[q.id]));
+  const shapes = front && front.z > p.z ? front.shapes : [];
   let total = 0, seen = 0;
   for (let i = -3; i <= 3; i++) for (let j = -3; j <= 3; j++) {
     const x = e.cx + (i / 3.5) * e.rx, y = e.cy + (j / 3.5) * e.ry;
     if (!inEllipse(x, y, e)) continue;
     total++;
-    if (!front.some(f => inEllipse(x, y, f))) seen++;
+    if (!ahead.some(f => inEllipse(x, y, f)) && !shapes.some(sh => pointInPoly(x, y, sh))) seen++;
   }
   return total ? seen / total : 1;
 }
+
+/** Does a slot/zone relation satisfy a task relation? */
+export const relMatches = (r, want) => r.type === want.type && r.anchor === want.anchor && (r.anchor2 || null) === (want.anchor2 || null);
 
 /** Circle-approx overlap amount between two placements: 0 = apart, 1 = same centre. */
 function overlap(a, b, objects) {
@@ -52,17 +65,17 @@ const meaningTags = (o) => o.categories.filter(c => !PLACEMENT_TAGS.includes(c))
 const accepts = (slotOrZone, o) => placeTags(o).some(t => (slotOrZone.accepts || [slotOrZone.surface]).includes(t));
 
 /** Do two tasks describe the same findable identity? */
-export function taskKey(t) { return `${t.find}|${t.color || ''}|${t.relation ? t.relation.type + ':' + t.relation.anchor : ''}`; }
+export function taskKey(t) { return `${t.find}|${t.color || ''}|${t.size || ''}|${t.relation ? t.relation.type + ':' + t.relation.anchor + ':' + (t.relation.anchor2 || '') : ''}`; }
 
 /**
  * @param {object} a
- * @param {object} a.picture   { env, variant, seed, tasks:[{find,count?,color?,relation?}], coin? }
+ * @param {object} a.picture   { env, variant, seed, tasks:[{find,count?,color?,size?,relation?}], coin? }
  * @param {object} a.level     level json (difficulty, tray)
  * @param {number} a.index     picture index 0..9
  * @param {object} a.objects   id → object
  * @param {object} a.env       environment json
  * @param {object} [a.opts]    { little: bool, sizeMul, fillerMul }
- * @returns {{ placements: object[], tasks: object[], size: [number, number], warnings: string[] }}
+ * @returns {{ placements: object[], tasks: object[], size: [number, number], front: object|null, warnings: string[] }}
  */
 export function generatePicture({ picture, level, index, objects, env, opts = {} }) {
   const [W, H] = env.size;
@@ -85,6 +98,7 @@ export function generatePicture({ picture, level, index, objects, env, opts = {}
   const placements = [];
   const slots = env.slots.map(s => ({ ...s, px: s.x * W, py: s.y * H, used: false }));
   const zones = (env.zones || []).map(z => ({ ...z, pts: z.poly.map(([x, y]) => [x * W, y * H]) }));
+  const front = frontLayer(env);
   let uid = 0;
 
   const make = (o, x, y, slotScale, depth, extra) => {
@@ -101,11 +115,19 @@ export function generatePicture({ picture, level, index, objects, env, opts = {}
     if (!o) { warnings.push(`unknown object ${task.find}`); return; }
     targetIds.add(o.id);
     const placedHere = [];
+    const badSlots = new Set();
     for (let k = 0; k < task.count; k++) {
-      let cands = slots.filter(s => !s.used && accepts(s, o));
-      if (task.relation) cands = cands.filter(s => (s.relations || []).some(r => r.type === task.relation.type && r.anchor === task.relation.anchor));
+      let cands = slots.filter(s => !s.used && accepts(s, o) && !badSlots.has(s.id));
+      if (task.relation) cands = cands.filter(s => (s.relations || []).some(r => relMatches(r, task.relation)));
       // keep targets apart from each other
-      cands = cands.filter(s => placements.every(q => Math.hypot(q.x - s.px, q.y - s.py) > (q.w + o.baseSize * W * scale) * 0.55));
+      const sizeK = SIZE_FACTOR[task.size] || 1;
+      cands = cands.filter(s => placements.every(q => Math.hypot(q.x - s.px, q.y - s.py) > (q.w + o.baseSize * W * scale * sizeK) * 0.55));
+      // the foreground layer may hide a target only as much as this level allows ("behind" must hide a bit)
+      if (front) cands = cands.filter(s => {
+        const probe = { id: o.id, x: s.px, y: s.py, w: o.baseSize * W * s.scale * scale * sizeK, h: o.baseSize * W * s.scale * scale * sizeK, z: s.depth * 10000 + s.py };
+        const vis = visibleFraction(probe, [], objects, front);
+        return vis >= 1 - maxOcc + 0.04 && (task.relation?.type !== 'behind' || vis < 0.95);
+      });
       if (!cands.length) { warnings.push(`no free slot for target ${o.id} (task ${ti + 1}, #${k + 1})`); break; }
       let s;
       if (placedHere.length) {
@@ -115,14 +137,22 @@ export function generatePicture({ picture, level, index, objects, env, opts = {}
         s = scored[Math.min(scored.length - 1, rng.int(3))].c;
       } else s = rng.pick(cands);
       s.used = true;
-      const color = task.color || (o.colorable ? rng.pick(o.colors) : null);
+      let color = task.color || (o.colorable ? rng.pick(o.colors) : null);
+      if (!task.color && d.camouflage && o.colorable && s.tone && o.colors.includes(s.tone)) color = s.tone; // blends in
       const p = make(o, s.px, s.py, s.scale, s.depth, { role: 'target', task: ti, inst: k, slot: s.id, color });
+      if (task.size) { p.w *= sizeK; p.h *= sizeK; p.size = task.size; }
+      if (p.w < MIN_TARGET_W) { p.w = MIN_TARGET_W; p.h = MIN_TARGET_W; }
+      if (front) { // the real size can differ from the probe: re-check, try the next spot if needed
+        const vis = visibleFraction(p, [], objects, front);
+        if (vis < 1 - maxOcc || (task.relation?.type === 'behind' && vis >= 0.999)) { s.used = false; k--; badSlots.add(s.id); if (badSlots.size > 40) break; continue; }
+      }
       placements.push(p); placedHere.push(p);
     }
   });
 
-  // Identities that must stay unique: plain/count/relation tasks reserve the whole object id;
-  // colour tasks reserve only that colour.
+  // Identities that must stay unique: every task's object is kept out of the fillers; colour tasks
+  // reserve only that colour. Same-object decoys (other colour, other size, other place) are added
+  // on purpose below, under the rules that keep the answer unique.
   const reservedIds = new Set(tasks.filter(t => !t.color).map(t => t.find));
   const reservedColors = new Set(tasks.filter(t => t.color).map(t => `${t.find}|${t.color}`));
   const allowed = (o, color) => !reservedIds.has(o.id) && !(color && reservedColors.has(`${o.id}|${color}`));
@@ -130,12 +160,17 @@ export function generatePicture({ picture, level, index, objects, env, opts = {}
   const envPool = Object.values(objects).filter(o => !o.bonus && o.envs.includes(env.id));
   const targets = () => placements.filter(p => p.role === 'target');
 
+  /** Could the two hit ellipses touch? (bounding-box test, safe for wide shapes) */
+  const near2 = (a, b) => {
+    const ea = hitShape(a, objects[a.id]), eb = hitShape(b, objects[b.id]);
+    return Math.abs(ea.cx - eb.cx) < ea.rx + eb.rx && Math.abs(ea.cy - eb.cy) < ea.ry + eb.ry;
+  };
   /** Try to place object o (with colour) somewhere free; returns placement or null. */
-  const tryPlace = (o, color, role, near) => {
+  const tryPlace = (o, color, role, near, where = null) => {
     const occupied = placements;
     for (let attempt = 0; attempt < 14; attempt++) {
       let x, y, sc, depth, slotId = null, zoneId = null, slotRef = null;
-      const freeSlots = slots.filter(s => !s.used && accepts(s, o));
+      const freeSlots = slots.filter(s => !s.used && accepts(s, o) && (!where || where(s)));
       if (near) {
         const z = zones.find(zz => zz.id === near.zone);
         if (!z) return null;
@@ -146,7 +181,7 @@ export function generatePicture({ picture, level, index, objects, env, opts = {}
         slotRef = rng.pick(freeSlots);
         x = slotRef.px; y = slotRef.py; sc = slotRef.scale; depth = slotRef.depth; slotId = slotRef.id;
       } else {
-        const zs = zones.filter(z => accepts(z, o));
+        const zs = zones.filter(z => accepts(z, o) && (!where || where(z)));
         if (!zs.length) return null;
         const z = rng.pick(zs);
         const xs = z.pts.map(p => p[0]), ys = z.pts.map(p => p[1]);
@@ -156,6 +191,7 @@ export function generatePicture({ picture, level, index, objects, env, opts = {}
         sc = lerp(z.scale[0], z.scale[1], y1 > y0 ? (y - y0) / (y1 - y0) : 0.5); depth = z.depth; zoneId = z.id;
       }
       const p = make(o, x, y, sc, depth, { role, color, slot: slotId, zone: zoneId });
+      if (near?.w0) { p.w = near.w0; p.h = near.w0; }
       if (!sizeOK(p)) continue;
       // overlap rules: other non-targets may overlap a little (per level); targets stay clear enough
       let ok = true;
@@ -167,7 +203,7 @@ export function generatePicture({ picture, level, index, objects, env, opts = {}
       if (p.z > 0) {
         const trial = placements.concat(p);
         for (const t of targets()) {
-          if (t.z < p.z && overlap(p, t, objects) > 0 && visibleFraction(t, trial, objects) < 1 - maxOcc) { ok = false; break; }
+          if (t.z < p.z && near2(p, t) && visibleFraction(t, trial, objects, front) < 1 - maxOcc) { ok = false; break; }
         }
       }
       if (!ok) continue;
@@ -178,10 +214,21 @@ export function generatePicture({ picture, level, index, objects, env, opts = {}
     return null;
   };
 
+  /** Place a same-object decoy with a fixed width (size tasks), away from every relation-free slot rule. */
+  function tryPlaceSized(o, color, w0) {
+    const freeish = slots.filter(s => !s.used && accepts(s, o));
+    for (let a = 0; a < 8 && freeish.length; a++) {
+      const s = rng.pick(freeish);
+      const p = tryPlace(o, color, 'decoy', { zone: s.region, x: s.px, y: s.py, w: 0.0001, sc: s.scale, w0 }, null);
+      if (p) return p;
+    }
+    return null;
+  }
+
   // ── 2. decoys ──
   const decoyMode = opts.little ? 'none' : (d.decoys || 'none');
   if (decoyMode !== 'none') {
-    const n = decoyMode === 'similar' ? tasks.length * 2 : Math.ceil(tasks.length / 2);
+    const n = decoyMode === "similar" ? Math.min(tasks.length * 2, 18) : Math.ceil(tasks.length / 2);
     const tObjs = tasks.map(t => objects[t.find]).filter(Boolean);
     for (let i = 0; i < n; i++) {
       const t = tasks[i % tasks.length], o = objects[t.find];
@@ -190,6 +237,17 @@ export function generatePicture({ picture, level, index, objects, env, opts = {}
       if (decoyMode === 'similar' && t.color && o.colorable) {
         const others = o.colors.filter(c => c !== t.color);
         if (others.length) { cand = o; color = rng.pick(others); }
+      }
+      // same object, clearly another size: "the big ball" next to small balls
+      if (decoyMode === 'similar' && t.size && i < tasks.length) {
+        const tp = placements.find(q => q.role === 'target' && q.task === tasks.indexOf(t));
+        if (tp) { const w0 = tp.w / SIZE_FACTOR[t.size] * (t.size === 'big' ? 0.7 : 1.5); tryPlaceSized(o, o.colorable ? rng.pick(o.colors) : null, w0); }
+        continue;
+      }
+      // same object somewhere else: "the cat under the table" while another cat sits on the sofa
+      if (decoyMode === 'similar' && t.relation && i < tasks.length) {
+        tryPlace(o, o.colorable ? rng.pick(o.colors) : null, 'decoy', null, z => !(z.relations || []).some(r => relMatches(r, t.relation)));
+        continue;
       }
       if (!cand) {
         const tags = meaningTags(o);
@@ -228,5 +286,5 @@ export function generatePicture({ picture, level, index, objects, env, opts = {}
   if (placedFillers < fillers) warnings.push(`placed ${placedFillers}/${fillers} fillers`);
 
   placements.sort((a, b) => a.z - b.z);
-  return { placements, tasks, size: [W, H], warnings };
+  return { placements, tasks, size: [W, H], front, warnings };
 }

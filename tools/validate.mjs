@@ -3,7 +3,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { generatePicture, visibleFraction, hitShape } from '../js/generator.js';
+import { generatePicture, visibleFraction, hitShape, relMatches } from '../js/generator.js';
 import { OBJECT_COUNTS } from './make-levels.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -28,24 +28,28 @@ for (const o of Object.values(objects)) {
 }
 function L_has(ls, code) { return ls.some(l => l.lang === code); }
 for (const c of Object.keys(colors)) for (const L of langs) if (!colors[c].names[L.lang]) bad(`colour ${c}`, `no ${L.lang} name`);
-const SAY_KEYS = ['find', 'count', 'color', 'relation', 'found', 'countFound', 'countDone', 'thatsA', 'lookCarefully', 'hint_on', 'hint_under', 'hint_in', 'hint_next_to', 'hint_here', 'hint_circle', 'pictureDone', 'wonLevel', 'locked', 'soon', 'bye', 'welcome', 'intro', 'explore', 'great', 'coin'];
+const SAY_KEYS = ['find', 'count', 'color', 'relation', 'found', 'countFound', 'countDone', 'thatsA', 'lookCarefully', 'hint_on', 'hint_under', 'hint_in', 'hint_next_to', 'hint_here', 'hint_circle', 'hint_behind', 'hint_between', 'countRelation', 'countBetween', 'relationBetween', 'size', 'chest', 'stickers', 'coinSticker', 'pictureDone', 'wonLevel', 'locked', 'soon', 'bye', 'welcome', 'intro', 'explore', 'great', 'coin'];
 for (const L of langs) {
   for (const k of SAY_KEYS) if (!L.say[k]) bad(`lang ${L.lang}`, `missing sentence "${k}"`);
   for (const r of ['under', 'on', 'in', 'behind', 'next_to', 'between']) if (!L.relations?.[r]) bad(`lang ${L.lang}`, `missing relation word "${r}"`);
   if (!L.numbers || L.numbers.length < 11) bad(`lang ${L.lang}`, 'needs number words 0–10');
+  for (const k of ['big', 'small']) if (!L.sizes?.[k]) bad(`lang ${L.lang}`, `missing size word "${k}"`);
+  for (const k of ['stickerBook', 'coins', 'chestSets']) if (!L.ui?.[k]) bad(`lang ${L.lang}`, `missing ui word "${k}"`);
 }
 for (const e of Object.values(envs)) {
   for (const v of e.variants) if (!exists(`art/scenes/${e.id}/${v}.svg`)) bad(`env ${e.id}`, `missing background ${v}`);
+  if (e.front) for (const v of e.variants) if (!exists(`art/scenes/${e.id}/${v}-front.svg`)) bad(`env ${e.id}`, `missing foreground layer ${v}-front`);
+  if ((e.zones || []).length < 6) bad(`env ${e.id}`, `only ${(e.zones || []).length} scatter zones (want 6–12)`);
   const anchors = new Set(e.anchors.map(a => a.id));
   for (const a of e.anchors) for (const L of langs) if (!a.names[L.lang]) bad(`env ${e.id}`, `anchor ${a.id} has no ${L.lang} name`);
-  for (const s of [...e.slots, ...(e.zones || [])]) for (const r of s.relations || []) if (!anchors.has(r.anchor)) bad(`env ${e.id}`, `${s.id} points at unknown anchor ${r.anchor}`);
+  for (const s of [...e.slots, ...(e.zones || [])]) for (const r of s.relations || []) for (const a of [r.anchor, r.anchor2].filter(Boolean)) if (!anchors.has(a)) bad(`env ${e.id}`, `${s.id} points at unknown anchor ${a}`);
   if (e.slots.length < 40) bad(`env ${e.id}`, `only ${e.slots.length} slots (want 40–80)`);
 }
 
 // ── every picture ──
 const levelFiles = fs.readdirSync(path.join(ROOT, 'levels')).filter(f => /^level-\d+\.json$/.test(f)).sort();
 const index = read('levels/index.json').levels;
-let pictures = 0;
+let pictures = 0, maxPlaced = 0, genMs = 0;
 const MAX_ZOOM_SCALE = 4 * Math.min(1024 / 2732, 600 / 2048); // smallest iPad-ish viewport at 4×
 for (const f of levelFiles) {
   const lv = read(`levels/${f}`);
@@ -67,12 +71,15 @@ for (const f of levelFiles) {
       if (!objects[t.find]) bad(where, `unknown object ${t.find}`);
       if (t.color && !(objects[t.find]?.colors || []).includes(t.color)) bad(where, `${t.find} has no colour ${t.color}`);
       if ((t.count || 1) > 6) bad(where, `count ${t.count} > 6`);
-      if (t.relation && !env.anchors.some(a => a.id === t.relation.anchor)) bad(where, `relation anchor ${t.relation.anchor} not in ${env.id}`);
-      const k = t.find + (t.color ? '|' + t.color : '');
-      if (keys.has(t.find) || keys.has(k)) bad(where, `two tasks for the same thing (${k})`);
-      keys.add(k);
+      for (const a of t.relation ? [t.relation.anchor, t.relation.anchor2].filter(Boolean) : []) if (!env.anchors.some(x => x.id === a)) bad(where, `relation anchor ${a} not in ${env.id}`);
+      if (t.size && !['big', 'small'].includes(t.size)) bad(where, `unknown size ${t.size}`);
+      if (keys.has(t.find)) bad(where, `two tasks for the same object (${t.find})`);
+      keys.add(t.find);
     }
+    const t0 = performance.now();
     const out = generatePicture({ picture: pic, level: lv, index: i, objects, env });
+    genMs = Math.max(genMs, performance.now() - t0);
+    maxPlaced = Math.max(maxPlaced, out.placements.length);
     for (const w of out.warnings) {
       const m = /^placed (\d+)\/(\d+) fillers/.exec(w);
       if (!m) bad(where, w);
@@ -84,13 +91,22 @@ for (const f of levelFiles) {
       const mine = P.filter(p => p.role === 'target' && p.task === ti);
       if (mine.length !== t.count) bad(where, `task ${t.find}: ${mine.length} placed, wants ${t.count}`);
       const same = P.filter(p => p.id === t.find && (!t.color || p.color === t.color));
-      const matching = t.relation ? same.filter(p => env.slots.find(s => s.id === p.slot)?.relations?.some(r => r.type === t.relation.type && r.anchor === t.relation.anchor)) : same;
-      if (matching.length !== t.count) bad(where, `uniqueness: ${matching.length} × ${t.color || ''} ${t.find}${t.relation ? ' ' + t.relation.type + ' ' + t.relation.anchor : ''} in scene, task wants exactly ${t.count}`);
+      const placeRels = (p) => (p.slot ? env.slots.find(s => s.id === p.slot)?.relations : env.zones.find(z => z.id === p.zone)?.relations) || [];
+      const matching = t.relation ? same.filter(p => placeRels(p).some(r => relMatches(r, t.relation))) : same;
+      if (!t.size && matching.length !== t.count) bad(where, `uniqueness: ${matching.length} × ${t.color || ''} ${t.find}${t.relation ? ' ' + t.relation.type + ' ' + t.relation.anchor : ''} in scene, task wants exactly ${t.count}`);
+      if (t.size) {
+        const others = same.filter(p => !mine.includes(p));
+        const tw = mine[0]?.w || 0;
+        const clash = t.size === 'big' ? others.some(p => p.w > tw / 1.3) : others.some(p => p.w < tw * 1.3);
+        if (clash) bad(where, `size: the ${t.size} ${t.find} is not clearly the ${t.size === 'big' ? 'biggest' : 'smallest'}`);
+      }
     });
     // occlusion + reachability
     const maxOcc = lv.difficulty?.maxOcclusion ?? 0;
     for (const p of P.filter(q => q.role === 'target')) {
-      const vis = visibleFraction(p, P, objects);
+      const vis = visibleFraction(p, P, objects, out.front);
+      const task = out.tasks[p.task];
+      if (task.relation?.type === 'behind' && visibleFraction(p, [], objects, out.front) >= 0.999) bad(where, `${p.id} is "behind" ${task.relation.anchor} but nothing hides it`);
       if (vis < 1 - maxOcc - 1e-9) bad(where, `${p.id} only ${(vis * 100).toFixed(0)}% visible (max occlusion ${maxOcc})`);
       const e = hitShape(p, objects[p.id]);
       const [W, H] = out.size;
@@ -101,7 +117,7 @@ for (const f of levelFiles) {
 }
 
 if (!problems.length) {
-  console.log(`✔ validate: ${levelFiles.length} levels, ${pictures} pictures, ${Object.keys(objects).length} objects, ${Object.keys(envs).length} environments, ${langs.length} language(s) — no problems.`);
+  console.log(`✔ validate: ${levelFiles.length} levels, ${pictures} pictures, ${Object.keys(objects).length} objects, ${Object.keys(envs).length} environments, ${langs.length} language(s) — no problems. Busiest picture: ${maxPlaced} objects; slowest build ${genMs.toFixed(0)} ms.`);
 } else {
   const w = Math.max(...problems.map(p => p[0].length));
   console.log(`✖ validate: ${problems.length} problem(s)\n`);
