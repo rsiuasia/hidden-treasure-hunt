@@ -46,6 +46,19 @@ for (const e of Object.values(envs)) {
   if (e.slots.length < 40) bad(`env ${e.id}`, `only ${e.slots.length} slots (want 40–80)`);
 }
 
+// ── art manifest (painted drop-ins) and ambient motion ──
+const manifest = exists('data/art-manifest.json') ? read('data/art-manifest.json') : { raster: {} };
+for (const [svg, r] of Object.entries(manifest.raster || {})) if (!exists(r)) bad('art manifest', `${svg} → ${r} is missing (re-run node tools/art-manifest.mjs)`);
+for (const [id, byColor] of Object.entries(manifest.colors || {})) {
+  if (!objects[id]) bad('art manifest', `colour variant for unknown object ${id}`);
+  for (const [c, f] of Object.entries(byColor)) { if (!(objects[id]?.colors || []).includes(c)) bad('art manifest', `${f}: ${id} has no colour ${c}`); if (!exists(f)) bad('art manifest', `${f} is missing`); }
+}
+const AMBIENT = ['cloud', 'steam', 'lantern', 'waves', 'bubbles', 'fireflies', 'snow', 'rain', 'leaves'];
+for (const e of Object.values(envs)) for (const a of e.ambient || []) {
+  if (!AMBIENT.includes(a.type)) bad(`env ${e.id}`, `unknown ambient type ${a.type}`);
+  for (const v of a.variants || []) if (!e.variants.includes(v)) bad(`env ${e.id}`, `ambient ${a.type} names unknown variant ${v}`);
+}
+
 // ── every picture ──
 const levelFiles = fs.readdirSync(path.join(ROOT, 'levels')).filter(f => /^level-\d+\.json$/.test(f)).sort();
 const index = read('levels/index.json').levels;

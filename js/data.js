@@ -51,6 +51,8 @@ const svgText = new Map();
 /** URL for an object sprite in a given colour. Colour variants are made by setting the SVG's CSS vars. */
 export async function objectUrl(id, color) {
   const o = data.objects[id];
+  const painted = color && data.artManifest.colors?.[id]?.[color]; // e.g. art/objects/cat--red.webp
+  if (painted) return './' + painted;
   const r = raster(o.art);
   if (r) return './' + r;
   if (!color || !o.colorable || color === o.colors[0]) return './' + o.art;
