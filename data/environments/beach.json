@@ -1,0 +1,1687 @@
+{
+ "id": "beach",
+ "names": {
+  "en": "Beach",
+  "zh": "海邊",
+  "ja": "うみ"
+ },
+ "variants": [
+  "morning",
+  "sunset",
+  "night"
+ ],
+ "size": [
+  2732,
+  2048
+ ],
+ "mood": "#BFE6EA",
+ "slots": [
+  {
+   "id": "s1",
+   "x": 0.1539,
+   "y": 0.3039,
+   "scale": 0.85,
+   "depth": 1,
+   "surface": "sky",
+   "region": "sky",
+   "area": "in the sky",
+   "relations": [
+    {
+     "type": "in",
+     "anchor": "sky"
+    }
+   ],
+   "accepts": [
+    "sky"
+   ]
+  },
+  {
+   "id": "s2",
+   "x": 0.2231,
+   "y": 0.1941,
+   "scale": 0.82,
+   "depth": 1,
+   "surface": "sky",
+   "region": "sky",
+   "area": "in the sky",
+   "relations": [
+    {
+     "type": "in",
+     "anchor": "sky"
+    }
+   ],
+   "accepts": [
+    "sky"
+   ]
+  },
+  {
+   "id": "s3",
+   "x": 0.3347,
+   "y": 0.1475,
+   "scale": 0.81,
+   "depth": 1,
+   "surface": "sky",
+   "region": "sky",
+   "area": "in the sky",
+   "relations": [
+    {
+     "type": "in",
+     "anchor": "sky"
+    }
+   ],
+   "accepts": [
+    "sky"
+   ]
+  },
+  {
+   "id": "s4",
+   "x": 0.4295,
+   "y": 0.1628,
+   "scale": 0.82,
+   "depth": 1,
+   "surface": "sky",
+   "region": "sky",
+   "area": "in the sky",
+   "relations": [
+    {
+     "type": "in",
+     "anchor": "sky"
+    }
+   ],
+   "accepts": [
+    "sky"
+   ]
+  },
+  {
+   "id": "s5",
+   "x": 0.5297,
+   "y": 0.2399,
+   "scale": 0.83,
+   "depth": 1,
+   "surface": "sky",
+   "region": "sky",
+   "area": "in the sky",
+   "relations": [
+    {
+     "type": "in",
+     "anchor": "sky"
+    }
+   ],
+   "accepts": [
+    "sky"
+   ]
+  },
+  {
+   "id": "s6",
+   "x": 0.6472,
+   "y": 0.1015,
+   "scale": 0.8,
+   "depth": 1,
+   "surface": "sky",
+   "region": "sky",
+   "area": "in the sky",
+   "relations": [
+    {
+     "type": "in",
+     "anchor": "sky"
+    }
+   ],
+   "accepts": [
+    "sky"
+   ]
+  },
+  {
+   "id": "s7",
+   "x": 0.735,
+   "y": 0.27,
+   "scale": 0.84,
+   "depth": 1,
+   "surface": "sky",
+   "region": "sky",
+   "area": "in the sky",
+   "relations": [
+    {
+     "type": "in",
+     "anchor": "sky"
+    }
+   ],
+   "accepts": [
+    "sky"
+   ]
+  },
+  {
+   "id": "s8",
+   "x": 0.5544,
+   "y": 0.5634,
+   "scale": 0.77,
+   "depth": 1,
+   "surface": "water",
+   "region": "sea",
+   "area": "in the sea",
+   "relations": [
+    {
+     "type": "in",
+     "anchor": "sea"
+    }
+   ],
+   "accepts": [
+    "water"
+   ]
+  },
+  {
+   "id": "s9",
+   "x": 0.3632,
+   "y": 0.5288,
+   "scale": 0.74,
+   "depth": 1,
+   "surface": "water",
+   "region": "sea",
+   "area": "in the sea",
+   "relations": [
+    {
+     "type": "in",
+     "anchor": "sea"
+    }
+   ],
+   "accepts": [
+    "water"
+   ]
+  },
+  {
+   "id": "s10",
+   "x": 0.4139,
+   "y": 0.5731,
+   "scale": 0.78,
+   "depth": 1,
+   "surface": "water",
+   "region": "sea",
+   "area": "in the sea",
+   "relations": [
+    {
+     "type": "in",
+     "anchor": "sea"
+    }
+   ],
+   "accepts": [
+    "water"
+   ]
+  },
+  {
+   "id": "s11",
+   "x": 0.6202,
+   "y": 0.5367,
+   "scale": 0.74,
+   "depth": 1,
+   "surface": "water",
+   "region": "sea",
+   "area": "in the sea",
+   "relations": [
+    {
+     "type": "in",
+     "anchor": "sea"
+    }
+   ],
+   "accepts": [
+    "water"
+   ]
+  },
+  {
+   "id": "s12",
+   "x": 0.3963,
+   "y": 0.4758,
+   "scale": 0.69,
+   "depth": 1,
+   "surface": "water",
+   "region": "sea",
+   "area": "in the sea",
+   "relations": [
+    {
+     "type": "in",
+     "anchor": "sea"
+    }
+   ],
+   "accepts": [
+    "water"
+   ]
+  },
+  {
+   "id": "s13",
+   "x": 0.3143,
+   "y": 0.57,
+   "scale": 0.77,
+   "depth": 1,
+   "surface": "water",
+   "region": "sea",
+   "area": "in the sea",
+   "relations": [
+    {
+     "type": "in",
+     "anchor": "sea"
+    }
+   ],
+   "accepts": [
+    "water"
+   ]
+  },
+  {
+   "id": "s14",
+   "x": 0.9379,
+   "y": 0.5118,
+   "scale": 0.71,
+   "depth": 1,
+   "surface": "water",
+   "region": "sea-right",
+   "area": "in the sea",
+   "relations": [
+    {
+     "type": "in",
+     "anchor": "sea"
+    }
+   ],
+   "accepts": [
+    "water"
+   ]
+  },
+  {
+   "id": "s15",
+   "x": 0.9338,
+   "y": 0.5593,
+   "scale": 0.74,
+   "depth": 1,
+   "surface": "water",
+   "region": "sea-right",
+   "area": "in the sea",
+   "relations": [
+    {
+     "type": "in",
+     "anchor": "sea"
+    }
+   ],
+   "accepts": [
+    "water"
+   ]
+  },
+  {
+   "id": "s16",
+   "x": 0.252,
+   "y": 0.4906,
+   "scale": 0.68,
+   "depth": 2,
+   "surface": "ground",
+   "region": "pier",
+   "area": "on the pier",
+   "relations": [
+    {
+     "type": "on",
+     "anchor": "pier"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s17",
+   "x": 0.1602,
+   "y": 0.4892,
+   "scale": 0.68,
+   "depth": 2,
+   "surface": "ground",
+   "region": "pier",
+   "area": "on the pier",
+   "relations": [
+    {
+     "type": "on",
+     "anchor": "pier"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s18",
+   "x": 0.115,
+   "y": 0.4907,
+   "scale": 0.68,
+   "depth": 2,
+   "surface": "ground",
+   "region": "pier",
+   "area": "on the pier",
+   "relations": [
+    {
+     "type": "on",
+     "anchor": "pier"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s19",
+   "x": 0.2027,
+   "y": 0.4902,
+   "scale": 0.68,
+   "depth": 2,
+   "surface": "ground",
+   "region": "pier",
+   "area": "on the pier",
+   "relations": [
+    {
+     "type": "on",
+     "anchor": "pier"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s20",
+   "x": 0.2402,
+   "y": 0.6622,
+   "scale": 0.72,
+   "depth": 2,
+   "surface": "ground",
+   "region": "rock",
+   "area": "on the big rock",
+   "relations": [
+    {
+     "type": "on",
+     "anchor": "rock"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s21",
+   "x": 0.1797,
+   "y": 0.6583,
+   "scale": 0.72,
+   "depth": 2,
+   "surface": "ground",
+   "region": "rock",
+   "area": "on the big rock",
+   "relations": [
+    {
+     "type": "on",
+     "anchor": "rock"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s22",
+   "x": 0.3784,
+   "y": 0.6504,
+   "scale": 0.75,
+   "depth": 2,
+   "surface": "ground",
+   "region": "sand-back",
+   "area": "by the beach hut",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "hut"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s23",
+   "x": 0.575,
+   "y": 0.6877,
+   "scale": 0.79,
+   "depth": 2,
+   "surface": "ground",
+   "region": "sand-back",
+   "area": "by the beach hut",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "hut"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s24",
+   "x": 0.4484,
+   "y": 0.6521,
+   "scale": 0.75,
+   "depth": 2,
+   "surface": "ground",
+   "region": "sand-back",
+   "area": "by the beach hut",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "hut"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s25",
+   "x": 0.3258,
+   "y": 0.635,
+   "scale": 0.74,
+   "depth": 2,
+   "surface": "ground",
+   "region": "sand-back",
+   "area": "by the beach hut",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "hut"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s26",
+   "x": 0.5711,
+   "y": 0.6454,
+   "scale": 0.75,
+   "depth": 2,
+   "surface": "ground",
+   "region": "sand-back",
+   "area": "by the beach hut",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "hut"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s27",
+   "x": 0.3277,
+   "y": 0.6836,
+   "scale": 0.79,
+   "depth": 2,
+   "surface": "ground",
+   "region": "sand-back",
+   "area": "by the beach hut",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "hut"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s28",
+   "x": 0.4916,
+   "y": 0.6713,
+   "scale": 0.78,
+   "depth": 2,
+   "surface": "ground",
+   "region": "sand-back",
+   "area": "by the beach hut",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "hut"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s29",
+   "x": 0.9136,
+   "y": 0.6245,
+   "scale": 0.75,
+   "depth": 2,
+   "surface": "ground",
+   "region": "sand-hut",
+   "area": "by the beach hut",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "hut"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s30",
+   "x": 0.8667,
+   "y": 0.6677,
+   "scale": 0.78,
+   "depth": 2,
+   "surface": "ground",
+   "region": "sand-hut",
+   "area": "by the beach hut",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "hut"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s31",
+   "x": 0.9757,
+   "y": 0.6672,
+   "scale": 0.78,
+   "depth": 2,
+   "surface": "ground",
+   "region": "sand-hut",
+   "area": "by the beach hut",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "hut"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s32",
+   "x": 0.2383,
+   "y": 0.824,
+   "scale": 0.89,
+   "depth": 3,
+   "surface": "ground",
+   "region": "by-rock",
+   "area": "by the big rock",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "rock"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s33",
+   "x": 0.2908,
+   "y": 0.8494,
+   "scale": 0.91,
+   "depth": 3,
+   "surface": "ground",
+   "region": "by-rock",
+   "area": "by the big rock",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "rock"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s34",
+   "x": 0.0568,
+   "y": 0.8257,
+   "scale": 0.89,
+   "depth": 3,
+   "surface": "ground",
+   "region": "by-rock",
+   "area": "by the big rock",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "rock"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s35",
+   "x": 0.3197,
+   "y": 0.7843,
+   "scale": 0.85,
+   "depth": 3,
+   "surface": "ground",
+   "region": "by-rock",
+   "area": "by the big rock",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "rock"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s36",
+   "x": 0.1644,
+   "y": 0.7942,
+   "scale": 0.86,
+   "depth": 3,
+   "surface": "ground",
+   "region": "by-rock",
+   "area": "by the big rock",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "rock"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s37",
+   "x": 0.5374,
+   "y": 0.7963,
+   "scale": 0.9,
+   "depth": 3,
+   "surface": "ground",
+   "region": "sand-mid",
+   "area": "on the sand",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "rock"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s38",
+   "x": 0.3993,
+   "y": 0.8223,
+   "scale": 0.92,
+   "depth": 3,
+   "surface": "ground",
+   "region": "sand-mid",
+   "area": "on the sand",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "rock"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s39",
+   "x": 0.4181,
+   "y": 0.7736,
+   "scale": 0.89,
+   "depth": 3,
+   "surface": "ground",
+   "region": "sand-mid",
+   "area": "on the sand",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "rock"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s40",
+   "x": 0.6143,
+   "y": 0.8098,
+   "scale": 0.91,
+   "depth": 3,
+   "surface": "ground",
+   "region": "sand-mid",
+   "area": "on the sand",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "rock"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s41",
+   "x": 0.5504,
+   "y": 0.73,
+   "scale": 0.86,
+   "depth": 3,
+   "surface": "ground",
+   "region": "sand-mid",
+   "area": "on the sand",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "rock"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s42",
+   "x": 0.635,
+   "y": 0.7472,
+   "scale": 0.87,
+   "depth": 3,
+   "surface": "ground",
+   "region": "sand-mid",
+   "area": "on the sand",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "rock"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s43",
+   "x": 0.4879,
+   "y": 0.7696,
+   "scale": 0.88,
+   "depth": 3,
+   "surface": "ground",
+   "region": "sand-mid",
+   "area": "on the sand",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "rock"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s44",
+   "x": 0.7523,
+   "y": 0.8857,
+   "scale": 0.84,
+   "depth": 3,
+   "surface": "water",
+   "region": "pool",
+   "area": "in the tide pool",
+   "relations": [
+    {
+     "type": "in",
+     "anchor": "pool"
+    }
+   ],
+   "accepts": [
+    "water"
+   ]
+  },
+  {
+   "id": "s45",
+   "x": 0.8435,
+   "y": 0.8809,
+   "scale": 0.84,
+   "depth": 3,
+   "surface": "water",
+   "region": "pool",
+   "area": "in the tide pool",
+   "relations": [
+    {
+     "type": "in",
+     "anchor": "pool"
+    }
+   ],
+   "accepts": [
+    "water"
+   ]
+  },
+  {
+   "id": "s46",
+   "x": 0.7742,
+   "y": 0.8383,
+   "scale": 0.81,
+   "depth": 3,
+   "surface": "water",
+   "region": "pool",
+   "area": "in the tide pool",
+   "relations": [
+    {
+     "type": "in",
+     "anchor": "pool"
+    }
+   ],
+   "accepts": [
+    "water"
+   ]
+  },
+  {
+   "id": "s47",
+   "x": 0.7147,
+   "y": 0.8448,
+   "scale": 0.81,
+   "depth": 3,
+   "surface": "water",
+   "region": "pool",
+   "area": "in the tide pool",
+   "relations": [
+    {
+     "type": "in",
+     "anchor": "pool"
+    }
+   ],
+   "accepts": [
+    "water"
+   ]
+  },
+  {
+   "id": "s48",
+   "x": 0.0355,
+   "y": 0.9114,
+   "scale": 1.01,
+   "depth": 4,
+   "surface": "ground",
+   "region": "sand-front",
+   "area": "at the front",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "pool"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s49",
+   "x": 0.1746,
+   "y": 0.9792,
+   "scale": 1.05,
+   "depth": 4,
+   "surface": "ground",
+   "region": "sand-front",
+   "area": "at the front",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "pool"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s50",
+   "x": 0.1164,
+   "y": 0.9546,
+   "scale": 1.03,
+   "depth": 4,
+   "surface": "ground",
+   "region": "sand-front",
+   "area": "at the front",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "pool"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s51",
+   "x": 0.1802,
+   "y": 0.921,
+   "scale": 1.02,
+   "depth": 4,
+   "surface": "ground",
+   "region": "sand-front",
+   "area": "at the front",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "pool"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s52",
+   "x": 0.5622,
+   "y": 0.8957,
+   "scale": 1,
+   "depth": 4,
+   "surface": "ground",
+   "region": "sand-front",
+   "area": "at the front",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "pool"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s53",
+   "x": 0.4489,
+   "y": 0.9381,
+   "scale": 1.03,
+   "depth": 4,
+   "surface": "ground",
+   "region": "sand-front",
+   "area": "at the front",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "pool"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s54",
+   "x": 0.6382,
+   "y": 0.9387,
+   "scale": 1.03,
+   "depth": 4,
+   "surface": "ground",
+   "region": "sand-front",
+   "area": "at the front",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "pool"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s55",
+   "x": 0.3443,
+   "y": 0.9217,
+   "scale": 1.02,
+   "depth": 4,
+   "surface": "ground",
+   "region": "sand-front",
+   "area": "at the front",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "pool"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s56",
+   "x": 0.2837,
+   "y": 0.9443,
+   "scale": 1.03,
+   "depth": 4,
+   "surface": "ground",
+   "region": "sand-front",
+   "area": "at the front",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "pool"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s57",
+   "x": 0.9056,
+   "y": 0.9694,
+   "scale": 1.03,
+   "depth": 4,
+   "surface": "ground",
+   "region": "sand-right",
+   "area": "by the tide pool",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "pool"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s58",
+   "x": 0.839,
+   "y": 0.9758,
+   "scale": 1.04,
+   "depth": 4,
+   "surface": "ground",
+   "region": "sand-right",
+   "area": "by the tide pool",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "pool"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s59",
+   "x": 0.9698,
+   "y": 0.9484,
+   "scale": 1.01,
+   "depth": 4,
+   "surface": "ground",
+   "region": "sand-right",
+   "area": "by the tide pool",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "pool"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  }
+ ],
+ "zones": [
+  {
+   "id": "sky",
+   "surface": "sky",
+   "depth": 1,
+   "scale": [
+    0.8,
+    0.85
+   ],
+   "area": "in the sky",
+   "relations": [
+    {
+     "type": "in",
+     "anchor": "sky"
+    }
+   ],
+   "poly": [
+    [
+     0.0549,
+     0.0781
+    ],
+    [
+     0.8236,
+     0.0781
+    ],
+    [
+     0.8236,
+     0.3125
+    ],
+    [
+     0.0549,
+     0.3125
+    ]
+   ]
+  },
+  {
+   "id": "sea",
+   "surface": "water",
+   "depth": 1,
+   "scale": [
+    0.68,
+    0.78
+   ],
+   "area": "in the sea",
+   "relations": [
+    {
+     "type": "in",
+     "anchor": "sea"
+    }
+   ],
+   "poly": [
+    [
+     0.3001,
+     0.4688
+    ],
+    [
+     0.6955,
+     0.4688
+    ],
+    [
+     0.6955,
+     0.5762
+    ],
+    [
+     0.3001,
+     0.5762
+    ]
+   ]
+  },
+  {
+   "id": "sea-right",
+   "surface": "water",
+   "depth": 1,
+   "scale": [
+    0.68,
+    0.75
+   ],
+   "area": "in the sea",
+   "relations": [
+    {
+     "type": "in",
+     "anchor": "sea"
+    }
+   ],
+   "poly": [
+    [
+     0.8638,
+     0.4785
+    ],
+    [
+     0.9883,
+     0.4785
+    ],
+    [
+     0.9883,
+     0.5664
+    ],
+    [
+     0.8638,
+     0.5664
+    ]
+   ]
+  },
+  {
+   "id": "pier",
+   "surface": "ground",
+   "depth": 2,
+   "scale": [
+    0.68,
+    0.68
+   ],
+   "area": "on the pier",
+   "relations": [
+    {
+     "type": "on",
+     "anchor": "pier"
+    }
+   ],
+   "poly": [
+    [
+     0.022,
+     0.4883
+    ],
+    [
+     0.2562,
+     0.4883
+    ],
+    [
+     0.2562,
+     0.4912
+    ],
+    [
+     0.022,
+     0.4912
+    ]
+   ]
+  },
+  {
+   "id": "rock",
+   "surface": "ground",
+   "depth": 2,
+   "scale": [
+    0.72,
+    0.72
+   ],
+   "area": "on the big rock",
+   "relations": [
+    {
+     "type": "on",
+     "anchor": "rock"
+    }
+   ],
+   "poly": [
+    [
+     0.1574,
+     0.6567
+    ],
+    [
+     0.2526,
+     0.6567
+    ],
+    [
+     0.2526,
+     0.6641
+    ],
+    [
+     0.1574,
+     0.6641
+    ]
+   ]
+  },
+  {
+   "id": "sand-back",
+   "surface": "ground",
+   "depth": 2,
+   "scale": [
+    0.72,
+    0.8
+   ],
+   "area": "by the beach hut",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "hut"
+    }
+   ],
+   "poly": [
+    [
+     0.3148,
+     0.6201
+    ],
+    [
+     0.7101,
+     0.6299
+    ],
+    [
+     0.7101,
+     0.6934
+    ],
+    [
+     0.3148,
+     0.6934
+    ]
+   ]
+  },
+  {
+   "id": "sand-hut",
+   "surface": "ground",
+   "depth": 2,
+   "scale": [
+    0.75,
+    0.8
+   ],
+   "area": "by the beach hut",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "hut"
+    }
+   ],
+   "poly": [
+    [
+     0.8565,
+     0.6201
+    ],
+    [
+     0.981,
+     0.6201
+    ],
+    [
+     0.981,
+     0.7031
+    ],
+    [
+     0.8565,
+     0.7031
+    ]
+   ]
+  },
+  {
+   "id": "by-rock",
+   "surface": "ground",
+   "depth": 3,
+   "scale": [
+    0.85,
+    0.92
+   ],
+   "area": "by the big rock",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "rock"
+    }
+   ],
+   "poly": [
+    [
+     0.0439,
+     0.7813
+    ],
+    [
+     0.3294,
+     0.7813
+    ],
+    [
+     0.3294,
+     0.8594
+    ],
+    [
+     0.0439,
+     0.8594
+    ]
+   ]
+  },
+  {
+   "id": "sand-mid",
+   "surface": "ground",
+   "depth": 3,
+   "scale": [
+    0.85,
+    0.95
+   ],
+   "area": "on the sand",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "rock"
+    }
+   ],
+   "poly": [
+    [
+     0.3294,
+     0.7227
+    ],
+    [
+     0.6369,
+     0.7227
+    ],
+    [
+     0.6369,
+     0.8594
+    ],
+    [
+     0.3294,
+     0.8594
+    ]
+   ]
+  },
+  {
+   "id": "pool",
+   "surface": "water",
+   "depth": 3,
+   "scale": [
+    0.8,
+    0.85
+   ],
+   "area": "in the tide pool",
+   "relations": [
+    {
+     "type": "in",
+     "anchor": "pool"
+    }
+   ],
+   "poly": [
+    [
+     0.8748,
+     0.8643
+    ],
+    [
+     0.8703,
+     0.8756
+    ],
+    [
+     0.8573,
+     0.8858
+    ],
+    [
+     0.8371,
+     0.8939
+    ],
+    [
+     0.8116,
+     0.8991
+    ],
+    [
+     0.7833,
+     0.9009
+    ],
+    [
+     0.755,
+     0.8991
+    ],
+    [
+     0.7295,
+     0.8939
+    ],
+    [
+     0.7093,
+     0.8858
+    ],
+    [
+     0.6963,
+     0.8756
+    ],
+    [
+     0.6918,
+     0.8643
+    ],
+    [
+     0.6963,
+     0.8529
+    ],
+    [
+     0.7093,
+     0.8427
+    ],
+    [
+     0.7295,
+     0.8346
+    ],
+    [
+     0.755,
+     0.8294
+    ],
+    [
+     0.7833,
+     0.8276
+    ],
+    [
+     0.8116,
+     0.8294
+    ],
+    [
+     0.8371,
+     0.8346
+    ],
+    [
+     0.8573,
+     0.8427
+    ],
+    [
+     0.8703,
+     0.8529
+    ]
+   ]
+  },
+  {
+   "id": "sand-front",
+   "surface": "ground",
+   "depth": 4,
+   "scale": [
+    1,
+    1.05
+   ],
+   "area": "at the front",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "pool"
+    }
+   ],
+   "poly": [
+    [
+     0.0293,
+     0.8936
+    ],
+    [
+     0.6515,
+     0.8936
+    ],
+    [
+     0.6515,
+     0.9814
+    ],
+    [
+     0.0293,
+     0.9814
+    ]
+   ]
+  },
+  {
+   "id": "sand-right",
+   "surface": "ground",
+   "depth": 4,
+   "scale": [
+    1,
+    1.05
+   ],
+   "area": "by the tide pool",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "pool"
+    }
+   ],
+   "poly": [
+    [
+     0.8346,
+     0.9424
+    ],
+    [
+     0.981,
+     0.9424
+    ],
+    [
+     0.981,
+     0.9814
+    ],
+    [
+     0.8346,
+     0.9814
+    ]
+   ]
+  }
+ ],
+ "anchors": [
+  {
+   "id": "rock",
+   "x": 0.205,
+   "y": 0.708,
+   "names": {
+    "en": "the big rock",
+    "zh": "大石頭",
+    "ja": "おおきな いわ"
+   }
+  },
+  {
+   "id": "pier",
+   "x": 0.1391,
+   "y": 0.4883,
+   "names": {
+    "en": "the pier",
+    "zh": "碼頭",
+    "ja": "さんばし"
+   }
+  },
+  {
+   "id": "lighthouse",
+   "x": 0.8968,
+   "y": 0.2734,
+   "names": {
+    "en": "the lighthouse",
+    "zh": "燈塔",
+    "ja": "とうだい"
+   }
+  },
+  {
+   "id": "hut",
+   "x": 0.7833,
+   "y": 0.5713,
+   "names": {
+    "en": "the beach hut",
+    "zh": "小木屋",
+    "ja": "こや"
+   }
+  },
+  {
+   "id": "pool",
+   "x": 0.787,
+   "y": 0.8594,
+   "names": {
+    "en": "the tide pool",
+    "zh": "潮池",
+    "ja": "いそだまり"
+   }
+  },
+  {
+   "id": "sea",
+   "x": 0.6223,
+   "y": 0.5127,
+   "names": {
+    "en": "the sea",
+    "zh": "大海",
+    "ja": "うみ"
+   }
+  },
+  {
+   "id": "sky",
+   "x": 0.4392,
+   "y": 0.1953,
+   "names": {
+    "en": "the sky",
+    "zh": "天空",
+    "ja": "そら"
+   }
+  }
+ ]
+}

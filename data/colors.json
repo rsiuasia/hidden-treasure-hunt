@@ -1,0 +1,103 @@
+{
+ "colors": {
+  "red": {
+   "main": "#E85A5A",
+   "names": {
+    "en": "red",
+    "zh": "紅色",
+    "ja": "あか"
+   },
+   "dark": "#993b3b"
+  },
+  "blue": {
+   "main": "#4A86E8",
+   "names": {
+    "en": "blue",
+    "zh": "藍色",
+    "ja": "あお"
+   },
+   "dark": "#315899"
+  },
+  "yellow": {
+   "main": "#FFC94A",
+   "names": {
+    "en": "yellow",
+    "zh": "黃色",
+    "ja": "きいろ"
+   },
+   "dark": "#a88531"
+  },
+  "green": {
+   "main": "#6FB85C",
+   "names": {
+    "en": "green",
+    "zh": "綠色",
+    "ja": "みどり"
+   },
+   "dark": "#49793d"
+  },
+  "white": {
+   "main": "#F7F3EA",
+   "names": {
+    "en": "white",
+    "zh": "白色",
+    "ja": "しろ"
+   },
+   "dark": "#a3a09a"
+  },
+  "pink": {
+   "main": "#FF9EC0",
+   "names": {
+    "en": "pink",
+    "zh": "粉紅色",
+    "ja": "ピンク"
+   },
+   "dark": "#a8687f"
+  },
+  "orange": {
+   "main": "#FF9A4A",
+   "names": {
+    "en": "orange",
+    "zh": "橘色",
+    "ja": "オレンジ"
+   },
+   "dark": "#a86631"
+  },
+  "purple": {
+   "main": "#A27BE0",
+   "names": {
+    "en": "purple",
+    "zh": "紫色",
+    "ja": "むらさき"
+   },
+   "dark": "#6b5194"
+  },
+  "brown": {
+   "main": "#A9744F",
+   "names": {
+    "en": "brown",
+    "zh": "咖啡色",
+    "ja": "ちゃいろ"
+   },
+   "dark": "#704d34"
+  },
+  "black": {
+   "main": "#55506A",
+   "names": {
+    "en": "black",
+    "zh": "黑色",
+    "ja": "くろ"
+   },
+   "dark": "#383546"
+  },
+  "grey": {
+   "main": "#A8A9B4",
+   "names": {
+    "en": "grey",
+    "zh": "灰色",
+    "ja": "はいいろ"
+   },
+   "dark": "#6f7077"
+  }
+ }
+}

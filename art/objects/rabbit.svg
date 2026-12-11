@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="200" height="200"><ellipse cx="50" cy="93" rx="30" ry="4.5" fill="#3A3350" opacity=".13"/><g stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"><ellipse fill="#FFFFFF" stroke="#a8a8a8" cx="38" cy="18" rx="7" ry="18" transform="rotate(-10 38 18)"/><ellipse fill="#FFFFFF" stroke="#a8a8a8" cx="60" cy="18" rx="7" ry="18" transform="rotate(10 60 18)"/>
+<ellipse fill="#FFC0D0" cx="38" cy="20" rx="3" ry="11" transform="rotate(-10 38 20)"/><ellipse fill="#FFC0D0" cx="60" cy="20" rx="3" ry="11" transform="rotate(10 60 20)"/>
+<ellipse fill="#FFFFFF" stroke="#a8a8a8" cx="50" cy="74" rx="24" ry="18"/>
+<circle fill="#FFFFFF" stroke="#a8a8a8" cx="50" cy="48" r="17"/>
+<circle cx="43" cy="46" r="2.8" fill="#3A3350" stroke="none"/><circle cx="43.98" cy="45.02" r="0.9239999999999999" fill="#fff" stroke="none"/><circle cx="57" cy="46" r="2.8" fill="#3A3350" stroke="none"/><circle cx="57.98" cy="45.02" r="0.9239999999999999" fill="#fff" stroke="none"/><path fill="#FF8FA0" d="M48 52 L52 52 L50 54.5Z"/><ellipse cx="38" cy="54" rx="3.6" ry="2.2" fill="#FF8FA0" opacity=".55" stroke="none"/><ellipse cx="62" cy="54" rx="3.6" ry="2.2" fill="#FF8FA0" opacity=".55" stroke="none"/>
+<circle fill="#FFFFFF" stroke="#a8a8a8" cx="76" cy="80" r="6"/></g></svg>

@@ -1,0 +1,2279 @@
+{
+ "id": "restaurant",
+ "names": {
+  "en": "Dim Sum Restaurant",
+  "zh": "港式飲茶",
+  "ja": "ちゅうかりょうりや"
+ },
+ "variants": [
+  "day",
+  "evening"
+ ],
+ "size": [
+  2732,
+  2048
+ ],
+ "mood": "#F3D9B5",
+ "slots": [
+  {
+   "id": "s1",
+   "x": 0.8129,
+   "y": 0.6173,
+   "scale": 0.69,
+   "depth": 2,
+   "surface": "table",
+   "region": "table3-top",
+   "area": "on the pink table",
+   "relations": [
+    {
+     "type": "on",
+     "anchor": "table3"
+    }
+   ],
+   "accepts": [
+    "table"
+   ]
+  },
+  {
+   "id": "s2",
+   "x": 0.8858,
+   "y": 0.611,
+   "scale": 0.67,
+   "depth": 2,
+   "surface": "table",
+   "region": "table3-top",
+   "area": "on the pink table",
+   "relations": [
+    {
+     "type": "on",
+     "anchor": "table3"
+    }
+   ],
+   "accepts": [
+    "table"
+   ]
+  },
+  {
+   "id": "s3",
+   "x": 0.8741,
+   "y": 0.5836,
+   "scale": 0.6,
+   "depth": 2,
+   "surface": "table",
+   "region": "table3-top",
+   "area": "on the pink table",
+   "relations": [
+    {
+     "type": "on",
+     "anchor": "table3"
+    }
+   ],
+   "accepts": [
+    "table"
+   ]
+  },
+  {
+   "id": "s4",
+   "x": 0.9254,
+   "y": 0.5919,
+   "scale": 0.63,
+   "depth": 2,
+   "surface": "table",
+   "region": "table3-top",
+   "area": "on the pink table",
+   "relations": [
+    {
+     "type": "on",
+     "anchor": "table3"
+    }
+   ],
+   "accepts": [
+    "table"
+   ]
+  },
+  {
+   "id": "s5",
+   "x": 0.9228,
+   "y": 0.6253,
+   "scale": 0.71,
+   "depth": 2,
+   "surface": "table",
+   "region": "table3-top",
+   "area": "on the pink table",
+   "relations": [
+    {
+     "type": "on",
+     "anchor": "table3"
+    }
+   ],
+   "accepts": [
+    "table"
+   ]
+  },
+  {
+   "id": "s6",
+   "x": 0.259,
+   "y": 0.6341,
+   "scale": 0.67,
+   "depth": 3,
+   "surface": "table",
+   "region": "table1-top",
+   "area": "on the white table",
+   "relations": [
+    {
+     "type": "on",
+     "anchor": "table1"
+    }
+   ],
+   "accepts": [
+    "table"
+   ]
+  },
+  {
+   "id": "s7",
+   "x": 0.1409,
+   "y": 0.6392,
+   "scale": 0.68,
+   "depth": 3,
+   "surface": "table",
+   "region": "table1-top",
+   "area": "on the white table",
+   "relations": [
+    {
+     "type": "on",
+     "anchor": "table1"
+    }
+   ],
+   "accepts": [
+    "table"
+   ]
+  },
+  {
+   "id": "s8",
+   "x": 0.3424,
+   "y": 0.6583,
+   "scale": 0.72,
+   "depth": 3,
+   "surface": "table",
+   "region": "table1-top",
+   "area": "on the white table",
+   "relations": [
+    {
+     "type": "on",
+     "anchor": "table1"
+    }
+   ],
+   "accepts": [
+    "table"
+   ]
+  },
+  {
+   "id": "s9",
+   "x": 0.1377,
+   "y": 0.6808,
+   "scale": 0.78,
+   "depth": 3,
+   "surface": "table",
+   "region": "table1-top",
+   "area": "on the white table",
+   "relations": [
+    {
+     "type": "on",
+     "anchor": "table1"
+    }
+   ],
+   "accepts": [
+    "table"
+   ]
+  },
+  {
+   "id": "s10",
+   "x": 0.1858,
+   "y": 0.6797,
+   "scale": 0.77,
+   "depth": 3,
+   "surface": "table",
+   "region": "table1-top",
+   "area": "on the white table",
+   "relations": [
+    {
+     "type": "on",
+     "anchor": "table1"
+    }
+   ],
+   "accepts": [
+    "table"
+   ]
+  },
+  {
+   "id": "s11",
+   "x": 0.1933,
+   "y": 0.6442,
+   "scale": 0.69,
+   "depth": 3,
+   "surface": "table",
+   "region": "table1-top",
+   "area": "on the white table",
+   "relations": [
+    {
+     "type": "on",
+     "anchor": "table1"
+    }
+   ],
+   "accepts": [
+    "table"
+   ]
+  },
+  {
+   "id": "s12",
+   "x": 0.2638,
+   "y": 0.6724,
+   "scale": 0.76,
+   "depth": 3,
+   "surface": "table",
+   "region": "table1-top",
+   "area": "on the white table",
+   "relations": [
+    {
+     "type": "on",
+     "anchor": "table1"
+    }
+   ],
+   "accepts": [
+    "table"
+   ]
+  },
+  {
+   "id": "s13",
+   "x": 0.2965,
+   "y": 0.6378,
+   "scale": 0.68,
+   "depth": 3,
+   "surface": "table",
+   "region": "table1-top",
+   "area": "on the white table",
+   "relations": [
+    {
+     "type": "on",
+     "anchor": "table1"
+    }
+   ],
+   "accepts": [
+    "table"
+   ]
+  },
+  {
+   "id": "s14",
+   "x": 0.307,
+   "y": 0.6777,
+   "scale": 0.77,
+   "depth": 3,
+   "surface": "table",
+   "region": "table1-top",
+   "area": "on the white table",
+   "relations": [
+    {
+     "type": "on",
+     "anchor": "table1"
+    }
+   ],
+   "accepts": [
+    "table"
+   ]
+  },
+  {
+   "id": "s15",
+   "x": 0.5349,
+   "y": 0.7431,
+   "scale": 0.8,
+   "depth": 4,
+   "surface": "table",
+   "region": "table2-top",
+   "area": "on the yellow table",
+   "relations": [
+    {
+     "type": "on",
+     "anchor": "table2"
+    }
+   ],
+   "accepts": [
+    "table"
+   ]
+  },
+  {
+   "id": "s16",
+   "x": 0.6393,
+   "y": 0.7479,
+   "scale": 0.81,
+   "depth": 4,
+   "surface": "table",
+   "region": "table2-top",
+   "area": "on the yellow table",
+   "relations": [
+    {
+     "type": "on",
+     "anchor": "table2"
+    }
+   ],
+   "accepts": [
+    "table"
+   ]
+  },
+  {
+   "id": "s17",
+   "x": 0.7069,
+   "y": 0.735,
+   "scale": 0.78,
+   "depth": 4,
+   "surface": "table",
+   "region": "table2-top",
+   "area": "on the yellow table",
+   "relations": [
+    {
+     "type": "on",
+     "anchor": "table2"
+    }
+   ],
+   "accepts": [
+    "table"
+   ]
+  },
+  {
+   "id": "s18",
+   "x": 0.591,
+   "y": 0.7533,
+   "scale": 0.82,
+   "depth": 4,
+   "surface": "table",
+   "region": "table2-top",
+   "area": "on the yellow table",
+   "relations": [
+    {
+     "type": "on",
+     "anchor": "table2"
+    }
+   ],
+   "accepts": [
+    "table"
+   ]
+  },
+  {
+   "id": "s19",
+   "x": 0.756,
+   "y": 0.7457,
+   "scale": 0.81,
+   "depth": 4,
+   "surface": "table",
+   "region": "table2-top",
+   "area": "on the yellow table",
+   "relations": [
+    {
+     "type": "on",
+     "anchor": "table2"
+    }
+   ],
+   "accepts": [
+    "table"
+   ]
+  },
+  {
+   "id": "s20",
+   "x": 0.7158,
+   "y": 0.7746,
+   "scale": 0.87,
+   "depth": 4,
+   "surface": "table",
+   "region": "table2-top",
+   "area": "on the yellow table",
+   "relations": [
+    {
+     "type": "on",
+     "anchor": "table2"
+    }
+   ],
+   "accepts": [
+    "table"
+   ]
+  },
+  {
+   "id": "s21",
+   "x": 0.6642,
+   "y": 0.7122,
+   "scale": 0.73,
+   "depth": 4,
+   "surface": "table",
+   "region": "table2-top",
+   "area": "on the yellow table",
+   "relations": [
+    {
+     "type": "on",
+     "anchor": "table2"
+    }
+   ],
+   "accepts": [
+    "table"
+   ]
+  },
+  {
+   "id": "s22",
+   "x": 0.5754,
+   "y": 0.7163,
+   "scale": 0.74,
+   "depth": 4,
+   "surface": "table",
+   "region": "table2-top",
+   "area": "on the yellow table",
+   "relations": [
+    {
+     "type": "on",
+     "anchor": "table2"
+    }
+   ],
+   "accepts": [
+    "table"
+   ]
+  },
+  {
+   "id": "s23",
+   "x": 0.6214,
+   "y": 0.7166,
+   "scale": 0.74,
+   "depth": 4,
+   "surface": "table",
+   "region": "table2-top",
+   "area": "on the yellow table",
+   "relations": [
+    {
+     "type": "on",
+     "anchor": "table2"
+    }
+   ],
+   "accepts": [
+    "table"
+   ]
+  },
+  {
+   "id": "s24",
+   "x": 0.1927,
+   "y": 0.8204,
+   "scale": 0.84,
+   "depth": 3,
+   "surface": "ground",
+   "region": "under-table1",
+   "area": "under the white table",
+   "relations": [
+    {
+     "type": "under",
+     "anchor": "table1"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s25",
+   "x": 0.2485,
+   "y": 0.8189,
+   "scale": 0.84,
+   "depth": 3,
+   "surface": "ground",
+   "region": "under-table1",
+   "area": "under the white table",
+   "relations": [
+    {
+     "type": "under",
+     "anchor": "table1"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s26",
+   "x": 0.3097,
+   "y": 0.7865,
+   "scale": 0.81,
+   "depth": 3,
+   "surface": "ground",
+   "region": "under-table1",
+   "area": "under the white table",
+   "relations": [
+    {
+     "type": "under",
+     "anchor": "table1"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s27",
+   "x": 0.6529,
+   "y": 0.8655,
+   "scale": 0.92,
+   "depth": 4,
+   "surface": "ground",
+   "region": "under-table2",
+   "area": "under the yellow table",
+   "relations": [
+    {
+     "type": "under",
+     "anchor": "table2"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s28",
+   "x": 0.5602,
+   "y": 0.8838,
+   "scale": 0.94,
+   "depth": 4,
+   "surface": "ground",
+   "region": "under-table2",
+   "area": "under the yellow table",
+   "relations": [
+    {
+     "type": "under",
+     "anchor": "table2"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s29",
+   "x": 0.7182,
+   "y": 0.8569,
+   "scale": 0.91,
+   "depth": 4,
+   "surface": "ground",
+   "region": "under-table2",
+   "area": "under the yellow table",
+   "relations": [
+    {
+     "type": "under",
+     "anchor": "table2"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s30",
+   "x": 0.1059,
+   "y": 0.3241,
+   "scale": 0.75,
+   "depth": 1,
+   "surface": "tank",
+   "region": "tank",
+   "area": "in the fish tank",
+   "relations": [
+    {
+     "type": "in",
+     "anchor": "tank"
+    }
+   ],
+   "accepts": [
+    "tank"
+   ]
+  },
+  {
+   "id": "s31",
+   "x": 0.0691,
+   "y": 0.3645,
+   "scale": 0.75,
+   "depth": 1,
+   "surface": "tank",
+   "region": "tank",
+   "area": "in the fish tank",
+   "relations": [
+    {
+     "type": "in",
+     "anchor": "tank"
+    }
+   ],
+   "accepts": [
+    "tank"
+   ]
+  },
+  {
+   "id": "s32",
+   "x": 0.1406,
+   "y": 0.4115,
+   "scale": 0.75,
+   "depth": 1,
+   "surface": "tank",
+   "region": "tank",
+   "area": "in the fish tank",
+   "relations": [
+    {
+     "type": "in",
+     "anchor": "tank"
+    }
+   ],
+   "accepts": [
+    "tank"
+   ]
+  },
+  {
+   "id": "s33",
+   "x": 0.2036,
+   "y": 0.3586,
+   "scale": 0.75,
+   "depth": 1,
+   "surface": "tank",
+   "region": "tank",
+   "area": "in the fish tank",
+   "relations": [
+    {
+     "type": "in",
+     "anchor": "tank"
+    }
+   ],
+   "accepts": [
+    "tank"
+   ]
+  },
+  {
+   "id": "s34",
+   "x": 0.0834,
+   "y": 0.4014,
+   "scale": 0.75,
+   "depth": 1,
+   "surface": "tank",
+   "region": "tank",
+   "area": "in the fish tank",
+   "relations": [
+    {
+     "type": "in",
+     "anchor": "tank"
+    }
+   ],
+   "accepts": [
+    "tank"
+   ]
+  },
+  {
+   "id": "s35",
+   "x": 0.3806,
+   "y": 0.4016,
+   "scale": 0.7,
+   "depth": 1,
+   "surface": "sill",
+   "region": "sill1",
+   "area": "by the window",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "window"
+    }
+   ],
+   "accepts": [
+    "sill"
+   ]
+  },
+  {
+   "id": "s36",
+   "x": 0.3311,
+   "y": 0.3999,
+   "scale": 0.7,
+   "depth": 1,
+   "surface": "sill",
+   "region": "sill1",
+   "area": "by the window",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "window"
+    }
+   ],
+   "accepts": [
+    "sill"
+   ]
+  },
+  {
+   "id": "s37",
+   "x": 0.4385,
+   "y": 0.4023,
+   "scale": 0.7,
+   "depth": 1,
+   "surface": "sill",
+   "region": "sill1",
+   "area": "by the window",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "window"
+    }
+   ],
+   "accepts": [
+    "sill"
+   ]
+  },
+  {
+   "id": "s38",
+   "x": 0.6075,
+   "y": 0.401,
+   "scale": 0.7,
+   "depth": 1,
+   "surface": "sill",
+   "region": "sill2",
+   "area": "by the window",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "window"
+    }
+   ],
+   "accepts": [
+    "sill"
+   ]
+  },
+  {
+   "id": "s39",
+   "x": 0.5531,
+   "y": 0.4021,
+   "scale": 0.7,
+   "depth": 1,
+   "surface": "sill",
+   "region": "sill2",
+   "area": "by the window",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "window"
+    }
+   ],
+   "accepts": [
+    "sill"
+   ]
+  },
+  {
+   "id": "s40",
+   "x": 0.6685,
+   "y": 0.4011,
+   "scale": 0.7,
+   "depth": 1,
+   "surface": "sill",
+   "region": "sill2",
+   "area": "by the window",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "window"
+    }
+   ],
+   "accepts": [
+    "sill"
+   ]
+  },
+  {
+   "id": "s41",
+   "x": 0.9196,
+   "y": 0.2741,
+   "scale": 0.66,
+   "depth": 1,
+   "surface": "shelf",
+   "region": "shelf-top",
+   "area": "on the shelf",
+   "relations": [
+    {
+     "type": "on",
+     "anchor": "shelf"
+    }
+   ],
+   "accepts": [
+    "shelf"
+   ]
+  },
+  {
+   "id": "s42",
+   "x": 0.7926,
+   "y": 0.2728,
+   "scale": 0.66,
+   "depth": 1,
+   "surface": "shelf",
+   "region": "shelf-top",
+   "area": "on the shelf",
+   "relations": [
+    {
+     "type": "on",
+     "anchor": "shelf"
+    }
+   ],
+   "accepts": [
+    "shelf"
+   ]
+  },
+  {
+   "id": "s43",
+   "x": 0.83,
+   "y": 0.2733,
+   "scale": 0.66,
+   "depth": 1,
+   "surface": "shelf",
+   "region": "shelf-top",
+   "area": "on the shelf",
+   "relations": [
+    {
+     "type": "on",
+     "anchor": "shelf"
+    }
+   ],
+   "accepts": [
+    "shelf"
+   ]
+  },
+  {
+   "id": "s44",
+   "x": 0.8692,
+   "y": 0.2718,
+   "scale": 0.66,
+   "depth": 1,
+   "surface": "shelf",
+   "region": "shelf-top",
+   "area": "on the shelf",
+   "relations": [
+    {
+     "type": "on",
+     "anchor": "shelf"
+    }
+   ],
+   "accepts": [
+    "shelf"
+   ]
+  },
+  {
+   "id": "s45",
+   "x": 0.8145,
+   "y": 0.4306,
+   "scale": 0.68,
+   "depth": 1,
+   "surface": "shelf",
+   "region": "shelf-low",
+   "area": "on the shelf",
+   "relations": [
+    {
+     "type": "on",
+     "anchor": "shelf"
+    }
+   ],
+   "accepts": [
+    "shelf"
+   ]
+  },
+  {
+   "id": "s46",
+   "x": 0.9319,
+   "y": 0.4297,
+   "scale": 0.68,
+   "depth": 1,
+   "surface": "shelf",
+   "region": "shelf-low",
+   "area": "on the shelf",
+   "relations": [
+    {
+     "type": "on",
+     "anchor": "shelf"
+    }
+   ],
+   "accepts": [
+    "shelf"
+   ]
+  },
+  {
+   "id": "s47",
+   "x": 0.8525,
+   "y": 0.4293,
+   "scale": 0.68,
+   "depth": 1,
+   "surface": "shelf",
+   "region": "shelf-low",
+   "area": "on the shelf",
+   "relations": [
+    {
+     "type": "on",
+     "anchor": "shelf"
+    }
+   ],
+   "accepts": [
+    "shelf"
+   ]
+  },
+  {
+   "id": "s48",
+   "x": 0.7768,
+   "y": 0.4293,
+   "scale": 0.68,
+   "depth": 1,
+   "surface": "shelf",
+   "region": "shelf-low",
+   "area": "on the shelf",
+   "relations": [
+    {
+     "type": "on",
+     "anchor": "shelf"
+    }
+   ],
+   "accepts": [
+    "shelf"
+   ]
+  },
+  {
+   "id": "s49",
+   "x": 0.4816,
+   "y": 0.5813,
+   "scale": 0.72,
+   "depth": 2,
+   "surface": "table",
+   "region": "cart-top",
+   "area": "on the tea cart",
+   "relations": [
+    {
+     "type": "on",
+     "anchor": "cart"
+    }
+   ],
+   "accepts": [
+    "table"
+   ]
+  },
+  {
+   "id": "s50",
+   "x": 0.4023,
+   "y": 0.5791,
+   "scale": 0.72,
+   "depth": 2,
+   "surface": "table",
+   "region": "cart-top",
+   "area": "on the tea cart",
+   "relations": [
+    {
+     "type": "on",
+     "anchor": "cart"
+    }
+   ],
+   "accepts": [
+    "table"
+   ]
+  },
+  {
+   "id": "s51",
+   "x": 0.462,
+   "y": 0.6865,
+   "scale": 0.72,
+   "depth": 2,
+   "surface": "table",
+   "region": "cart-low",
+   "area": "on the tea cart",
+   "relations": [
+    {
+     "type": "on",
+     "anchor": "cart"
+    }
+   ],
+   "accepts": [
+    "table"
+   ]
+  },
+  {
+   "id": "s52",
+   "x": 0.4084,
+   "y": 0.6858,
+   "scale": 0.72,
+   "depth": 2,
+   "surface": "table",
+   "region": "cart-low",
+   "area": "on the tea cart",
+   "relations": [
+    {
+     "type": "on",
+     "anchor": "cart"
+    }
+   ],
+   "accepts": [
+    "table"
+   ]
+  },
+  {
+   "id": "s53",
+   "x": 0.6286,
+   "y": 0.6394,
+   "scale": 0.73,
+   "depth": 2,
+   "surface": "ground",
+   "region": "floor-back",
+   "area": "by the tea cart",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "cart"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s54",
+   "x": 0.4985,
+   "y": 0.6578,
+   "scale": 0.75,
+   "depth": 2,
+   "surface": "ground",
+   "region": "floor-back",
+   "area": "by the tea cart",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "cart"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s55",
+   "x": 0.4075,
+   "y": 0.6418,
+   "scale": 0.73,
+   "depth": 2,
+   "surface": "ground",
+   "region": "floor-back",
+   "area": "by the tea cart",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "cart"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s56",
+   "x": 0.545,
+   "y": 0.6666,
+   "scale": 0.76,
+   "depth": 2,
+   "surface": "ground",
+   "region": "floor-back",
+   "area": "by the tea cart",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "cart"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s57",
+   "x": 0.4156,
+   "y": 0.8273,
+   "scale": 0.89,
+   "depth": 3,
+   "surface": "ground",
+   "region": "floor-mid",
+   "area": "by the tea cart",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "cart"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s58",
+   "x": 0.4672,
+   "y": 0.7961,
+   "scale": 0.87,
+   "depth": 3,
+   "surface": "ground",
+   "region": "floor-mid",
+   "area": "by the tea cart",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "cart"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s59",
+   "x": 0.455,
+   "y": 0.8755,
+   "scale": 0.92,
+   "depth": 3,
+   "surface": "ground",
+   "region": "floor-mid",
+   "area": "by the tea cart",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "cart"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s60",
+   "x": 0.9672,
+   "y": 0.7946,
+   "scale": 0.88,
+   "depth": 3,
+   "surface": "ground",
+   "region": "floor-right",
+   "area": "by the pink table",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "table3"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s61",
+   "x": 0.9073,
+   "y": 0.7729,
+   "scale": 0.86,
+   "depth": 3,
+   "surface": "ground",
+   "region": "floor-right",
+   "area": "by the pink table",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "table3"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s62",
+   "x": 0.8372,
+   "y": 0.8187,
+   "scale": 0.89,
+   "depth": 3,
+   "surface": "ground",
+   "region": "floor-right",
+   "area": "by the pink table",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "table3"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s63",
+   "x": 0.9672,
+   "y": 0.8762,
+   "scale": 0.94,
+   "depth": 3,
+   "surface": "ground",
+   "region": "floor-right",
+   "area": "by the pink table",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "table3"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s64",
+   "x": 0.1035,
+   "y": 0.7264,
+   "scale": 0.83,
+   "depth": 2,
+   "surface": "ground",
+   "region": "floor-left",
+   "area": "by the fish tank",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "tank"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s65",
+   "x": 0.0998,
+   "y": 0.6526,
+   "scale": 0.8,
+   "depth": 2,
+   "surface": "ground",
+   "region": "floor-left",
+   "area": "by the fish tank",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "tank"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s66",
+   "x": 0.8355,
+   "y": 0.9271,
+   "scale": 1.01,
+   "depth": 5,
+   "surface": "ground",
+   "region": "floor-front",
+   "area": "at the front",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "table2"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s67",
+   "x": 0.1751,
+   "y": 0.9532,
+   "scale": 1.03,
+   "depth": 5,
+   "surface": "ground",
+   "region": "floor-front",
+   "area": "at the front",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "table2"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s68",
+   "x": 0.4542,
+   "y": 0.9647,
+   "scale": 1.04,
+   "depth": 5,
+   "surface": "ground",
+   "region": "floor-front",
+   "area": "at the front",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "table2"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s69",
+   "x": 0.7426,
+   "y": 0.9493,
+   "scale": 1.02,
+   "depth": 5,
+   "surface": "ground",
+   "region": "floor-front",
+   "area": "at the front",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "table2"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s70",
+   "x": 0.6161,
+   "y": 0.931,
+   "scale": 1.01,
+   "depth": 5,
+   "surface": "ground",
+   "region": "floor-front",
+   "area": "at the front",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "table2"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s71",
+   "x": 0.3057,
+   "y": 0.935,
+   "scale": 1.01,
+   "depth": 5,
+   "surface": "ground",
+   "region": "floor-front",
+   "area": "at the front",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "table2"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s72",
+   "x": 0.1056,
+   "y": 0.9313,
+   "scale": 1.01,
+   "depth": 5,
+   "surface": "ground",
+   "region": "floor-front",
+   "area": "at the front",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "table2"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s73",
+   "x": 0.9286,
+   "y": 0.9687,
+   "scale": 1.04,
+   "depth": 5,
+   "surface": "ground",
+   "region": "floor-front",
+   "area": "at the front",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "table2"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s74",
+   "x": 0.5134,
+   "y": 0.9365,
+   "scale": 1.01,
+   "depth": 5,
+   "surface": "ground",
+   "region": "floor-front",
+   "area": "at the front",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "table2"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  }
+ ],
+ "zones": [
+  {
+   "id": "table3-top",
+   "surface": "table",
+   "depth": 2,
+   "scale": [
+    0.59,
+    0.72
+   ],
+   "area": "on the pink table",
+   "relations": [
+    {
+     "type": "on",
+     "anchor": "table3"
+    }
+   ],
+   "poly": [
+    [
+     0.9685,
+     0.6036
+    ],
+    [
+     0.9641,
+     0.6116
+    ],
+    [
+     0.9513,
+     0.6188
+    ],
+    [
+     0.9314,
+     0.6245
+    ],
+    [
+     0.9063,
+     0.6281
+    ],
+    [
+     0.8785,
+     0.6294
+    ],
+    [
+     0.8507,
+     0.6281
+    ],
+    [
+     0.8256,
+     0.6245
+    ],
+    [
+     0.8056,
+     0.6188
+    ],
+    [
+     0.7928,
+     0.6116
+    ],
+    [
+     0.7884,
+     0.6036
+    ],
+    [
+     0.7928,
+     0.5957
+    ],
+    [
+     0.8056,
+     0.5885
+    ],
+    [
+     0.8256,
+     0.5828
+    ],
+    [
+     0.8507,
+     0.5792
+    ],
+    [
+     0.8785,
+     0.5779
+    ],
+    [
+     0.9063,
+     0.5792
+    ],
+    [
+     0.9314,
+     0.5828
+    ],
+    [
+     0.9513,
+     0.5885
+    ],
+    [
+     0.9641,
+     0.5957
+    ]
+   ]
+  },
+  {
+   "id": "table1-top",
+   "surface": "table",
+   "depth": 3,
+   "scale": [
+    0.66,
+    0.81
+   ],
+   "area": "on the white table",
+   "relations": [
+    {
+     "type": "on",
+     "anchor": "table1"
+    }
+   ],
+   "poly": [
+    [
+     0.353,
+     0.6628
+    ],
+    [
+     0.3468,
+     0.6731
+    ],
+    [
+     0.3289,
+     0.6824
+    ],
+    [
+     0.301,
+     0.6898
+    ],
+    [
+     0.2659,
+     0.6945
+    ],
+    [
+     0.2269,
+     0.6961
+    ],
+    [
+     0.188,
+     0.6945
+    ],
+    [
+     0.1528,
+     0.6898
+    ],
+    [
+     0.125,
+     0.6824
+    ],
+    [
+     0.107,
+     0.6731
+    ],
+    [
+     0.1009,
+     0.6628
+    ],
+    [
+     0.107,
+     0.6526
+    ],
+    [
+     0.125,
+     0.6433
+    ],
+    [
+     0.1528,
+     0.6359
+    ],
+    [
+     0.188,
+     0.6312
+    ],
+    [
+     0.2269,
+     0.6295
+    ],
+    [
+     0.2659,
+     0.6312
+    ],
+    [
+     0.301,
+     0.6359
+    ],
+    [
+     0.3289,
+     0.6433
+    ],
+    [
+     0.3468,
+     0.6526
+    ]
+   ]
+  },
+  {
+   "id": "table2-top",
+   "surface": "table",
+   "depth": 4,
+   "scale": [
+    0.73,
+    0.89
+   ],
+   "area": "on the yellow table",
+   "relations": [
+    {
+     "type": "on",
+     "anchor": "table2"
+    }
+   ],
+   "poly": [
+    [
+     0.7853,
+     0.7471
+    ],
+    [
+     0.7784,
+     0.7583
+    ],
+    [
+     0.7583,
+     0.7684
+    ],
+    [
+     0.7271,
+     0.7765
+    ],
+    [
+     0.6878,
+     0.7816
+    ],
+    [
+     0.6442,
+     0.7834
+    ],
+    [
+     0.6006,
+     0.7816
+    ],
+    [
+     0.5613,
+     0.7765
+    ],
+    [
+     0.5301,
+     0.7684
+    ],
+    [
+     0.5101,
+     0.7583
+    ],
+    [
+     0.5031,
+     0.7471
+    ],
+    [
+     0.5101,
+     0.7358
+    ],
+    [
+     0.5301,
+     0.7257
+    ],
+    [
+     0.5613,
+     0.7177
+    ],
+    [
+     0.6006,
+     0.7125
+    ],
+    [
+     0.6442,
+     0.7107
+    ],
+    [
+     0.6878,
+     0.7125
+    ],
+    [
+     0.7271,
+     0.7177
+    ],
+    [
+     0.7583,
+     0.7257
+    ],
+    [
+     0.7784,
+     0.7358
+    ]
+   ]
+  },
+  {
+   "id": "under-table1",
+   "surface": "ground",
+   "depth": 3,
+   "scale": [
+    0.8,
+    0.85
+   ],
+   "area": "under the white table",
+   "relations": [
+    {
+     "type": "under",
+     "anchor": "table1"
+    }
+   ],
+   "poly": [
+    [
+     0.1428,
+     0.7813
+    ],
+    [
+     0.3148,
+     0.7813
+    ],
+    [
+     0.3148,
+     0.8252
+    ],
+    [
+     0.1428,
+     0.8252
+    ]
+   ]
+  },
+  {
+   "id": "under-table2",
+   "surface": "ground",
+   "depth": 4,
+   "scale": [
+    0.9,
+    0.95
+   ],
+   "area": "under the yellow table",
+   "relations": [
+    {
+     "type": "under",
+     "anchor": "table2"
+    }
+   ],
+   "poly": [
+    [
+     0.5564,
+     0.8496
+    ],
+    [
+     0.7321,
+     0.8496
+    ],
+    [
+     0.7321,
+     0.8936
+    ],
+    [
+     0.5564,
+     0.8936
+    ]
+   ]
+  },
+  {
+   "id": "tank",
+   "surface": "tank",
+   "depth": 1,
+   "scale": [
+    0.75,
+    0.75
+   ],
+   "area": "in the fish tank",
+   "relations": [
+    {
+     "type": "in",
+     "anchor": "tank"
+    }
+   ],
+   "poly": [
+    [
+     0.0622,
+     0.3125
+    ],
+    [
+     0.2086,
+     0.3125
+    ],
+    [
+     0.2086,
+     0.4395
+    ],
+    [
+     0.0622,
+     0.4395
+    ]
+   ]
+  },
+  {
+   "id": "sill1",
+   "surface": "sill",
+   "depth": 1,
+   "scale": [
+    0.7,
+    0.7
+   ],
+   "area": "by the window",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "window"
+    }
+   ],
+   "poly": [
+    [
+     0.3184,
+     0.3994
+    ],
+    [
+     0.4722,
+     0.3994
+    ],
+    [
+     0.4722,
+     0.4023
+    ],
+    [
+     0.3184,
+     0.4023
+    ]
+   ]
+  },
+  {
+   "id": "sill2",
+   "surface": "sill",
+   "depth": 1,
+   "scale": [
+    0.7,
+    0.7
+   ],
+   "area": "by the window",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "window"
+    }
+   ],
+   "poly": [
+    [
+     0.5234,
+     0.3994
+    ],
+    [
+     0.6772,
+     0.3994
+    ],
+    [
+     0.6772,
+     0.4023
+    ],
+    [
+     0.5234,
+     0.4023
+    ]
+   ]
+  },
+  {
+   "id": "shelf-top",
+   "surface": "shelf",
+   "depth": 1,
+   "scale": [
+    0.66,
+    0.66
+   ],
+   "area": "on the shelf",
+   "relations": [
+    {
+     "type": "on",
+     "anchor": "shelf"
+    }
+   ],
+   "poly": [
+    [
+     0.7723,
+     0.2715
+    ],
+    [
+     0.9627,
+     0.2715
+    ],
+    [
+     0.9627,
+     0.2744
+    ],
+    [
+     0.7723,
+     0.2744
+    ]
+   ]
+  },
+  {
+   "id": "shelf-low",
+   "surface": "shelf",
+   "depth": 1,
+   "scale": [
+    0.68,
+    0.68
+   ],
+   "area": "on the shelf",
+   "relations": [
+    {
+     "type": "on",
+     "anchor": "shelf"
+    }
+   ],
+   "poly": [
+    [
+     0.7723,
+     0.4277
+    ],
+    [
+     0.9627,
+     0.4277
+    ],
+    [
+     0.9627,
+     0.4307
+    ],
+    [
+     0.7723,
+     0.4307
+    ]
+   ]
+  },
+  {
+   "id": "cart-top",
+   "surface": "table",
+   "depth": 2,
+   "scale": [
+    0.72,
+    0.72
+   ],
+   "area": "on the tea cart",
+   "relations": [
+    {
+     "type": "on",
+     "anchor": "cart"
+    }
+   ],
+   "poly": [
+    [
+     0.3953,
+     0.5786
+    ],
+    [
+     0.4905,
+     0.5786
+    ],
+    [
+     0.4905,
+     0.582
+    ],
+    [
+     0.3953,
+     0.582
+    ]
+   ]
+  },
+  {
+   "id": "cart-low",
+   "surface": "table",
+   "depth": 2,
+   "scale": [
+    0.72,
+    0.72
+   ],
+   "area": "on the tea cart",
+   "relations": [
+    {
+     "type": "on",
+     "anchor": "cart"
+    }
+   ],
+   "poly": [
+    [
+     0.3953,
+     0.6855
+    ],
+    [
+     0.4905,
+     0.6855
+    ],
+    [
+     0.4905,
+     0.6885
+    ],
+    [
+     0.3953,
+     0.6885
+    ]
+   ]
+  },
+  {
+   "id": "floor-back",
+   "surface": "ground",
+   "depth": 2,
+   "scale": [
+    0.72,
+    0.76
+   ],
+   "area": "by the tea cart",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "cart"
+    }
+   ],
+   "poly": [
+    [
+     0.366,
+     0.6348
+    ],
+    [
+     0.6955,
+     0.6348
+    ],
+    [
+     0.6955,
+     0.6689
+    ],
+    [
+     0.366,
+     0.6689
+    ]
+   ]
+  },
+  {
+   "id": "floor-mid",
+   "surface": "ground",
+   "depth": 3,
+   "scale": [
+    0.85,
+    0.92
+   ],
+   "area": "by the tea cart",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "cart"
+    }
+   ],
+   "poly": [
+    [
+     0.388,
+     0.7715
+    ],
+    [
+     0.4758,
+     0.7715
+    ],
+    [
+     0.4758,
+     0.8789
+    ],
+    [
+     0.388,
+     0.8789
+    ]
+   ]
+  },
+  {
+   "id": "floor-right",
+   "surface": "ground",
+   "depth": 3,
+   "scale": [
+    0.85,
+    0.95
+   ],
+   "area": "by the pink table",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "table3"
+    }
+   ],
+   "poly": [
+    [
+     0.8346,
+     0.7617
+    ],
+    [
+     0.9736,
+     0.7617
+    ],
+    [
+     0.9736,
+     0.8887
+    ],
+    [
+     0.8346,
+     0.8887
+    ]
+   ]
+  },
+  {
+   "id": "floor-left",
+   "surface": "ground",
+   "depth": 2,
+   "scale": [
+    0.8,
+    0.85
+   ],
+   "area": "by the fish tank",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "tank"
+    }
+   ],
+   "poly": [
+    [
+     0.0293,
+     0.6445
+    ],
+    [
+     0.1098,
+     0.6445
+    ],
+    [
+     0.1098,
+     0.7617
+    ],
+    [
+     0.0293,
+     0.7617
+    ]
+   ]
+  },
+  {
+   "id": "floor-front",
+   "surface": "ground",
+   "depth": 5,
+   "scale": [
+    1,
+    1.05
+   ],
+   "area": "at the front",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "table2"
+    }
+   ],
+   "poly": [
+    [
+     0.0293,
+     0.918
+    ],
+    [
+     0.97,
+     0.918
+    ],
+    [
+     0.97,
+     0.9814
+    ],
+    [
+     0.0293,
+     0.9814
+    ]
+   ]
+  }
+ ],
+ "anchors": [
+  {
+   "id": "table1",
+   "x": 0.2269,
+   "y": 0.6494,
+   "names": {
+    "en": "the white table",
+    "zh": "白色桌子",
+    "ja": "しろい テーブル"
+   }
+  },
+  {
+   "id": "table2",
+   "x": 0.6442,
+   "y": 0.7324,
+   "names": {
+    "en": "the yellow table",
+    "zh": "黃色桌子",
+    "ja": "きいろい テーブル"
+   }
+  },
+  {
+   "id": "table3",
+   "x": 0.8785,
+   "y": 0.5933,
+   "names": {
+    "en": "the pink table",
+    "zh": "粉紅色桌子",
+    "ja": "ピンクの テーブル"
+   }
+  },
+  {
+   "id": "tank",
+   "x": 0.1354,
+   "y": 0.376,
+   "names": {
+    "en": "the fish tank",
+    "zh": "魚缸",
+    "ja": "すいそう"
+   }
+  },
+  {
+   "id": "window",
+   "x": 0.4978,
+   "y": 0.293,
+   "names": {
+    "en": "the window",
+    "zh": "窗戶",
+    "ja": "まど"
+   }
+  },
+  {
+   "id": "shelf",
+   "x": 0.8675,
+   "y": 0.3516,
+   "names": {
+    "en": "the shelf",
+    "zh": "架子",
+    "ja": "たな"
+   }
+  },
+  {
+   "id": "cart",
+   "x": 0.4429,
+   "y": 0.6348,
+   "names": {
+    "en": "the tea cart",
+    "zh": "點心車",
+    "ja": "ワゴン"
+   }
+  },
+  {
+   "id": "lantern",
+   "x": 0.4978,
+   "y": 0.0977,
+   "names": {
+    "en": "the lantern",
+    "zh": "燈籠",
+    "ja": "ちょうちん"
+   }
+  }
+ ]
+}

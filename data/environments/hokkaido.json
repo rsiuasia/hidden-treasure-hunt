@@ -1,0 +1,1738 @@
+{
+ "id": "hokkaido",
+ "names": {
+  "en": "Snowy Village",
+  "zh": "北海道雪村",
+  "ja": "ゆきの むら"
+ },
+ "variants": [
+  "day",
+  "dusk",
+  "night"
+ ],
+ "size": [
+  2732,
+  2048
+ ],
+ "mood": "#DCE8F6",
+ "slots": [
+  {
+   "id": "s1",
+   "x": 0.8563,
+   "y": 0.1842,
+   "scale": 0.84,
+   "depth": 1,
+   "surface": "sky",
+   "region": "sky",
+   "area": "in the sky",
+   "relations": [
+    {
+     "type": "in",
+     "anchor": "sky"
+    }
+   ],
+   "accepts": [
+    "sky"
+   ]
+  },
+  {
+   "id": "s2",
+   "x": 0.3534,
+   "y": 0.1385,
+   "scale": 0.83,
+   "depth": 1,
+   "surface": "sky",
+   "region": "sky",
+   "area": "in the sky",
+   "relations": [
+    {
+     "type": "in",
+     "anchor": "sky"
+    }
+   ],
+   "accepts": [
+    "sky"
+   ]
+  },
+  {
+   "id": "s3",
+   "x": 0.2039,
+   "y": 0.1311,
+   "scale": 0.82,
+   "depth": 1,
+   "surface": "sky",
+   "region": "sky",
+   "area": "in the sky",
+   "relations": [
+    {
+     "type": "in",
+     "anchor": "sky"
+    }
+   ],
+   "accepts": [
+    "sky"
+   ]
+  },
+  {
+   "id": "s4",
+   "x": 0.5555,
+   "y": 0.1359,
+   "scale": 0.82,
+   "depth": 1,
+   "surface": "sky",
+   "region": "sky",
+   "area": "in the sky",
+   "relations": [
+    {
+     "type": "in",
+     "anchor": "sky"
+    }
+   ],
+   "accepts": [
+    "sky"
+   ]
+  },
+  {
+   "id": "s5",
+   "x": 0.0687,
+   "y": 0.1438,
+   "scale": 0.83,
+   "depth": 1,
+   "surface": "sky",
+   "region": "sky",
+   "area": "in the sky",
+   "relations": [
+    {
+     "type": "in",
+     "anchor": "sky"
+    }
+   ],
+   "accepts": [
+    "sky"
+   ]
+  },
+  {
+   "id": "s6",
+   "x": 0.4367,
+   "y": 0.2077,
+   "scale": 0.85,
+   "depth": 1,
+   "surface": "sky",
+   "region": "sky",
+   "area": "in the sky",
+   "relations": [
+    {
+     "type": "in",
+     "anchor": "sky"
+    }
+   ],
+   "accepts": [
+    "sky"
+   ]
+  },
+  {
+   "id": "s7",
+   "x": 0.1642,
+   "y": 0.3872,
+   "scale": 0.65,
+   "depth": 1,
+   "surface": "roof",
+   "region": "roof-red",
+   "area": "on the red roof",
+   "relations": [
+    {
+     "type": "on",
+     "anchor": "redhouse"
+    }
+   ],
+   "accepts": [
+    "roof"
+   ]
+  },
+  {
+   "id": "s8",
+   "x": 0.2285,
+   "y": 0.3901,
+   "scale": 0.65,
+   "depth": 1,
+   "surface": "roof",
+   "region": "roof-red",
+   "area": "on the red roof",
+   "relations": [
+    {
+     "type": "on",
+     "anchor": "redhouse"
+    }
+   ],
+   "accepts": [
+    "roof"
+   ]
+  },
+  {
+   "id": "s9",
+   "x": 0.3863,
+   "y": 0.3982,
+   "scale": 0.62,
+   "depth": 1,
+   "surface": "roof",
+   "region": "roof-blue",
+   "area": "on the blue roof",
+   "relations": [
+    {
+     "type": "on",
+     "anchor": "bluehouse"
+    }
+   ],
+   "accepts": [
+    "roof"
+   ]
+  },
+  {
+   "id": "s10",
+   "x": 0.4313,
+   "y": 0.3995,
+   "scale": 0.62,
+   "depth": 1,
+   "surface": "roof",
+   "region": "roof-blue",
+   "area": "on the blue roof",
+   "relations": [
+    {
+     "type": "on",
+     "anchor": "bluehouse"
+    }
+   ],
+   "accepts": [
+    "roof"
+   ]
+  },
+  {
+   "id": "s11",
+   "x": 0.8776,
+   "y": 0.3877,
+   "scale": 0.62,
+   "depth": 1,
+   "surface": "roof",
+   "region": "roof-station",
+   "area": "on the station roof",
+   "relations": [
+    {
+     "type": "on",
+     "anchor": "station"
+    }
+   ],
+   "accepts": [
+    "roof"
+   ]
+  },
+  {
+   "id": "s12",
+   "x": 0.7844,
+   "y": 0.3867,
+   "scale": 0.62,
+   "depth": 1,
+   "surface": "roof",
+   "region": "roof-station",
+   "area": "on the station roof",
+   "relations": [
+    {
+     "type": "on",
+     "anchor": "station"
+    }
+   ],
+   "accepts": [
+    "roof"
+   ]
+  },
+  {
+   "id": "s13",
+   "x": 0.7004,
+   "y": 0.3873,
+   "scale": 0.62,
+   "depth": 1,
+   "surface": "roof",
+   "region": "roof-station",
+   "area": "on the station roof",
+   "relations": [
+    {
+     "type": "on",
+     "anchor": "station"
+    }
+   ],
+   "accepts": [
+    "roof"
+   ]
+  },
+  {
+   "id": "s14",
+   "x": 0.8853,
+   "y": 0.5387,
+   "scale": 0.7,
+   "depth": 2,
+   "surface": "ground",
+   "region": "platform",
+   "area": "at the station",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "station"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s15",
+   "x": 0.7117,
+   "y": 0.5394,
+   "scale": 0.7,
+   "depth": 2,
+   "surface": "ground",
+   "region": "platform",
+   "area": "at the station",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "station"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s16",
+   "x": 0.8302,
+   "y": 0.5397,
+   "scale": 0.7,
+   "depth": 2,
+   "surface": "ground",
+   "region": "platform",
+   "area": "at the station",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "station"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s17",
+   "x": 0.6539,
+   "y": 0.5399,
+   "scale": 0.7,
+   "depth": 2,
+   "surface": "ground",
+   "region": "platform",
+   "area": "at the station",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "station"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s18",
+   "x": 0.7757,
+   "y": 0.5393,
+   "scale": 0.7,
+   "depth": 2,
+   "surface": "ground",
+   "region": "platform",
+   "area": "at the station",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "station"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s19",
+   "x": 0.4075,
+   "y": 0.583,
+   "scale": 0.74,
+   "depth": 2,
+   "surface": "ground",
+   "region": "snow-back",
+   "area": "by the houses",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "redhouse"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s20",
+   "x": 0.1046,
+   "y": 0.611,
+   "scale": 0.78,
+   "depth": 2,
+   "surface": "ground",
+   "region": "snow-back",
+   "area": "by the houses",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "redhouse"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s21",
+   "x": 0.5301,
+   "y": 0.6094,
+   "scale": 0.77,
+   "depth": 2,
+   "surface": "ground",
+   "region": "snow-back",
+   "area": "by the houses",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "redhouse"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s22",
+   "x": 0.4724,
+   "y": 0.584,
+   "scale": 0.74,
+   "depth": 2,
+   "surface": "ground",
+   "region": "snow-back",
+   "area": "by the houses",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "redhouse"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s23",
+   "x": 0.2818,
+   "y": 0.5735,
+   "scale": 0.73,
+   "depth": 2,
+   "surface": "ground",
+   "region": "snow-back",
+   "area": "by the houses",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "redhouse"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s24",
+   "x": 0.0698,
+   "y": 0.5834,
+   "scale": 0.74,
+   "depth": 2,
+   "surface": "ground",
+   "region": "snow-back",
+   "area": "by the houses",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "redhouse"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s25",
+   "x": 0.5981,
+   "y": 0.6099,
+   "scale": 0.77,
+   "depth": 2,
+   "surface": "ground",
+   "region": "snow-back",
+   "area": "by the houses",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "redhouse"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s26",
+   "x": 0.917,
+   "y": 0.7596,
+   "scale": 0.85,
+   "depth": 2,
+   "surface": "ground",
+   "region": "snow-fence",
+   "area": "by the fence",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "tree"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s27",
+   "x": 0.7896,
+   "y": 0.7441,
+   "scale": 0.83,
+   "depth": 2,
+   "surface": "ground",
+   "region": "snow-fence",
+   "area": "by the fence",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "tree"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s28",
+   "x": 0.9691,
+   "y": 0.7497,
+   "scale": 0.84,
+   "depth": 2,
+   "surface": "ground",
+   "region": "snow-fence",
+   "area": "by the fence",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "tree"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s29",
+   "x": 0.7368,
+   "y": 0.7414,
+   "scale": 0.83,
+   "depth": 2,
+   "surface": "ground",
+   "region": "snow-fence",
+   "area": "by the fence",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "tree"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s30",
+   "x": 0.493,
+   "y": 0.8087,
+   "scale": 0.86,
+   "depth": 3,
+   "surface": "ice",
+   "region": "pond",
+   "area": "on the frozen pond",
+   "relations": [
+    {
+     "type": "on",
+     "anchor": "pond"
+    }
+   ],
+   "accepts": [
+    "ice"
+   ]
+  },
+  {
+   "id": "s31",
+   "x": 0.3978,
+   "y": 0.7585,
+   "scale": 0.82,
+   "depth": 3,
+   "surface": "ice",
+   "region": "pond",
+   "area": "on the frozen pond",
+   "relations": [
+    {
+     "type": "on",
+     "anchor": "pond"
+    }
+   ],
+   "accepts": [
+    "ice"
+   ]
+  },
+  {
+   "id": "s32",
+   "x": 0.5837,
+   "y": 0.7971,
+   "scale": 0.85,
+   "depth": 3,
+   "surface": "ice",
+   "region": "pond",
+   "area": "on the frozen pond",
+   "relations": [
+    {
+     "type": "on",
+     "anchor": "pond"
+    }
+   ],
+   "accepts": [
+    "ice"
+   ]
+  },
+  {
+   "id": "s33",
+   "x": 0.5179,
+   "y": 0.7542,
+   "scale": 0.81,
+   "depth": 3,
+   "surface": "ice",
+   "region": "pond",
+   "area": "on the frozen pond",
+   "relations": [
+    {
+     "type": "on",
+     "anchor": "pond"
+    }
+   ],
+   "accepts": [
+    "ice"
+   ]
+  },
+  {
+   "id": "s34",
+   "x": 0.4186,
+   "y": 0.821,
+   "scale": 0.87,
+   "depth": 3,
+   "surface": "ice",
+   "region": "pond",
+   "area": "on the frozen pond",
+   "relations": [
+    {
+     "type": "on",
+     "anchor": "pond"
+    }
+   ],
+   "accepts": [
+    "ice"
+   ]
+  },
+  {
+   "id": "s35",
+   "x": 0.1802,
+   "y": 0.8854,
+   "scale": 0.88,
+   "depth": 3,
+   "surface": "water",
+   "region": "spring",
+   "area": "in the hot spring",
+   "relations": [
+    {
+     "type": "in",
+     "anchor": "spring"
+    }
+   ],
+   "accepts": [
+    "water"
+   ]
+  },
+  {
+   "id": "s36",
+   "x": 0.0895,
+   "y": 0.8758,
+   "scale": 0.87,
+   "depth": 3,
+   "surface": "water",
+   "region": "spring",
+   "area": "in the hot spring",
+   "relations": [
+    {
+     "type": "in",
+     "anchor": "spring"
+    }
+   ],
+   "accepts": [
+    "water"
+   ]
+  },
+  {
+   "id": "s37",
+   "x": 0.1378,
+   "y": 0.8624,
+   "scale": 0.86,
+   "depth": 3,
+   "surface": "water",
+   "region": "spring",
+   "area": "in the hot spring",
+   "relations": [
+    {
+     "type": "in",
+     "anchor": "spring"
+    }
+   ],
+   "accepts": [
+    "water"
+   ]
+  },
+  {
+   "id": "s38",
+   "x": 0.2281,
+   "y": 0.745,
+   "scale": 0.87,
+   "depth": 3,
+   "surface": "ground",
+   "region": "snow-left",
+   "area": "by the hot spring",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "lamp"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s39",
+   "x": 0.1653,
+   "y": 0.7434,
+   "scale": 0.87,
+   "depth": 3,
+   "surface": "ground",
+   "region": "snow-left",
+   "area": "by the hot spring",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "lamp"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s40",
+   "x": 0.1268,
+   "y": 0.6859,
+   "scale": 0.83,
+   "depth": 3,
+   "surface": "ground",
+   "region": "snow-left",
+   "area": "by the hot spring",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "lamp"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s41",
+   "x": 0.0904,
+   "y": 0.7406,
+   "scale": 0.87,
+   "depth": 3,
+   "surface": "ground",
+   "region": "snow-left",
+   "area": "by the hot spring",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "lamp"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s42",
+   "x": 0.4249,
+   "y": 0.6873,
+   "scale": 0.84,
+   "depth": 3,
+   "surface": "ground",
+   "region": "snow-mid",
+   "area": "by the frozen pond",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "pond"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s43",
+   "x": 0.5514,
+   "y": 0.6898,
+   "scale": 0.84,
+   "depth": 3,
+   "surface": "ground",
+   "region": "snow-mid",
+   "area": "by the frozen pond",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "pond"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s44",
+   "x": 0.4705,
+   "y": 0.6554,
+   "scale": 0.82,
+   "depth": 3,
+   "surface": "ground",
+   "region": "snow-mid",
+   "area": "by the frozen pond",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "pond"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s45",
+   "x": 0.5995,
+   "y": 0.6658,
+   "scale": 0.82,
+   "depth": 3,
+   "surface": "ground",
+   "region": "snow-mid",
+   "area": "by the frozen pond",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "pond"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s46",
+   "x": 0.7838,
+   "y": 0.9219,
+   "scale": 1.02,
+   "depth": 4,
+   "surface": "ground",
+   "region": "snow-front",
+   "area": "at the front",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "pond"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s47",
+   "x": 0.735,
+   "y": 0.8895,
+   "scale": 1,
+   "depth": 4,
+   "surface": "ground",
+   "region": "snow-front",
+   "area": "at the front",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "pond"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s48",
+   "x": 0.4353,
+   "y": 0.9365,
+   "scale": 1.03,
+   "depth": 4,
+   "surface": "ground",
+   "region": "snow-front",
+   "area": "at the front",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "pond"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s49",
+   "x": 0.5317,
+   "y": 0.9171,
+   "scale": 1.02,
+   "depth": 4,
+   "surface": "ground",
+   "region": "snow-front",
+   "area": "at the front",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "pond"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s50",
+   "x": 0.5646,
+   "y": 0.9647,
+   "scale": 1.04,
+   "depth": 4,
+   "surface": "ground",
+   "region": "snow-front",
+   "area": "at the front",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "pond"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s51",
+   "x": 0.8931,
+   "y": 0.892,
+   "scale": 1,
+   "depth": 4,
+   "surface": "ground",
+   "region": "snow-front",
+   "area": "at the front",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "pond"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s52",
+   "x": 0.4744,
+   "y": 0.8892,
+   "scale": 1,
+   "depth": 4,
+   "surface": "ground",
+   "region": "snow-front",
+   "area": "at the front",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "pond"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s53",
+   "x": 0.8318,
+   "y": 0.9758,
+   "scale": 1.05,
+   "depth": 4,
+   "surface": "ground",
+   "region": "snow-front",
+   "area": "at the front",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "pond"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s54",
+   "x": 0.6921,
+   "y": 0.8581,
+   "scale": 0.94,
+   "depth": 3,
+   "surface": "ground",
+   "region": "snow-right",
+   "area": "by the big tree",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "tree"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s55",
+   "x": 0.8731,
+   "y": 0.8159,
+   "scale": 0.92,
+   "depth": 3,
+   "surface": "ground",
+   "region": "snow-right",
+   "area": "by the big tree",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "tree"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  },
+  {
+   "id": "s56",
+   "x": 0.8142,
+   "y": 0.8666,
+   "scale": 0.95,
+   "depth": 3,
+   "surface": "ground",
+   "region": "snow-right",
+   "area": "by the big tree",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "tree"
+    }
+   ],
+   "accepts": [
+    "ground"
+   ]
+  }
+ ],
+ "zones": [
+  {
+   "id": "sky",
+   "surface": "sky",
+   "depth": 1,
+   "scale": [
+    0.8,
+    0.85
+   ],
+   "area": "in the sky",
+   "relations": [
+    {
+     "type": "in",
+     "anchor": "sky"
+    }
+   ],
+   "poly": [
+    [
+     0.0549,
+     0.0586
+    ],
+    [
+     0.9151,
+     0.0586
+    ],
+    [
+     0.9151,
+     0.2148
+    ],
+    [
+     0.0549,
+     0.2148
+    ]
+   ]
+  },
+  {
+   "id": "roof-red",
+   "surface": "roof",
+   "depth": 1,
+   "scale": [
+    0.65,
+    0.65
+   ],
+   "area": "on the red roof",
+   "relations": [
+    {
+     "type": "on",
+     "anchor": "redhouse"
+    }
+   ],
+   "poly": [
+    [
+     0.1391,
+     0.3857
+    ],
+    [
+     0.2343,
+     0.3857
+    ],
+    [
+     0.2343,
+     0.3906
+    ],
+    [
+     0.1391,
+     0.3906
+    ]
+   ]
+  },
+  {
+   "id": "roof-blue",
+   "surface": "roof",
+   "depth": 1,
+   "scale": [
+    0.62,
+    0.62
+   ],
+   "area": "on the blue roof",
+   "relations": [
+    {
+     "type": "on",
+     "anchor": "bluehouse"
+    }
+   ],
+   "poly": [
+    [
+     0.377,
+     0.3979
+    ],
+    [
+     0.4429,
+     0.3979
+    ],
+    [
+     0.4429,
+     0.4014
+    ],
+    [
+     0.377,
+     0.4014
+    ]
+   ]
+  },
+  {
+   "id": "roof-station",
+   "surface": "roof",
+   "depth": 1,
+   "scale": [
+    0.62,
+    0.62
+   ],
+   "area": "on the station roof",
+   "relations": [
+    {
+     "type": "on",
+     "anchor": "station"
+    }
+   ],
+   "poly": [
+    [
+     0.6662,
+     0.3857
+    ],
+    [
+     0.8931,
+     0.3857
+    ],
+    [
+     0.8931,
+     0.3882
+    ],
+    [
+     0.6662,
+     0.3882
+    ]
+   ]
+  },
+  {
+   "id": "platform",
+   "surface": "ground",
+   "depth": 2,
+   "scale": [
+    0.7,
+    0.7
+   ],
+   "area": "at the station",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "station"
+    }
+   ],
+   "poly": [
+    [
+     0.6369,
+     0.5371
+    ],
+    [
+     0.9224,
+     0.5371
+    ],
+    [
+     0.9224,
+     0.54
+    ],
+    [
+     0.6369,
+     0.54
+    ]
+   ]
+  },
+  {
+   "id": "snow-back",
+   "surface": "ground",
+   "depth": 2,
+   "scale": [
+    0.7,
+    0.78
+   ],
+   "area": "by the houses",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "redhouse"
+    }
+   ],
+   "poly": [
+    [
+     0.0366,
+     0.5469
+    ],
+    [
+     0.6003,
+     0.5469
+    ],
+    [
+     0.6003,
+     0.6152
+    ],
+    [
+     0.0366,
+     0.6152
+    ]
+   ]
+  },
+  {
+   "id": "snow-fence",
+   "surface": "ground",
+   "depth": 2,
+   "scale": [
+    0.8,
+    0.85
+   ],
+   "area": "by the fence",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "tree"
+    }
+   ],
+   "poly": [
+    [
+     0.6808,
+     0.7031
+    ],
+    [
+     0.981,
+     0.7031
+    ],
+    [
+     0.981,
+     0.7617
+    ],
+    [
+     0.6808,
+     0.7617
+    ]
+   ]
+  },
+  {
+   "id": "pond",
+   "surface": "ice",
+   "depth": 3,
+   "scale": [
+    0.8,
+    0.88
+   ],
+   "area": "on the frozen pond",
+   "relations": [
+    {
+     "type": "on",
+     "anchor": "pond"
+    }
+   ],
+   "poly": [
+    [
+     0.6076,
+     0.7861
+    ],
+    [
+     0.6012,
+     0.8005
+    ],
+    [
+     0.5824,
+     0.8134
+    ],
+    [
+     0.5533,
+     0.8237
+    ],
+    [
+     0.5166,
+     0.8302
+    ],
+    [
+     0.4758,
+     0.8325
+    ],
+    [
+     0.4351,
+     0.8302
+    ],
+    [
+     0.3984,
+     0.8237
+    ],
+    [
+     0.3692,
+     0.8134
+    ],
+    [
+     0.3505,
+     0.8005
+    ],
+    [
+     0.3441,
+     0.7861
+    ],
+    [
+     0.3505,
+     0.7718
+    ],
+    [
+     0.3692,
+     0.7589
+    ],
+    [
+     0.3984,
+     0.7486
+    ],
+    [
+     0.4351,
+     0.742
+    ],
+    [
+     0.4758,
+     0.7397
+    ],
+    [
+     0.5166,
+     0.742
+    ],
+    [
+     0.5533,
+     0.7486
+    ],
+    [
+     0.5824,
+     0.7589
+    ],
+    [
+     0.6012,
+     0.7718
+    ]
+   ]
+  },
+  {
+   "id": "spring",
+   "surface": "water",
+   "depth": 3,
+   "scale": [
+    0.85,
+    0.9
+   ],
+   "area": "in the hot spring",
+   "relations": [
+    {
+     "type": "in",
+     "anchor": "spring"
+    }
+   ],
+   "poly": [
+    [
+     0.2233,
+     0.8789
+    ],
+    [
+     0.2199,
+     0.8865
+    ],
+    [
+     0.21,
+     0.8933
+    ],
+    [
+     0.1946,
+     0.8987
+    ],
+    [
+     0.1752,
+     0.9021
+    ],
+    [
+     0.1537,
+     0.9033
+    ],
+    [
+     0.1322,
+     0.9021
+    ],
+    [
+     0.1129,
+     0.8987
+    ],
+    [
+     0.0975,
+     0.8933
+    ],
+    [
+     0.0876,
+     0.8865
+    ],
+    [
+     0.0842,
+     0.8789
+    ],
+    [
+     0.0876,
+     0.8714
+    ],
+    [
+     0.0975,
+     0.8646
+    ],
+    [
+     0.1129,
+     0.8592
+    ],
+    [
+     0.1322,
+     0.8557
+    ],
+    [
+     0.1537,
+     0.8545
+    ],
+    [
+     0.1752,
+     0.8557
+    ],
+    [
+     0.1946,
+     0.8592
+    ],
+    [
+     0.21,
+     0.8646
+    ],
+    [
+     0.2199,
+     0.8714
+    ]
+   ]
+  },
+  {
+   "id": "snow-left",
+   "surface": "ground",
+   "depth": 3,
+   "scale": [
+    0.82,
+    0.9
+   ],
+   "area": "by the hot spring",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "lamp"
+    }
+   ],
+   "poly": [
+    [
+     0.0439,
+     0.6738
+    ],
+    [
+     0.2782,
+     0.6738
+    ],
+    [
+     0.2782,
+     0.7813
+    ],
+    [
+     0.0439,
+     0.7813
+    ]
+   ]
+  },
+  {
+   "id": "snow-mid",
+   "surface": "ground",
+   "depth": 3,
+   "scale": [
+    0.8,
+    0.85
+   ],
+   "area": "by the frozen pond",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "pond"
+    }
+   ],
+   "poly": [
+    [
+     0.3001,
+     0.6348
+    ],
+    [
+     0.6589,
+     0.6348
+    ],
+    [
+     0.6589,
+     0.6982
+    ],
+    [
+     0.3001,
+     0.6982
+    ]
+   ]
+  },
+  {
+   "id": "snow-front",
+   "surface": "ground",
+   "depth": 4,
+   "scale": [
+    1,
+    1.05
+   ],
+   "area": "at the front",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "pond"
+    }
+   ],
+   "poly": [
+    [
+     0.3001,
+     0.8887
+    ],
+    [
+     0.9736,
+     0.8887
+    ],
+    [
+     0.9736,
+     0.9814
+    ],
+    [
+     0.3001,
+     0.9814
+    ]
+   ]
+  },
+  {
+   "id": "snow-right",
+   "surface": "ground",
+   "depth": 3,
+   "scale": [
+    0.9,
+    0.95
+   ],
+   "area": "by the big tree",
+   "relations": [
+    {
+     "type": "next_to",
+     "anchor": "tree"
+    }
+   ],
+   "poly": [
+    [
+     0.6881,
+     0.791
+    ],
+    [
+     0.9151,
+     0.791
+    ],
+    [
+     0.9151,
+     0.8691
+    ],
+    [
+     0.6881,
+     0.8691
+    ]
+   ]
+  }
+ ],
+ "anchors": [
+  {
+   "id": "redhouse",
+   "x": 0.1867,
+   "y": 0.4639,
+   "names": {
+    "en": "the red house",
+    "zh": "紅色房子",
+    "ja": "あかい いえ"
+   }
+  },
+  {
+   "id": "bluehouse",
+   "x": 0.41,
+   "y": 0.4688,
+   "names": {
+    "en": "the blue house",
+    "zh": "藍色房子",
+    "ja": "あおい いえ"
+   }
+  },
+  {
+   "id": "station",
+   "x": 0.7796,
+   "y": 0.4639,
+   "names": {
+    "en": "the station",
+    "zh": "車站",
+    "ja": "えき"
+   }
+  },
+  {
+   "id": "pond",
+   "x": 0.4758,
+   "y": 0.7813,
+   "names": {
+    "en": "the frozen pond",
+    "zh": "結冰的池塘",
+    "ja": "こおった いけ"
+   }
+  },
+  {
+   "id": "spring",
+   "x": 0.1537,
+   "y": 0.8789,
+   "names": {
+    "en": "the hot spring",
+    "zh": "溫泉",
+    "ja": "おんせん"
+   }
+  },
+  {
+   "id": "lamp",
+   "x": 0.3038,
+   "y": 0.4883,
+   "names": {
+    "en": "the lamp post",
+    "zh": "路燈",
+    "ja": "がいとう"
+   }
+  },
+  {
+   "id": "tree",
+   "x": 0.959,
+   "y": 0.3906,
+   "names": {
+    "en": "the big tree",
+    "zh": "大樹",
+    "ja": "おおきな き"
+   }
+  },
+  {
+   "id": "sky",
+   "x": 0.4392,
+   "y": 0.1465,
+   "names": {
+    "en": "the sky",
+    "zh": "天空",
+    "ja": "そら"
+   }
+  }
+ ]
+}

@@ -1,0 +1,2420 @@
+{
+ "objects": [
+  {
+   "id": "cat",
+   "art": "art/objects/cat.svg",
+   "names": {
+    "en": "cat",
+    "zh": "貓咪",
+    "ja": "ねこ"
+   },
+   "plural": {
+    "en": "cats"
+   },
+   "counter": {
+    "zh": "隻",
+    "ja": "ひき"
+   },
+   "colorable": true,
+   "colors": [
+    "orange",
+    "grey",
+    "white",
+    "black"
+   ],
+   "categories": [
+    "animal",
+    "ground",
+    "table",
+    "shelf",
+    "sill",
+    "roof",
+    "ice"
+   ],
+   "envs": [
+    "restaurant",
+    "beach",
+    "hokkaido"
+   ],
+   "baseSize": 0.09,
+   "hit": {
+    "type": "ellipse",
+    "cx": 0.5,
+    "cy": 0.62,
+    "rx": 0.42,
+    "ry": 0.36
+   }
+  },
+  {
+   "id": "dog",
+   "art": "art/objects/dog.svg",
+   "names": {
+    "en": "dog",
+    "zh": "小狗",
+    "ja": "いぬ"
+   },
+   "plural": {
+    "en": "dogs"
+   },
+   "counter": {
+    "zh": "隻",
+    "ja": "ひき"
+   },
+   "colorable": false,
+   "categories": [
+    "animal",
+    "ground",
+    "ice"
+   ],
+   "envs": [
+    "restaurant",
+    "beach",
+    "hokkaido"
+   ],
+   "baseSize": 0.096,
+   "hit": {
+    "type": "ellipse",
+    "cx": 0.5,
+    "cy": 0.62,
+    "rx": 0.42,
+    "ry": 0.36
+   }
+  },
+  {
+   "id": "bird",
+   "art": "art/objects/bird.svg",
+   "names": {
+    "en": "bird",
+    "zh": "小鳥",
+    "ja": "ことり"
+   },
+   "plural": {
+    "en": "birds"
+   },
+   "counter": {
+    "zh": "隻",
+    "ja": "わ"
+   },
+   "colorable": true,
+   "colors": [
+    "blue",
+    "red",
+    "yellow"
+   ],
+   "categories": [
+    "animal",
+    "bird",
+    "sky",
+    "roof",
+    "ground",
+    "table",
+    "sill",
+    "shelf"
+   ],
+   "envs": [
+    "restaurant",
+    "beach",
+    "hokkaido"
+   ],
+   "baseSize": 0.066,
+   "hit": {
+    "type": "ellipse",
+    "cx": 0.5,
+    "cy": 0.62,
+    "rx": 0.42,
+    "ry": 0.36
+   }
+  },
+  {
+   "id": "duck",
+   "art": "art/objects/duck.svg",
+   "names": {
+    "en": "duck",
+    "zh": "鴨子",
+    "ja": "アヒル"
+   },
+   "plural": {
+    "en": "ducks"
+   },
+   "counter": {
+    "zh": "隻",
+    "ja": "わ"
+   },
+   "colorable": true,
+   "colors": [
+    "yellow",
+    "white"
+   ],
+   "categories": [
+    "animal",
+    "bird",
+    "water",
+    "ground",
+    "ice"
+   ],
+   "envs": [
+    "restaurant",
+    "beach",
+    "hokkaido"
+   ],
+   "baseSize": 0.0816,
+   "hit": {
+    "type": "ellipse",
+    "cx": 0.5,
+    "cy": 0.62,
+    "rx": 0.42,
+    "ry": 0.36
+   }
+  },
+  {
+   "id": "ball",
+   "art": "art/objects/ball.svg",
+   "names": {
+    "en": "ball",
+    "zh": "球",
+    "ja": "ボール"
+   },
+   "plural": {
+    "en": "balls"
+   },
+   "counter": {
+    "zh": "顆",
+    "ja": "こ"
+   },
+   "colorable": true,
+   "colors": [
+    "red",
+    "blue",
+    "yellow",
+    "green"
+   ],
+   "categories": [
+    "toy",
+    "ground",
+    "shelf",
+    "ice",
+    "water"
+   ],
+   "envs": [
+    "restaurant",
+    "beach",
+    "hokkaido"
+   ],
+   "baseSize": 0.0696,
+   "hit": {
+    "type": "ellipse",
+    "cx": 0.5,
+    "cy": 0.62,
+    "rx": 0.42,
+    "ry": 0.36
+   }
+  },
+  {
+   "id": "apple",
+   "art": "art/objects/apple.svg",
+   "names": {
+    "en": "apple",
+    "zh": "蘋果",
+    "ja": "りんご"
+   },
+   "plural": {
+    "en": "apples"
+   },
+   "counter": {
+    "zh": "顆",
+    "ja": "こ"
+   },
+   "colorable": true,
+   "colors": [
+    "red",
+    "green"
+   ],
+   "categories": [
+    "food",
+    "fruit",
+    "table",
+    "shelf",
+    "ground"
+   ],
+   "envs": [
+    "restaurant",
+    "beach",
+    "hokkaido"
+   ],
+   "baseSize": 0.06,
+   "hit": {
+    "type": "ellipse",
+    "cx": 0.5,
+    "cy": 0.62,
+    "rx": 0.42,
+    "ry": 0.36
+   }
+  },
+  {
+   "id": "umbrella",
+   "art": "art/objects/umbrella.svg",
+   "names": {
+    "en": "umbrella",
+    "zh": "雨傘",
+    "ja": "かさ"
+   },
+   "plural": {
+    "en": "umbrellas"
+   },
+   "counter": {
+    "zh": "把",
+    "ja": "ほん"
+   },
+   "colorable": true,
+   "colors": [
+    "red",
+    "blue",
+    "yellow",
+    "green",
+    "pink",
+    "purple"
+   ],
+   "categories": [
+    "thing",
+    "ground",
+    "ice"
+   ],
+   "envs": [
+    "restaurant",
+    "beach",
+    "hokkaido"
+   ],
+   "baseSize": 0.09,
+   "hit": {
+    "type": "ellipse",
+    "cx": 0.5,
+    "cy": 0.62,
+    "rx": 0.42,
+    "ry": 0.36
+   }
+  },
+  {
+   "id": "kite",
+   "art": "art/objects/kite.svg",
+   "names": {
+    "en": "kite",
+    "zh": "風箏",
+    "ja": "たこ"
+   },
+   "plural": {
+    "en": "kites"
+   },
+   "counter": {
+    "zh": "個",
+    "ja": "こ"
+   },
+   "colorable": true,
+   "colors": [
+    "red",
+    "blue",
+    "yellow",
+    "green"
+   ],
+   "categories": [
+    "toy",
+    "sky"
+   ],
+   "envs": [
+    "beach",
+    "hokkaido"
+   ],
+   "baseSize": 0.078,
+   "hit": {
+    "type": "ellipse",
+    "cx": 0.5,
+    "cy": 0.62,
+    "rx": 0.42,
+    "ry": 0.36
+   }
+  },
+  {
+   "id": "balloon",
+   "art": "art/objects/balloon.svg",
+   "names": {
+    "en": "balloon",
+    "zh": "氣球",
+    "ja": "ふうせん"
+   },
+   "plural": {
+    "en": "balloons"
+   },
+   "counter": {
+    "zh": "個",
+    "ja": "こ"
+   },
+   "colorable": true,
+   "colors": [
+    "red",
+    "blue",
+    "yellow",
+    "pink",
+    "green",
+    "purple"
+   ],
+   "categories": [
+    "toy",
+    "sky",
+    "ground"
+   ],
+   "envs": [
+    "restaurant",
+    "beach",
+    "hokkaido"
+   ],
+   "baseSize": 0.0624,
+   "hit": {
+    "type": "ellipse",
+    "cx": 0.5,
+    "cy": 0.62,
+    "rx": 0.42,
+    "ry": 0.36
+   }
+  },
+  {
+   "id": "book",
+   "art": "art/objects/book.svg",
+   "names": {
+    "en": "book",
+    "zh": "書",
+    "ja": "ほん"
+   },
+   "plural": {
+    "en": "books"
+   },
+   "counter": {
+    "zh": "本",
+    "ja": "さつ"
+   },
+   "colorable": true,
+   "colors": [
+    "blue",
+    "red",
+    "green",
+    "purple"
+   ],
+   "categories": [
+    "thing",
+    "table",
+    "shelf",
+    "ground",
+    "sill"
+   ],
+   "envs": [
+    "restaurant",
+    "beach",
+    "hokkaido"
+   ],
+   "baseSize": 0.0672,
+   "hit": {
+    "type": "ellipse",
+    "cx": 0.5,
+    "cy": 0.62,
+    "rx": 0.42,
+    "ry": 0.36
+   }
+  },
+  {
+   "id": "teddy",
+   "art": "art/objects/teddy.svg",
+   "names": {
+    "en": "teddy bear",
+    "zh": "泰迪熊",
+    "ja": "くまのぬいぐるみ"
+   },
+   "plural": {
+    "en": "teddy bears"
+   },
+   "counter": {
+    "zh": "隻",
+    "ja": "こ"
+   },
+   "colorable": false,
+   "categories": [
+    "toy",
+    "ground",
+    "shelf",
+    "table",
+    "sill"
+   ],
+   "envs": [
+    "restaurant",
+    "beach",
+    "hokkaido"
+   ],
+   "baseSize": 0.078,
+   "hit": {
+    "type": "ellipse",
+    "cx": 0.5,
+    "cy": 0.62,
+    "rx": 0.42,
+    "ry": 0.36
+   }
+  },
+  {
+   "id": "flower",
+   "art": "art/objects/flower.svg",
+   "names": {
+    "en": "flower",
+    "zh": "花",
+    "ja": "おはな"
+   },
+   "plural": {
+    "en": "flowers"
+   },
+   "counter": {
+    "zh": "朵",
+    "ja": "ほん"
+   },
+   "colorable": true,
+   "colors": [
+    "pink",
+    "red",
+    "yellow",
+    "purple"
+   ],
+   "categories": [
+    "thing",
+    "plant",
+    "ground",
+    "sill",
+    "shelf",
+    "table"
+   ],
+   "envs": [
+    "restaurant",
+    "beach",
+    "hokkaido"
+   ],
+   "baseSize": 0.0624,
+   "hit": {
+    "type": "ellipse",
+    "cx": 0.5,
+    "cy": 0.62,
+    "rx": 0.42,
+    "ry": 0.36
+   }
+  },
+  {
+   "id": "hat",
+   "art": "art/objects/hat.svg",
+   "names": {
+    "en": "hat",
+    "zh": "帽子",
+    "ja": "ぼうし"
+   },
+   "plural": {
+    "en": "hats"
+   },
+   "counter": {
+    "zh": "頂",
+    "ja": "こ"
+   },
+   "colorable": true,
+   "colors": [
+    "yellow",
+    "pink",
+    "blue",
+    "red"
+   ],
+   "categories": [
+    "thing",
+    "ground",
+    "table",
+    "shelf"
+   ],
+   "envs": [
+    "restaurant",
+    "beach",
+    "hokkaido"
+   ],
+   "baseSize": 0.0744,
+   "hit": {
+    "type": "ellipse",
+    "cx": 0.5,
+    "cy": 0.62,
+    "rx": 0.42,
+    "ry": 0.36
+   }
+  },
+  {
+   "id": "cup",
+   "art": "art/objects/cup.svg",
+   "names": {
+    "en": "cup",
+    "zh": "杯子",
+    "ja": "コップ"
+   },
+   "plural": {
+    "en": "cups"
+   },
+   "counter": {
+    "zh": "個",
+    "ja": "こ"
+   },
+   "colorable": true,
+   "colors": [
+    "red",
+    "blue",
+    "yellow",
+    "green",
+    "white"
+   ],
+   "categories": [
+    "thing",
+    "table",
+    "shelf",
+    "sill"
+   ],
+   "envs": [
+    "restaurant"
+   ],
+   "baseSize": 0.054,
+   "hit": {
+    "type": "ellipse",
+    "cx": 0.5,
+    "cy": 0.62,
+    "rx": 0.42,
+    "ry": 0.36
+   }
+  },
+  {
+   "id": "fish",
+   "art": "art/objects/fish.svg",
+   "names": {
+    "en": "fish",
+    "zh": "魚",
+    "ja": "さかな"
+   },
+   "plural": {
+    "en": "fish"
+   },
+   "counter": {
+    "zh": "條",
+    "ja": "ひき"
+   },
+   "colorable": true,
+   "colors": [
+    "orange",
+    "blue",
+    "red",
+    "yellow"
+   ],
+   "categories": [
+    "animal",
+    "water",
+    "sea",
+    "tank"
+   ],
+   "envs": [
+    "restaurant",
+    "beach",
+    "hokkaido"
+   ],
+   "baseSize": 0.0696,
+   "hit": {
+    "type": "ellipse",
+    "cx": 0.5,
+    "cy": 0.62,
+    "rx": 0.42,
+    "ry": 0.36
+   }
+  },
+  {
+   "id": "car",
+   "art": "art/objects/car.svg",
+   "names": {
+    "en": "toy car",
+    "zh": "玩具車",
+    "ja": "ミニカー"
+   },
+   "plural": {
+    "en": "toy cars"
+   },
+   "counter": {
+    "zh": "台",
+    "ja": "だい"
+   },
+   "colorable": true,
+   "colors": [
+    "red",
+    "blue",
+    "yellow",
+    "green"
+   ],
+   "categories": [
+    "toy",
+    "ground",
+    "shelf",
+    "table"
+   ],
+   "envs": [
+    "restaurant",
+    "beach",
+    "hokkaido"
+   ],
+   "baseSize": 0.0792,
+   "hit": {
+    "type": "ellipse",
+    "cx": 0.5,
+    "cy": 0.62,
+    "rx": 0.42,
+    "ry": 0.36
+   }
+  },
+  {
+   "id": "butterfly",
+   "art": "art/objects/butterfly.svg",
+   "names": {
+    "en": "butterfly",
+    "zh": "蝴蝶",
+    "ja": "ちょうちょ"
+   },
+   "plural": {
+    "en": "butterflies"
+   },
+   "counter": {
+    "zh": "隻",
+    "ja": "ひき"
+   },
+   "colorable": true,
+   "colors": [
+    "pink",
+    "blue",
+    "yellow",
+    "orange"
+   ],
+   "categories": [
+    "animal",
+    "sky",
+    "ground",
+    "sill"
+   ],
+   "envs": [
+    "beach",
+    "restaurant"
+   ],
+   "baseSize": 0.06,
+   "hit": {
+    "type": "ellipse",
+    "cx": 0.5,
+    "cy": 0.62,
+    "rx": 0.42,
+    "ry": 0.36
+   }
+  },
+  {
+   "id": "snail",
+   "art": "art/objects/snail.svg",
+   "names": {
+    "en": "snail",
+    "zh": "蝸牛",
+    "ja": "かたつむり"
+   },
+   "plural": {
+    "en": "snails"
+   },
+   "counter": {
+    "zh": "隻",
+    "ja": "ひき"
+   },
+   "colorable": false,
+   "categories": [
+    "animal",
+    "ground",
+    "sill"
+   ],
+   "envs": [
+    "restaurant",
+    "beach"
+   ],
+   "baseSize": 0.06,
+   "hit": {
+    "type": "ellipse",
+    "cx": 0.5,
+    "cy": 0.62,
+    "rx": 0.42,
+    "ry": 0.36
+   }
+  },
+  {
+   "id": "frog",
+   "art": "art/objects/frog.svg",
+   "names": {
+    "en": "frog",
+    "zh": "青蛙",
+    "ja": "かえる"
+   },
+   "plural": {
+    "en": "frogs"
+   },
+   "counter": {
+    "zh": "隻",
+    "ja": "ひき"
+   },
+   "colorable": false,
+   "categories": [
+    "animal",
+    "ground",
+    "water"
+   ],
+   "envs": [
+    "beach",
+    "restaurant"
+   ],
+   "baseSize": 0.0672,
+   "hit": {
+    "type": "ellipse",
+    "cx": 0.5,
+    "cy": 0.62,
+    "rx": 0.42,
+    "ry": 0.36
+   }
+  },
+  {
+   "id": "banana",
+   "art": "art/objects/banana.svg",
+   "names": {
+    "en": "banana",
+    "zh": "香蕉",
+    "ja": "バナナ"
+   },
+   "plural": {
+    "en": "bananas"
+   },
+   "counter": {
+    "zh": "根",
+    "ja": "ほん"
+   },
+   "colorable": false,
+   "categories": [
+    "food",
+    "fruit",
+    "table",
+    "shelf",
+    "ground"
+   ],
+   "envs": [
+    "restaurant",
+    "beach",
+    "hokkaido"
+   ],
+   "baseSize": 0.0672,
+   "hit": {
+    "type": "ellipse",
+    "cx": 0.5,
+    "cy": 0.62,
+    "rx": 0.42,
+    "ry": 0.36
+   }
+  },
+  {
+   "id": "orange",
+   "art": "art/objects/orange.svg",
+   "names": {
+    "en": "orange",
+    "zh": "柳丁",
+    "ja": "みかん"
+   },
+   "plural": {
+    "en": "oranges"
+   },
+   "counter": {
+    "zh": "顆",
+    "ja": "こ"
+   },
+   "colorable": false,
+   "categories": [
+    "food",
+    "fruit",
+    "table",
+    "shelf",
+    "ground"
+   ],
+   "envs": [
+    "restaurant",
+    "beach",
+    "hokkaido"
+   ],
+   "baseSize": 0.0552,
+   "hit": {
+    "type": "ellipse",
+    "cx": 0.5,
+    "cy": 0.62,
+    "rx": 0.42,
+    "ry": 0.36
+   }
+  },
+  {
+   "id": "sunglasses",
+   "art": "art/objects/sunglasses.svg",
+   "names": {
+    "en": "sunglasses",
+    "zh": "太陽眼鏡",
+    "ja": "サングラス"
+   },
+   "plural": {
+    "en": "sunglasses"
+   },
+   "counter": {
+    "zh": "副",
+    "ja": "こ"
+   },
+   "colorable": true,
+   "colors": [
+    "red",
+    "blue",
+    "yellow",
+    "pink"
+   ],
+   "categories": [
+    "thing",
+    "ground",
+    "table"
+   ],
+   "envs": [
+    "beach",
+    "restaurant"
+   ],
+   "baseSize": 0.0696,
+   "hit": {
+    "type": "ellipse",
+    "cx": 0.5,
+    "cy": 0.62,
+    "rx": 0.42,
+    "ry": 0.36
+   }
+  },
+  {
+   "id": "icecream",
+   "art": "art/objects/icecream.svg",
+   "names": {
+    "en": "ice cream",
+    "zh": "冰淇淋",
+    "ja": "アイスクリーム"
+   },
+   "plural": {
+    "en": "ice creams"
+   },
+   "counter": {
+    "zh": "支",
+    "ja": "こ"
+   },
+   "colorable": true,
+   "colors": [
+    "pink",
+    "white",
+    "brown",
+    "green"
+   ],
+   "categories": [
+    "food",
+    "table",
+    "ground"
+   ],
+   "envs": [
+    "beach",
+    "restaurant"
+   ],
+   "baseSize": 0.054,
+   "hit": {
+    "type": "ellipse",
+    "cx": 0.5,
+    "cy": 0.62,
+    "rx": 0.42,
+    "ry": 0.36
+   }
+  },
+  {
+   "id": "dumpling",
+   "art": "art/objects/dumpling.svg",
+   "names": {
+    "en": "dumpling",
+    "zh": "餃子",
+    "ja": "ぎょうざ"
+   },
+   "plural": {
+    "en": "dumplings"
+   },
+   "counter": {
+    "zh": "個",
+    "ja": "こ"
+   },
+   "colorable": false,
+   "categories": [
+    "food",
+    "table"
+   ],
+   "envs": [
+    "restaurant"
+   ],
+   "baseSize": 0.06,
+   "hit": {
+    "type": "ellipse",
+    "cx": 0.5,
+    "cy": 0.62,
+    "rx": 0.42,
+    "ry": 0.36
+   }
+  },
+  {
+   "id": "bao",
+   "art": "art/objects/bao.svg",
+   "names": {
+    "en": "bun",
+    "zh": "包子",
+    "ja": "にくまん"
+   },
+   "plural": {
+    "en": "buns"
+   },
+   "counter": {
+    "zh": "個",
+    "ja": "こ"
+   },
+   "colorable": false,
+   "categories": [
+    "food",
+    "table"
+   ],
+   "envs": [
+    "restaurant"
+   ],
+   "baseSize": 0.0624,
+   "hit": {
+    "type": "ellipse",
+    "cx": 0.5,
+    "cy": 0.62,
+    "rx": 0.42,
+    "ry": 0.36
+   }
+  },
+  {
+   "id": "steamer",
+   "art": "art/objects/steamer.svg",
+   "names": {
+    "en": "steamer basket",
+    "zh": "蒸籠",
+    "ja": "せいろ"
+   },
+   "plural": {
+    "en": "steamer baskets"
+   },
+   "counter": {
+    "zh": "籠",
+    "ja": "こ"
+   },
+   "colorable": false,
+   "categories": [
+    "thing",
+    "table",
+    "shelf"
+   ],
+   "envs": [
+    "restaurant"
+   ],
+   "baseSize": 0.084,
+   "hit": {
+    "type": "ellipse",
+    "cx": 0.5,
+    "cy": 0.62,
+    "rx": 0.42,
+    "ry": 0.36
+   }
+  },
+  {
+   "id": "teapot",
+   "art": "art/objects/teapot.svg",
+   "names": {
+    "en": "teapot",
+    "zh": "茶壺",
+    "ja": "きゅうす"
+   },
+   "plural": {
+    "en": "teapots"
+   },
+   "counter": {
+    "zh": "個",
+    "ja": "こ"
+   },
+   "colorable": true,
+   "colors": [
+    "white",
+    "blue",
+    "brown",
+    "green"
+   ],
+   "categories": [
+    "thing",
+    "table",
+    "shelf"
+   ],
+   "envs": [
+    "restaurant"
+   ],
+   "baseSize": 0.0816,
+   "hit": {
+    "type": "ellipse",
+    "cx": 0.5,
+    "cy": 0.62,
+    "rx": 0.42,
+    "ry": 0.36
+   }
+  },
+  {
+   "id": "teacup",
+   "art": "art/objects/teacup.svg",
+   "names": {
+    "en": "teacup",
+    "zh": "茶杯",
+    "ja": "ゆのみ"
+   },
+   "plural": {
+    "en": "teacups"
+   },
+   "counter": {
+    "zh": "個",
+    "ja": "こ"
+   },
+   "colorable": false,
+   "categories": [
+    "thing",
+    "table",
+    "shelf"
+   ],
+   "envs": [
+    "restaurant"
+   ],
+   "baseSize": 0.048,
+   "hit": {
+    "type": "ellipse",
+    "cx": 0.5,
+    "cy": 0.62,
+    "rx": 0.42,
+    "ry": 0.36
+   }
+  },
+  {
+   "id": "chopsticks",
+   "art": "art/objects/chopsticks.svg",
+   "names": {
+    "en": "chopsticks",
+    "zh": "筷子",
+    "ja": "おはし"
+   },
+   "plural": {
+    "en": "pairs of chopsticks"
+   },
+   "counter": {
+    "zh": "雙",
+    "ja": "ぜん"
+   },
+   "colorable": false,
+   "categories": [
+    "thing",
+    "table"
+   ],
+   "envs": [
+    "restaurant"
+   ],
+   "baseSize": 0.078,
+   "hit": {
+    "type": "ellipse",
+    "cx": 0.5,
+    "cy": 0.55,
+    "rx": 0.42,
+    "ry": 0.3
+   }
+  },
+  {
+   "id": "bowl",
+   "art": "art/objects/bowl.svg",
+   "names": {
+    "en": "bowl",
+    "zh": "碗",
+    "ja": "おちゃわん"
+   },
+   "plural": {
+    "en": "bowls"
+   },
+   "counter": {
+    "zh": "個",
+    "ja": "こ"
+   },
+   "colorable": true,
+   "colors": [
+    "white",
+    "blue",
+    "red"
+   ],
+   "categories": [
+    "thing",
+    "food",
+    "table",
+    "shelf"
+   ],
+   "envs": [
+    "restaurant"
+   ],
+   "baseSize": 0.066,
+   "hit": {
+    "type": "ellipse",
+    "cx": 0.5,
+    "cy": 0.62,
+    "rx": 0.42,
+    "ry": 0.36
+   }
+  },
+  {
+   "id": "eggtart",
+   "art": "art/objects/eggtart.svg",
+   "names": {
+    "en": "egg tart",
+    "zh": "蛋塔",
+    "ja": "エッグタルト"
+   },
+   "plural": {
+    "en": "egg tarts"
+   },
+   "counter": {
+    "zh": "個",
+    "ja": "こ"
+   },
+   "colorable": false,
+   "categories": [
+    "food",
+    "table"
+   ],
+   "envs": [
+    "restaurant"
+   ],
+   "baseSize": 0.0576,
+   "hit": {
+    "type": "ellipse",
+    "cx": 0.5,
+    "cy": 0.62,
+    "rx": 0.42,
+    "ry": 0.36
+   }
+  },
+  {
+   "id": "hargow",
+   "art": "art/objects/hargow.svg",
+   "names": {
+    "en": "shrimp dumpling",
+    "zh": "蝦餃",
+    "ja": "えびぎょうざ"
+   },
+   "plural": {
+    "en": "shrimp dumplings"
+   },
+   "counter": {
+    "zh": "個",
+    "ja": "こ"
+   },
+   "colorable": false,
+   "categories": [
+    "food",
+    "table"
+   ],
+   "envs": [
+    "restaurant"
+   ],
+   "baseSize": 0.0552,
+   "hit": {
+    "type": "ellipse",
+    "cx": 0.5,
+    "cy": 0.62,
+    "rx": 0.42,
+    "ry": 0.36
+   }
+  },
+  {
+   "id": "siumai",
+   "art": "art/objects/siumai.svg",
+   "names": {
+    "en": "siu mai",
+    "zh": "燒賣",
+    "ja": "シューマイ"
+   },
+   "plural": {
+    "en": "siu mai"
+   },
+   "counter": {
+    "zh": "個",
+    "ja": "こ"
+   },
+   "colorable": false,
+   "categories": [
+    "food",
+    "table"
+   ],
+   "envs": [
+    "restaurant"
+   ],
+   "baseSize": 0.0528,
+   "hit": {
+    "type": "ellipse",
+    "cx": 0.5,
+    "cy": 0.62,
+    "rx": 0.42,
+    "ry": 0.36
+   }
+  },
+  {
+   "id": "springroll",
+   "art": "art/objects/springroll.svg",
+   "names": {
+    "en": "spring roll",
+    "zh": "春捲",
+    "ja": "はるまき"
+   },
+   "plural": {
+    "en": "spring rolls"
+   },
+   "counter": {
+    "zh": "條",
+    "ja": "ほん"
+   },
+   "colorable": false,
+   "categories": [
+    "food",
+    "table"
+   ],
+   "envs": [
+    "restaurant"
+   ],
+   "baseSize": 0.0672,
+   "hit": {
+    "type": "ellipse",
+    "cx": 0.5,
+    "cy": 0.62,
+    "rx": 0.42,
+    "ry": 0.36
+   }
+  },
+  {
+   "id": "mooncake",
+   "art": "art/objects/mooncake.svg",
+   "names": {
+    "en": "mooncake",
+    "zh": "月餅",
+    "ja": "げっぺい"
+   },
+   "plural": {
+    "en": "mooncakes"
+   },
+   "counter": {
+    "zh": "個",
+    "ja": "こ"
+   },
+   "colorable": false,
+   "categories": [
+    "food",
+    "table",
+    "shelf"
+   ],
+   "envs": [
+    "restaurant"
+   ],
+   "baseSize": 0.06,
+   "hit": {
+    "type": "ellipse",
+    "cx": 0.5,
+    "cy": 0.62,
+    "rx": 0.42,
+    "ry": 0.36
+   }
+  },
+  {
+   "id": "spoon",
+   "art": "art/objects/spoon.svg",
+   "names": {
+    "en": "spoon",
+    "zh": "湯匙",
+    "ja": "れんげ"
+   },
+   "plural": {
+    "en": "spoons"
+   },
+   "counter": {
+    "zh": "支",
+    "ja": "ほん"
+   },
+   "colorable": false,
+   "categories": [
+    "thing",
+    "table"
+   ],
+   "envs": [
+    "restaurant"
+   ],
+   "baseSize": 0.0576,
+   "hit": {
+    "type": "ellipse",
+    "cx": 0.5,
+    "cy": 0.6,
+    "rx": 0.4,
+    "ry": 0.3
+   }
+  },
+  {
+   "id": "chili",
+   "art": "art/objects/chili.svg",
+   "names": {
+    "en": "chili jar",
+    "zh": "辣椒醬",
+    "ja": "ラーゆ"
+   },
+   "plural": {
+    "en": "chili jars"
+   },
+   "counter": {
+    "zh": "罐",
+    "ja": "こ"
+   },
+   "colorable": false,
+   "categories": [
+    "thing",
+    "table",
+    "shelf"
+   ],
+   "envs": [
+    "restaurant"
+   ],
+   "baseSize": 0.048,
+   "hit": {
+    "type": "ellipse",
+    "cx": 0.5,
+    "cy": 0.62,
+    "rx": 0.42,
+    "ry": 0.36
+   }
+  },
+  {
+   "id": "shell",
+   "art": "art/objects/shell.svg",
+   "names": {
+    "en": "shell",
+    "zh": "貝殼",
+    "ja": "かいがら"
+   },
+   "plural": {
+    "en": "shells"
+   },
+   "counter": {
+    "zh": "個",
+    "ja": "こ"
+   },
+   "colorable": false,
+   "categories": [
+    "sea",
+    "ground",
+    "shelf"
+   ],
+   "envs": [
+    "beach",
+    "restaurant"
+   ],
+   "baseSize": 0.054,
+   "hit": {
+    "type": "ellipse",
+    "cx": 0.5,
+    "cy": 0.62,
+    "rx": 0.42,
+    "ry": 0.36
+   }
+  },
+  {
+   "id": "starfish",
+   "art": "art/objects/starfish.svg",
+   "names": {
+    "en": "starfish",
+    "zh": "海星",
+    "ja": "ヒトデ"
+   },
+   "plural": {
+    "en": "starfish"
+   },
+   "counter": {
+    "zh": "隻",
+    "ja": "ひき"
+   },
+   "colorable": false,
+   "categories": [
+    "animal",
+    "sea",
+    "ground",
+    "water"
+   ],
+   "envs": [
+    "beach"
+   ],
+   "baseSize": 0.0624,
+   "hit": {
+    "type": "ellipse",
+    "cx": 0.5,
+    "cy": 0.62,
+    "rx": 0.42,
+    "ry": 0.36
+   }
+  },
+  {
+   "id": "crab",
+   "art": "art/objects/crab.svg",
+   "names": {
+    "en": "crab",
+    "zh": "螃蟹",
+    "ja": "カニ"
+   },
+   "plural": {
+    "en": "crabs"
+   },
+   "counter": {
+    "zh": "隻",
+    "ja": "ひき"
+   },
+   "colorable": false,
+   "categories": [
+    "animal",
+    "sea",
+    "ground",
+    "water"
+   ],
+   "envs": [
+    "beach",
+    "hokkaido"
+   ],
+   "baseSize": 0.072,
+   "hit": {
+    "type": "ellipse",
+    "cx": 0.5,
+    "cy": 0.62,
+    "rx": 0.42,
+    "ry": 0.36
+   }
+  },
+  {
+   "id": "bucket",
+   "art": "art/objects/bucket.svg",
+   "names": {
+    "en": "bucket",
+    "zh": "水桶",
+    "ja": "バケツ"
+   },
+   "plural": {
+    "en": "buckets"
+   },
+   "counter": {
+    "zh": "個",
+    "ja": "こ"
+   },
+   "colorable": true,
+   "colors": [
+    "red",
+    "blue",
+    "yellow",
+    "green"
+   ],
+   "categories": [
+    "toy",
+    "ground"
+   ],
+   "envs": [
+    "beach",
+    "hokkaido"
+   ],
+   "baseSize": 0.0696,
+   "hit": {
+    "type": "ellipse",
+    "cx": 0.5,
+    "cy": 0.62,
+    "rx": 0.42,
+    "ry": 0.36
+   }
+  },
+  {
+   "id": "spade",
+   "art": "art/objects/spade.svg",
+   "names": {
+    "en": "spade",
+    "zh": "小鏟子",
+    "ja": "スコップ"
+   },
+   "plural": {
+    "en": "spades"
+   },
+   "counter": {
+    "zh": "把",
+    "ja": "ほん"
+   },
+   "colorable": false,
+   "categories": [
+    "toy",
+    "ground"
+   ],
+   "envs": [
+    "beach",
+    "hokkaido"
+   ],
+   "baseSize": 0.066,
+   "hit": {
+    "type": "ellipse",
+    "cx": 0.5,
+    "cy": 0.62,
+    "rx": 0.42,
+    "ry": 0.36
+   }
+  },
+  {
+   "id": "sandcastle",
+   "art": "art/objects/sandcastle.svg",
+   "names": {
+    "en": "sandcastle",
+    "zh": "沙堡",
+    "ja": "すなのおしろ"
+   },
+   "plural": {
+    "en": "sandcastles"
+   },
+   "counter": {
+    "zh": "個",
+    "ja": "こ"
+   },
+   "colorable": false,
+   "categories": [
+    "toy",
+    "ground"
+   ],
+   "envs": [
+    "beach"
+   ],
+   "baseSize": 0.096,
+   "hit": {
+    "type": "ellipse",
+    "cx": 0.5,
+    "cy": 0.62,
+    "rx": 0.42,
+    "ry": 0.36
+   }
+  },
+  {
+   "id": "seagull",
+   "art": "art/objects/seagull.svg",
+   "names": {
+    "en": "seagull",
+    "zh": "海鷗",
+    "ja": "カモメ"
+   },
+   "plural": {
+    "en": "seagulls"
+   },
+   "counter": {
+    "zh": "隻",
+    "ja": "わ"
+   },
+   "colorable": false,
+   "categories": [
+    "animal",
+    "bird",
+    "sky",
+    "ground",
+    "water",
+    "roof"
+   ],
+   "envs": [
+    "beach",
+    "hokkaido"
+   ],
+   "baseSize": 0.072,
+   "hit": {
+    "type": "ellipse",
+    "cx": 0.5,
+    "cy": 0.62,
+    "rx": 0.42,
+    "ry": 0.36
+   }
+  },
+  {
+   "id": "boat",
+   "art": "art/objects/boat.svg",
+   "names": {
+    "en": "sailboat",
+    "zh": "帆船",
+    "ja": "ヨット"
+   },
+   "plural": {
+    "en": "sailboats"
+   },
+   "counter": {
+    "zh": "艘",
+    "ja": "そう"
+   },
+   "colorable": true,
+   "colors": [
+    "red",
+    "blue",
+    "yellow",
+    "green"
+   ],
+   "categories": [
+    "thing",
+    "water"
+   ],
+   "envs": [
+    "beach",
+    "hokkaido"
+   ],
+   "baseSize": 0.108,
+   "hit": {
+    "type": "ellipse",
+    "cx": 0.5,
+    "cy": 0.62,
+    "rx": 0.42,
+    "ry": 0.36
+   }
+  },
+  {
+   "id": "flipflop",
+   "art": "art/objects/flipflop.svg",
+   "names": {
+    "en": "flip-flop",
+    "zh": "拖鞋",
+    "ja": "ビーチサンダル"
+   },
+   "plural": {
+    "en": "flip-flops"
+   },
+   "counter": {
+    "zh": "隻",
+    "ja": "こ"
+   },
+   "colorable": true,
+   "colors": [
+    "pink",
+    "blue",
+    "yellow",
+    "green"
+   ],
+   "categories": [
+    "thing",
+    "ground"
+   ],
+   "envs": [
+    "beach"
+   ],
+   "baseSize": 0.06,
+   "hit": {
+    "type": "ellipse",
+    "cx": 0.5,
+    "cy": 0.62,
+    "rx": 0.42,
+    "ry": 0.36
+   }
+  },
+  {
+   "id": "watermelon",
+   "art": "art/objects/watermelon.svg",
+   "names": {
+    "en": "watermelon",
+    "zh": "西瓜",
+    "ja": "すいか"
+   },
+   "plural": {
+    "en": "watermelon slices"
+   },
+   "counter": {
+    "zh": "片",
+    "ja": "こ"
+   },
+   "colorable": false,
+   "categories": [
+    "food",
+    "fruit",
+    "table",
+    "ground"
+   ],
+   "envs": [
+    "beach",
+    "restaurant"
+   ],
+   "baseSize": 0.0696,
+   "hit": {
+    "type": "ellipse",
+    "cx": 0.5,
+    "cy": 0.62,
+    "rx": 0.42,
+    "ry": 0.36
+   }
+  },
+  {
+   "id": "turtle",
+   "art": "art/objects/turtle.svg",
+   "names": {
+    "en": "turtle",
+    "zh": "烏龜",
+    "ja": "カメ"
+   },
+   "plural": {
+    "en": "turtles"
+   },
+   "counter": {
+    "zh": "隻",
+    "ja": "ひき"
+   },
+   "colorable": false,
+   "categories": [
+    "animal",
+    "sea",
+    "ground",
+    "water"
+   ],
+   "envs": [
+    "beach"
+   ],
+   "baseSize": 0.0816,
+   "hit": {
+    "type": "ellipse",
+    "cx": 0.5,
+    "cy": 0.62,
+    "rx": 0.42,
+    "ry": 0.36
+   }
+  },
+  {
+   "id": "lifebuoy",
+   "art": "art/objects/lifebuoy.svg",
+   "names": {
+    "en": "swim ring",
+    "zh": "游泳圈",
+    "ja": "うきわ"
+   },
+   "plural": {
+    "en": "swim rings"
+   },
+   "counter": {
+    "zh": "個",
+    "ja": "こ"
+   },
+   "colorable": false,
+   "categories": [
+    "toy",
+    "water",
+    "ground"
+   ],
+   "envs": [
+    "beach"
+   ],
+   "baseSize": 0.0744,
+   "hit": {
+    "type": "ellipse",
+    "cx": 0.5,
+    "cy": 0.62,
+    "rx": 0.42,
+    "ry": 0.36
+   }
+  },
+  {
+   "id": "octopus",
+   "art": "art/objects/octopus.svg",
+   "names": {
+    "en": "octopus",
+    "zh": "章魚",
+    "ja": "タコ"
+   },
+   "plural": {
+    "en": "octopuses"
+   },
+   "counter": {
+    "zh": "隻",
+    "ja": "ひき"
+   },
+   "colorable": false,
+   "categories": [
+    "animal",
+    "sea",
+    "water"
+   ],
+   "envs": [
+    "beach"
+   ],
+   "baseSize": 0.0744,
+   "hit": {
+    "type": "ellipse",
+    "cx": 0.5,
+    "cy": 0.62,
+    "rx": 0.42,
+    "ry": 0.36
+   }
+  },
+  {
+   "id": "snowman",
+   "art": "art/objects/snowman.svg",
+   "names": {
+    "en": "snowman",
+    "zh": "雪人",
+    "ja": "ゆきだるま"
+   },
+   "plural": {
+    "en": "snowmen"
+   },
+   "counter": {
+    "zh": "個",
+    "ja": "こ"
+   },
+   "colorable": false,
+   "categories": [
+    "thing",
+    "ground"
+   ],
+   "envs": [
+    "hokkaido"
+   ],
+   "baseSize": 0.09,
+   "hit": {
+    "type": "ellipse",
+    "cx": 0.5,
+    "cy": 0.62,
+    "rx": 0.42,
+    "ry": 0.36
+   }
+  },
+  {
+   "id": "fox",
+   "art": "art/objects/fox.svg",
+   "names": {
+    "en": "fox",
+    "zh": "狐狸",
+    "ja": "キツネ"
+   },
+   "plural": {
+    "en": "foxes"
+   },
+   "counter": {
+    "zh": "隻",
+    "ja": "ひき"
+   },
+   "colorable": false,
+   "categories": [
+    "animal",
+    "ground",
+    "ice"
+   ],
+   "envs": [
+    "hokkaido"
+   ],
+   "baseSize": 0.09,
+   "hit": {
+    "type": "ellipse",
+    "cx": 0.5,
+    "cy": 0.62,
+    "rx": 0.42,
+    "ry": 0.36
+   }
+  },
+  {
+   "id": "crane",
+   "art": "art/objects/crane.svg",
+   "names": {
+    "en": "crane",
+    "zh": "丹頂鶴",
+    "ja": "タンチョウ"
+   },
+   "plural": {
+    "en": "cranes"
+   },
+   "counter": {
+    "zh": "隻",
+    "ja": "わ"
+   },
+   "colorable": false,
+   "categories": [
+    "animal",
+    "bird",
+    "ground",
+    "ice",
+    "water"
+   ],
+   "envs": [
+    "hokkaido"
+   ],
+   "baseSize": 0.084,
+   "hit": {
+    "type": "ellipse",
+    "cx": 0.5,
+    "cy": 0.62,
+    "rx": 0.42,
+    "ry": 0.36
+   }
+  },
+  {
+   "id": "mitten",
+   "art": "art/objects/mitten.svg",
+   "names": {
+    "en": "mitten",
+    "zh": "手套",
+    "ja": "てぶくろ"
+   },
+   "plural": {
+    "en": "mittens"
+   },
+   "counter": {
+    "zh": "隻",
+    "ja": "こ"
+   },
+   "colorable": true,
+   "colors": [
+    "red",
+    "blue",
+    "green",
+    "yellow"
+   ],
+   "categories": [
+    "thing",
+    "ground",
+    "sill",
+    "shelf"
+   ],
+   "envs": [
+    "hokkaido"
+   ],
+   "baseSize": 0.0576,
+   "hit": {
+    "type": "ellipse",
+    "cx": 0.5,
+    "cy": 0.62,
+    "rx": 0.42,
+    "ry": 0.36
+   }
+  },
+  {
+   "id": "sled",
+   "art": "art/objects/sled.svg",
+   "names": {
+    "en": "sled",
+    "zh": "雪橇",
+    "ja": "そり"
+   },
+   "plural": {
+    "en": "sleds"
+   },
+   "counter": {
+    "zh": "台",
+    "ja": "だい"
+   },
+   "colorable": false,
+   "categories": [
+    "toy",
+    "ground",
+    "ice"
+   ],
+   "envs": [
+    "hokkaido"
+   ],
+   "baseSize": 0.096,
+   "hit": {
+    "type": "ellipse",
+    "cx": 0.5,
+    "cy": 0.62,
+    "rx": 0.42,
+    "ry": 0.36
+   }
+  },
+  {
+   "id": "owl",
+   "art": "art/objects/owl.svg",
+   "names": {
+    "en": "owl",
+    "zh": "貓頭鷹",
+    "ja": "フクロウ"
+   },
+   "plural": {
+    "en": "owls"
+   },
+   "counter": {
+    "zh": "隻",
+    "ja": "わ"
+   },
+   "colorable": false,
+   "categories": [
+    "animal",
+    "bird",
+    "roof",
+    "ground",
+    "sill"
+   ],
+   "envs": [
+    "hokkaido"
+   ],
+   "baseSize": 0.0672,
+   "hit": {
+    "type": "ellipse",
+    "cx": 0.5,
+    "cy": 0.62,
+    "rx": 0.42,
+    "ry": 0.36
+   }
+  },
+  {
+   "id": "rabbit",
+   "art": "art/objects/rabbit.svg",
+   "names": {
+    "en": "rabbit",
+    "zh": "兔子",
+    "ja": "うさぎ"
+   },
+   "plural": {
+    "en": "rabbits"
+   },
+   "counter": {
+    "zh": "隻",
+    "ja": "わ"
+   },
+   "colorable": false,
+   "categories": [
+    "animal",
+    "ground",
+    "ice"
+   ],
+   "envs": [
+    "hokkaido",
+    "restaurant"
+   ],
+   "baseSize": 0.072,
+   "hit": {
+    "type": "ellipse",
+    "cx": 0.5,
+    "cy": 0.62,
+    "rx": 0.42,
+    "ry": 0.36
+   }
+  },
+  {
+   "id": "corn",
+   "art": "art/objects/corn.svg",
+   "names": {
+    "en": "corn",
+    "zh": "玉米",
+    "ja": "とうもろこし"
+   },
+   "plural": {
+    "en": "corn cobs"
+   },
+   "counter": {
+    "zh": "根",
+    "ja": "ほん"
+   },
+   "colorable": false,
+   "categories": [
+    "food",
+    "table",
+    "ground",
+    "shelf"
+   ],
+   "envs": [
+    "hokkaido",
+    "restaurant"
+   ],
+   "baseSize": 0.06,
+   "hit": {
+    "type": "ellipse",
+    "cx": 0.5,
+    "cy": 0.62,
+    "rx": 0.42,
+    "ry": 0.36
+   }
+  },
+  {
+   "id": "ramen",
+   "art": "art/objects/ramen.svg",
+   "names": {
+    "en": "ramen",
+    "zh": "拉麵",
+    "ja": "ラーメン"
+   },
+   "plural": {
+    "en": "bowls of ramen"
+   },
+   "counter": {
+    "zh": "碗",
+    "ja": "はい"
+   },
+   "colorable": false,
+   "categories": [
+    "food",
+    "table"
+   ],
+   "envs": [
+    "restaurant"
+   ],
+   "baseSize": 0.0744,
+   "hit": {
+    "type": "ellipse",
+    "cx": 0.5,
+    "cy": 0.62,
+    "rx": 0.42,
+    "ry": 0.36
+   }
+  },
+  {
+   "id": "deer",
+   "art": "art/objects/deer.svg",
+   "names": {
+    "en": "deer",
+    "zh": "鹿",
+    "ja": "しか"
+   },
+   "plural": {
+    "en": "deer"
+   },
+   "counter": {
+    "zh": "隻",
+    "ja": "とう"
+   },
+   "colorable": false,
+   "categories": [
+    "animal",
+    "ground",
+    "ice"
+   ],
+   "envs": [
+    "hokkaido"
+   ],
+   "baseSize": 0.102,
+   "hit": {
+    "type": "ellipse",
+    "cx": 0.5,
+    "cy": 0.62,
+    "rx": 0.42,
+    "ry": 0.36
+   }
+  },
+  {
+   "id": "bear",
+   "art": "art/objects/bear.svg",
+   "names": {
+    "en": "bear",
+    "zh": "熊",
+    "ja": "くま"
+   },
+   "plural": {
+    "en": "bears"
+   },
+   "counter": {
+    "zh": "隻",
+    "ja": "とう"
+   },
+   "colorable": false,
+   "categories": [
+    "animal",
+    "ground"
+   ],
+   "envs": [
+    "hokkaido"
+   ],
+   "baseSize": 0.102,
+   "hit": {
+    "type": "ellipse",
+    "cx": 0.5,
+    "cy": 0.62,
+    "rx": 0.42,
+    "ry": 0.36
+   }
+  },
+  {
+   "id": "beanie",
+   "art": "art/objects/beanie.svg",
+   "names": {
+    "en": "knit hat",
+    "zh": "毛線帽",
+    "ja": "ニットぼう"
+   },
+   "plural": {
+    "en": "knit hats"
+   },
+   "counter": {
+    "zh": "頂",
+    "ja": "こ"
+   },
+   "colorable": true,
+   "colors": [
+    "red",
+    "blue",
+    "green",
+    "purple"
+   ],
+   "categories": [
+    "thing",
+    "ground",
+    "sill",
+    "shelf"
+   ],
+   "envs": [
+    "hokkaido"
+   ],
+   "baseSize": 0.06,
+   "hit": {
+    "type": "ellipse",
+    "cx": 0.5,
+    "cy": 0.62,
+    "rx": 0.42,
+    "ry": 0.36
+   }
+  },
+  {
+   "id": "boot",
+   "art": "art/objects/boot.svg",
+   "names": {
+    "en": "boot",
+    "zh": "雪靴",
+    "ja": "ながぐつ"
+   },
+   "plural": {
+    "en": "boots"
+   },
+   "counter": {
+    "zh": "隻",
+    "ja": "こ"
+   },
+   "colorable": true,
+   "colors": [
+    "red",
+    "yellow",
+    "blue",
+    "green"
+   ],
+   "categories": [
+    "thing",
+    "ground"
+   ],
+   "envs": [
+    "hokkaido",
+    "beach"
+   ],
+   "baseSize": 0.06,
+   "hit": {
+    "type": "ellipse",
+    "cx": 0.5,
+    "cy": 0.62,
+    "rx": 0.42,
+    "ry": 0.36
+   }
+  },
+  {
+   "id": "melon",
+   "art": "art/objects/melon.svg",
+   "names": {
+    "en": "melon",
+    "zh": "哈密瓜",
+    "ja": "メロン"
+   },
+   "plural": {
+    "en": "melons"
+   },
+   "counter": {
+    "zh": "顆",
+    "ja": "こ"
+   },
+   "colorable": false,
+   "categories": [
+    "food",
+    "fruit",
+    "table",
+    "shelf",
+    "ground"
+   ],
+   "envs": [
+    "hokkaido",
+    "restaurant"
+   ],
+   "baseSize": 0.0672,
+   "hit": {
+    "type": "ellipse",
+    "cx": 0.5,
+    "cy": 0.62,
+    "rx": 0.42,
+    "ry": 0.36
+   }
+  },
+  {
+   "id": "seal",
+   "art": "art/objects/seal.svg",
+   "names": {
+    "en": "seal",
+    "zh": "海豹",
+    "ja": "アザラシ"
+   },
+   "plural": {
+    "en": "seals"
+   },
+   "counter": {
+    "zh": "隻",
+    "ja": "ひき"
+   },
+   "colorable": false,
+   "categories": [
+    "animal",
+    "sea",
+    "ice",
+    "water",
+    "ground"
+   ],
+   "envs": [
+    "hokkaido",
+    "beach"
+   ],
+   "baseSize": 0.09,
+   "hit": {
+    "type": "ellipse",
+    "cx": 0.5,
+    "cy": 0.62,
+    "rx": 0.42,
+    "ry": 0.36
+   }
+  },
+  {
+   "id": "coin",
+   "art": "art/objects/coin.svg",
+   "names": {
+    "en": "golden coin",
+    "zh": "金幣",
+    "ja": "きんか"
+   },
+   "plural": {
+    "en": "golden coins"
+   },
+   "counter": {
+    "zh": "枚",
+    "ja": "まい"
+   },
+   "colorable": false,
+   "categories": [
+    "bonus",
+    "ground",
+    "table",
+    "shelf",
+    "sill",
+    "ice",
+    "roof"
+   ],
+   "envs": [
+    "restaurant",
+    "beach",
+    "hokkaido"
+   ],
+   "baseSize": 0.042,
+   "hit": {
+    "type": "ellipse",
+    "cx": 0.5,
+    "cy": 0.62,
+    "rx": 0.42,
+    "ry": 0.36
+   },
+   "bonus": true
+  }
+ ]
+}
